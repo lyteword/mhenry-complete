@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 42 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 42"
 linkTitle: "42"
-description: >
-  Dive deep into Jeremiah Chapter 42 with this expert commentary. Uncover the crucial message from God regarding obedience, the dangers of seeking worldly escape in Egypt, and the devastating judgment awaiting those who defy divine direction. Essential reading for understanding prophecy and spiritual warning.
+description: "Dive deep into Jeremiah Chapter 42 with this expert commentary. Uncover the crucial message from God regarding obedience, the dangers of seeking worldly escape in Egypt, and the devastating judgment awaiting those who defy divine direction. Essential reading for understanding prophecy and spiritual warning."
 weight: 42
 ---
 

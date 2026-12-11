@@ -1,84 +1,11 @@
 ---
-title: "Isaiah | Matthew Henry Complete Commentary"
+title: "Isaiah"
 linkTitle: "Isaiah"
+description: "Read Matthew Henry's Complete Commentary on Isaiah."
+group: "Old Testament"
 weight: 23
-description: >
-  Read commentary notes on Isaiah. Prophet is a title that sounds very great to those that understand it, though, in the eye of the world, many of those that were dignified with it appeared very mean.
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Isaiah
-
-## Table of Contents
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< card link="./chapter-4" title="Chapter 4" icon="book-open" >}}
-{{< card link="./chapter-5" title="Chapter 5" icon="book-open" >}}
-{{< card link="./chapter-6" title="Chapter 6" icon="book-open" >}}
-{{< card link="./chapter-7" title="Chapter 7" icon="book-open" >}}
-{{< card link="./chapter-8" title="Chapter 8" icon="book-open" >}}
-{{< card link="./chapter-9" title="Chapter 9" icon="book-open" >}}
-{{< card link="./chapter-10" title="Chapter 10" icon="book-open" >}}
-{{< card link="./chapter-11" title="Chapter 11" icon="book-open" >}}
-{{< card link="./chapter-12" title="Chapter 12" icon="book-open" >}}
-{{< card link="./chapter-13" title="Chapter 13" icon="book-open" >}}
-{{< card link="./chapter-14" title="Chapter 14" icon="book-open" >}}
-{{< card link="./chapter-15" title="Chapter 15" icon="book-open" >}}
-{{< card link="./chapter-16" title="Chapter 16" icon="book-open" >}}
-{{< card link="./chapter-17" title="Chapter 17" icon="book-open" >}}
-{{< card link="./chapter-18" title="Chapter 18" icon="book-open" >}}
-{{< card link="./chapter-19" title="Chapter 19" icon="book-open" >}}
-{{< card link="./chapter-20" title="Chapter 20" icon="book-open" >}}
-{{< card link="./chapter-21" title="Chapter 21" icon="book-open" >}}
-{{< card link="./chapter-22" title="Chapter 22" icon="book-open" >}}
-{{< card link="./chapter-23" title="Chapter 23" icon="book-open" >}}
-{{< card link="./chapter-24" title="Chapter 24" icon="book-open" >}}
-{{< card link="./chapter-25" title="Chapter 25" icon="book-open" >}}
-{{< card link="./chapter-26" title="Chapter 26" icon="book-open" >}}
-{{< card link="./chapter-27" title="Chapter 27" icon="book-open" >}}
-{{< card link="./chapter-28" title="Chapter 28" icon="book-open" >}}
-{{< card link="./chapter-29" title="Chapter 29" icon="book-open" >}}
-{{< card link="./chapter-30" title="Chapter 30" icon="book-open" >}}
-{{< card link="./chapter-31" title="Chapter 31" icon="book-open" >}}
-{{< card link="./chapter-32" title="Chapter 32" icon="book-open" >}}
-{{< card link="./chapter-33" title="Chapter 33" icon="book-open" >}}
-{{< card link="./chapter-34" title="Chapter 34" icon="book-open" >}}
-{{< card link="./chapter-35" title="Chapter 35" icon="book-open" >}}
-{{< card link="./chapter-36" title="Chapter 36" icon="book-open" >}}
-{{< card link="./chapter-37" title="Chapter 37" icon="book-open" >}}
-{{< card link="./chapter-38" title="Chapter 38" icon="book-open" >}}
-{{< card link="./chapter-39" title="Chapter 39" icon="book-open" >}}
-{{< card link="./chapter-40" title="Chapter 40" icon="book-open" >}}
-{{< card link="./chapter-41" title="Chapter 41" icon="book-open" >}}
-{{< card link="./chapter-42" title="Chapter 42" icon="book-open" >}}
-{{< card link="./chapter-43" title="Chapter 43" icon="book-open" >}}
-{{< card link="./chapter-44" title="Chapter 44" icon="book-open" >}}
-{{< card link="./chapter-45" title="Chapter 45" icon="book-open" >}}
-{{< card link="./chapter-46" title="Chapter 46" icon="book-open" >}}
-{{< card link="./chapter-47" title="Chapter 47" icon="book-open" >}}
-{{< card link="./chapter-48" title="Chapter 48" icon="book-open" >}}
-{{< card link="./chapter-49" title="Chapter 49" icon="book-open" >}}
-{{< card link="./chapter-50" title="Chapter 50" icon="book-open" >}}
-{{< card link="./chapter-51" title="Chapter 51" icon="book-open" >}}
-{{< card link="./chapter-52" title="Chapter 52" icon="book-open" >}}
-{{< card link="./chapter-53" title="Chapter 53" icon="book-open" >}}
-{{< card link="./chapter-54" title="Chapter 54" icon="book-open" >}}
-{{< card link="./chapter-55" title="Chapter 55" icon="book-open" >}}
-{{< card link="./chapter-56" title="Chapter 56" icon="book-open" >}}
-{{< card link="./chapter-57" title="Chapter 57" icon="book-open" >}}
-{{< card link="./chapter-58" title="Chapter 58" icon="book-open" >}}
-{{< card link="./chapter-59" title="Chapter 59" icon="book-open" >}}
-{{< card link="./chapter-60" title="Chapter 60" icon="book-open" >}}
-{{< card link="./chapter-61" title="Chapter 61" icon="book-open" >}}
-{{< card link="./chapter-62" title="Chapter 62" icon="book-open" >}}
-{{< card link="./chapter-63" title="Chapter 63" icon="book-open" >}}
-{{< card link="./chapter-64" title="Chapter 64" icon="book-open" >}}
-{{< card link="./chapter-65" title="Chapter 65" icon="book-open" >}}
-{{< card link="./chapter-66" title="Chapter 66" icon="book-open" >}}
-{{< /cards >}}
 
 ## Introduction
 
@@ -87,5 +14,3 @@ Prophet is a title that sounds very great to those that understand it, though, i
 I\. Concerning the prophet himself. He was (if we may believe the tradition of the Jews) of the royal family, his father being (they say) brother to king Uzziah. He was certainly much at court, especially in Hezekiah's time, as we find in his story, to which many think it is owing that his style is more curious and polite than that of some other of the prophets, and, in some places, exceedingly lofty and soaring. The Spirit of God sometimes served his own purpose by the particular genius of the prophet; for prophets were not speaking trumpets, *through* which the Spirit spoke, but speaking men, *by* whom the Spirit spoke, making use of their natural powers, in respect both of light and flame, and advancing them above themselves.
 
 II\. Concerning the prophecy. It is transcendently excellent and useful; it was so to the church of God then, serving for conviction of sin, direction in duty, and consolation in trouble. Two great distresses of the church are here referred to, and comfort prescribed in reference to them, that by Sennacherib's invasion, which happened in his own time, and that of the captivity in Babylon, which happened long after; and in the supports and encouragements laid up for each of these times of need we find abundance of the grace of the gospel. There are not so many quotations in the gospels out of any, perhaps not out of all, the prophecies of the Old Testament, as out of this; nor such express testimonies concerning Christ, witness that of his being born of a virgin (Isa 7:1-25) and that of his sufferings, Isa 53:1-12. The beginning of this book abounds most with reproofs for sin and threatenings of judgment; the latter end of it is full of wood words and comfortable words. This method the Spirit of Christ took formerly in the prophets and does still, first to convince and then to comfort; and those that would be blessed with the comforts must submit to the convictions. Doubtless Isaiah preached many sermons, and delivered many messages to the people, which are not written in this book, as Christ did; and probably these sermons were delivered more largely and fully than they are here related, but so much is left on record as Infinite Wisdom thought fit to convey to us *on whom the ends of the world have come;* and these prophecies, as well as the histories of Christ, are written *that we might believe on the name of the Son of God, and that, believing, we might have life through his name; for to us is the gospel here preached as well as unto those* that lived then, and more clearly. O that it may be mixed with faith!
-
-

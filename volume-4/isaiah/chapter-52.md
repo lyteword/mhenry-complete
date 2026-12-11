@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 52 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 52"
 linkTitle: "52"
-description: >
-  Explore Isaiah 52, a profound biblical commentary on the deliverance of the Jews from Babylon and the ultimate redemption offered by the Messiah. Discover the powerful themes of hope, encouragement, and the glorious humiliation and exaltation of Christ that confirm God's salvation for all nations. This deep dive connects ancient prophecy to the Gospel message of victory over sin and bondage.
+description: "Explore Isaiah 52, a profound biblical commentary on the deliverance of the Jews from Babylon and the ultimate redemption offered by the Messiah. Discover the powerful themes of hope, encouragement, and the glorious humiliation and exaltation of Christ that confirm God's salvation for all nations. This deep dive connects ancient prophecy to the Gospel message of victory over sin and bondage."
 weight: 52
 ---
 

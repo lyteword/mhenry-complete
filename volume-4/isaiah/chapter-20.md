@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 20 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 20"
 linkTitle: "20"
-description: >
-  Discover the powerful prophecy of Isaiah 20, detailing the coming captivity of the Egyptians and Ethiopians by the might of the Assyrian king. This commentary explores the significance of the signs given by the prophet and delivers a profound spiritual warning: never place your trust in earthly nations for salvation. Read the complete analysis to understand the folly of relying on human power and find true hope in God.
+description: "Discover the powerful prophecy of Isaiah 20, detailing the coming captivity of the Egyptians and Ethiopians by the might of the Assyrian king. This commentary explores the significance of the signs given by the prophet and delivers a profound spiritual warning: never place your trust in earthly nations for salvation. Read the complete analysis to understand the folly of relying on human power and find true hope in God."
 weight: 20
 ---
 

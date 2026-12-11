@@ -1,8 +1,7 @@
 ---
-title: "Malachi 3 | The Complete Matthew Henry Bible Commentary"
+title: "Malachi 3"
 linkTitle: "3"
-description: >
-  Discover the profound promises of the Messiah's coming in Malachi Chapter 3, exploring how Christ acts as a refiner's fire to purify the church and bring ultimate righteousness. This essential commentary urges believers to repent, maintain their covenants, and embrace the blessing of God's unwavering faithfulness through obedience and tithing.
+description: "Discover the profound promises of the Messiah's coming in Malachi Chapter 3, exploring how Christ acts as a refiner's fire to purify the church and bring ultimate righteousness. This essential commentary urges believers to repent, maintain their covenants, and embrace the blessing of God's unwavering faithfulness through obedience and tithing."
 weight: 3
 ---
 

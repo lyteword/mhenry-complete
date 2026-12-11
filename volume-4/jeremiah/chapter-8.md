@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 8 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 8"
 linkTitle: "8"
-description: >
-  Uncover the harrowing prophecy of Jeremiah Chapter 8, where the prophet vividly describes the terrible judgments and utter destruction awaiting the people of Judah due to their deep-seated sin and impenitence. This profound commentary explores the folly of spiritual backsliding, the vanity of false wisdom, and the desperate despair of a nation refusing to repent before divine judgment. Dive into this essential biblical insight to understand the gravity of God's wrath and the urgent call for true repentance.
+description: "Uncover the harrowing prophecy of Jeremiah Chapter 8, where the prophet vividly describes the terrible judgments and utter destruction awaiting the people of Judah due to their deep-seated sin and impenitence. This profound commentary explores the folly of spiritual backsliding, the vanity of false wisdom, and the desperate despair of a nation refusing to repent before divine judgment. Dive into this essential biblical insight to understand the gravity of God's wrath and the urgent call for true repentance."
 weight: 8
 ---
 

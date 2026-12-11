@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 5 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 5"
 linkTitle: "5"
-description: >
-  Uncover the profound warnings in Jeremiah Chapter 5 as this commentary dissects the severe reproofs for sin, hypocrisy, and widespread corruption in ancient Jerusalem. This deep dive explores the terrifying threats of divine judgment against a defiant nation, highlighting the critical need for genuine repentance and a renewed fear of God. Explore the powerful intersection of justice, idolatry, and divine mercy in this essential biblical study.
+description: "Uncover the profound warnings in Jeremiah Chapter 5 as this commentary dissects the severe reproofs for sin, hypocrisy, and widespread corruption in ancient Jerusalem. This deep dive explores the terrifying threats of divine judgment against a defiant nation, highlighting the critical need for genuine repentance and a renewed fear of God. Explore the powerful intersection of justice, idolatry, and divine mercy in this essential biblical study."
 weight: 5
 ---
 

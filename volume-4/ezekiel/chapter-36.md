@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 36 | The Complete Matthew Henry Bible Commentary"
+title: "Ezekiel 36"
 linkTitle: "36"
-description: >
-  Discover the profound promises of Ezekiel Chapter 36, exploring God's ultimate compassion for Israel. This commentary delves into the powerful themes of spiritual renewal, the gift of a new heart, and the covenant of grace that promises restoration, prosperity, and sanctification for His people. Uncover how God's mercy is motivated by His own glory, offering deep insights into hope and divine redemption.
+description: "Discover the profound promises of Ezekiel Chapter 36, exploring God's ultimate compassion for Israel. This commentary delves into the powerful themes of spiritual renewal, the gift of a new heart, and the covenant of grace that promises restoration, prosperity, and sanctification for His people. Uncover how God's mercy is motivated by His own glory, offering deep insights into hope and divine redemption."
 weight: 36
 ---
 

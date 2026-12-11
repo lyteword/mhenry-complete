@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 19 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 19"
 linkTitle: "19"
-description: >
-  Discover the powerful prophecy of Isaiah 19 detailing the impending judgment and ruin of Egypt, from the drying rivers to the collapse of its power. Learn how God's ultimate plan involves the conversion of Egypt to Christ's faith, leading to a profound redemption and a new alliance between nations. This commentary explores the deep theological meaning behind this pivotal chapter of scripture.
+description: "Discover the powerful prophecy of Isaiah 19 detailing the impending judgment and ruin of Egypt, from the drying rivers to the collapse of its power. Learn how God's ultimate plan involves the conversion of Egypt to Christ's faith, leading to a profound redemption and a new alliance between nations. This commentary explores the deep theological meaning behind this pivotal chapter of scripture."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Daniel 3 | The Complete Matthew Henry Bible Commentary"
+title: "Daniel 3"
 linkTitle: "3"
-description: >
-  Witness the powerful story of Shadrach, Meshach, and Abednego as they bravely refuse to bow to an idol and face the fiery furnace. This compelling biblical narrative is a testament to unwavering faith, demonstrating the incredible power of God's protection over His faithful servants. Discover how divine deliverance triumphs over worldly tyranny and find encouragement for your own steadfast commitment in times of trial.
+description: "Witness the powerful story of Shadrach, Meshach, and Abednego as they bravely refuse to bow to an idol and face the fiery furnace. This compelling biblical narrative is a testament to unwavering faith, demonstrating the incredible power of God's protection over His faithful servants. Discover how divine deliverance triumphs over worldly tyranny and find encouragement for your own steadfast commitment in times of trial."
 weight: 3
 ---
 

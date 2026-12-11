@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 35 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 35"
 linkTitle: "35"
-description: >
-  Explore Jeremiah 35 to understand the crucial themes of obedience, discipline, and repentance through the compelling story of the Rechabites. This commentary reveals how strict adherence to God's commands can lead to mercy, serving as a powerful warning against the consequences of spiritual disobedience.
+description: "Explore Jeremiah 35 to understand the crucial themes of obedience, discipline, and repentance through the compelling story of the Rechabites. This commentary reveals how strict adherence to God's commands can lead to mercy, serving as a powerful warning against the consequences of spiritual disobedience."
 weight: 35
 ---
 

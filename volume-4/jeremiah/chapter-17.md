@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 17 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 17"
 linkTitle: "17"
-description: >
-  Explore Jeremiah Chapter 17 to uncover the profound warnings against idolatry and the danger of trusting in man. This commentary reveals the stark contrast between misplaced confidence and true reliance on God, highlighting the vital role of heart purity and dedicated Sabbath-sanctification for enduring spiritual flourishing.
+description: "Explore Jeremiah Chapter 17 to uncover the profound warnings against idolatry and the danger of trusting in man. This commentary reveals the stark contrast between misplaced confidence and true reliance on God, highlighting the vital role of heart purity and dedicated Sabbath-sanctification for enduring spiritual flourishing."
 weight: 17
 ---
 

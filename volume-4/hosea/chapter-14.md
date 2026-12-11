@@ -1,8 +1,7 @@
 ---
-title: "Hosea 14 | The Complete Matthew Henry Bible Commentary"
+title: "Hosea 14"
 linkTitle: "14"
-description: >
-  Discover the profound message of Hosea 14, a powerful call for repentance and a deep promise of God's mercy. This chapter offers practical directions on how to turn back to the Lord, assuring believers that He will heal backsliding, turn His anger away, and bestow freely given grace that leads to spiritual growth and flourishing. Read this commentary to find comfort and encouragement for your journey of faith.
+description: "Discover the profound message of Hosea 14, a powerful call for repentance and a deep promise of God's mercy. This chapter offers practical directions on how to turn back to the Lord, assuring believers that He will heal backsliding, turn His anger away, and bestow freely given grace that leads to spiritual growth and flourishing. Read this commentary to find comfort and encouragement for your journey of faith."
 weight: 14
 ---
 

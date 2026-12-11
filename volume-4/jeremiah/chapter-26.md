@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 26 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 26"
 linkTitle: "26"
-description: >
-  Explore the dramatic account of Jeremiah chapter 26, examining how the prophet faced intense persecution for delivering God's uncompromising message of repentance or judgment. This detailed commentary analyzes Jeremiah's defense before the court, the historical precedents, and the profound divine protection afforded to faithful ministers. Discover the powerful lessons on standing firm in scripture and the enduring power of God's word.
+description: "Explore the dramatic account of Jeremiah chapter 26, examining how the prophet faced intense persecution for delivering God's uncompromising message of repentance or judgment. This detailed commentary analyzes Jeremiah's defense before the court, the historical precedents, and the profound divine protection afforded to faithful ministers. Discover the powerful lessons on standing firm in scripture and the enduring power of God's word."
 weight: 26
 ---
 

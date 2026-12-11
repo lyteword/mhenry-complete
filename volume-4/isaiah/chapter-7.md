@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 7 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 7"
 linkTitle: "7"
-description: >
-  Explore Isaiah chapter 7, an occasional sermon detailing the intense political threat against Jerusalem and God's profound response. Discover the powerful promise of Immanuel—God with us—and the sobering warnings of judgment brought by Assyria, urging believers to hold fast to faith amidst turmoil.
+description: "Explore Isaiah chapter 7, an occasional sermon detailing the intense political threat against Jerusalem and God's profound response. Discover the powerful promise of Immanuel—God with us—and the sobering warnings of judgment brought by Assyria, urging believers to hold fast to faith amidst turmoil."
 weight: 7
 ---
 

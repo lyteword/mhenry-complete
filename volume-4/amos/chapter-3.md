@@ -1,8 +1,7 @@
 ---
-title: "Amos 3 | The Complete Matthew Henry Bible Commentary"
+title: "Amos 3"
 linkTitle: "3"
-description: >
-  Explore Amos Chapter 3 to understand God's severe judgment against Israel for their sins and covenant breaking. This detailed biblical commentary reveals the profound truths about divine wrath, the necessity of repentance, and the certainty of God's justice. Discover deep theological insights into prophecy, accountability, and the consequences of heedlessness.
+description: "Explore Amos Chapter 3 to understand God's severe judgment against Israel for their sins and covenant breaking. This detailed biblical commentary reveals the profound truths about divine wrath, the necessity of repentance, and the certainty of God's justice. Discover deep theological insights into prophecy, accountability, and the consequences of heedlessness."
 weight: 3
 ---
 

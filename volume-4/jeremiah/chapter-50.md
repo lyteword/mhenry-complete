@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 50 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 50"
 linkTitle: "50"
-description: >
-  Explore Jeremiah Chapter 50 to understand the profound judgment against Babylon and the glorious redemption promised to God's people. This powerful prophecy typifies the evangelical triumph over darkness, revealing God's ultimate mercy, faithfulness, and the certainty of restoration for believers.
+description: "Explore Jeremiah Chapter 50 to understand the profound judgment against Babylon and the glorious redemption promised to God's people. This powerful prophecy typifies the evangelical triumph over darkness, revealing God's ultimate mercy, faithfulness, and the certainty of restoration for believers."
 weight: 50
 ---
 

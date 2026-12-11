@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 11 | The Complete Matthew Henry Bible Commentary"
+title: "Zechariah 11"
 linkTitle: "11"
-description: >
-  Uncover the profound message of Zechariah 11, detailing the prophecy of the Jewish nation's downfall and the pivotal role of the Messiah as the ultimate Shepherd. This expert commentary explores the failures of false leadership, the breaking of covenant, and how Christ's true compassion saves the lost flock.
+description: "Uncover the profound message of Zechariah 11, detailing the prophecy of the Jewish nation's downfall and the pivotal role of the Messiah as the ultimate Shepherd. This expert commentary explores the failures of false leadership, the breaking of covenant, and how Christ's true compassion saves the lost flock."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jonah 3 | The Complete Matthew Henry Bible Commentary"
+title: "Jonah 3"
 linkTitle: "3"
-description: >
-  Discover the powerful story of Jonah 3, where God renews the prophet's mission to preach repentance to the great city of Nineveh. This chapter vividly illustrates the profound power of divine grace, showing how sincere humility and widespread repentance can lead to God's mercy and the turning away of impending judgment. Explore the biblical lessons on obedience, faith, and the hope found in God's boundless compassion.
+description: "Discover the powerful story of Jonah 3, where God renews the prophet's mission to preach repentance to the great city of Nineveh. This chapter vividly illustrates the profound power of divine grace, showing how sincere humility and widespread repentance can lead to God's mercy and the turning away of impending judgment. Explore the biblical lessons on obedience, faith, and the hope found in God's boundless compassion."
 weight: 3
 ---
 

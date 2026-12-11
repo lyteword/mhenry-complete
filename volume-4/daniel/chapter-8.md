@@ -1,8 +1,7 @@
 ---
-title: "Daniel 8 | The Complete Matthew Henry Bible Commentary"
+title: "Daniel 8"
 linkTitle: "8"
-description: >
-  Uncover the profound biblical prophecy of Daniel Chapter 8, charting the dramatic clash between world empires, the rise of Alexander the Great, and the rise of persecutor Antiochus Epiphanes. This in-depth commentary reveals the timeline for divine intervention, offering crucial insight into the end times and the ultimate cleansing of the sanctuary. Dive deep into the hidden meanings of these ancient prophecies to understand God's providence and find hope in the face of historical turmoil.
+description: "Uncover the profound biblical prophecy of Daniel Chapter 8, charting the dramatic clash between world empires, the rise of Alexander the Great, and the rise of persecutor Antiochus Epiphanes. This in-depth commentary reveals the timeline for divine intervention, offering crucial insight into the end times and the ultimate cleansing of the sanctuary. Dive deep into the hidden meanings of these ancient prophecies to understand God's providence and find hope in the face of historical turmoil."
 weight: 8
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 29 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 29"
 linkTitle: "29"
-description: >
-  Explore Jeremiah Chapter 29, a profound commentary on the letter sent to the captives in Babylon. Discover how Jeremiah offers essential comfort, warns against false prophets, and assures readers of God's promise for future restoration after seventy years. This deep dive into biblical hope provides essential guidance through times of struggle and deception.
+description: "Explore Jeremiah Chapter 29, a profound commentary on the letter sent to the captives in Babylon. Discover how Jeremiah offers essential comfort, warns against false prophets, and assures readers of God's promise for future restoration after seventy years. This deep dive into biblical hope provides essential guidance through times of struggle and deception."
 weight: 29
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 45 | The Complete Matthew Henry Bible Commentary"
+title: "Ezekiel 45"
 linkTitle: "45"
-description: >
-  Explore Ezekiel Chapter 45 to uncover profound prophetic visions detailing the division of the Holy Land, the ordinances of justice for rulers, and the required sacrifices. This text provides a powerful blueprint linking ancient law to the ideal of a new church-state, emphasizing righteous governance and spiritual reconciliation through Christ's ultimate sacrifice.
+description: "Explore Ezekiel Chapter 45 to uncover profound prophetic visions detailing the division of the Holy Land, the ordinances of justice for rulers, and the required sacrifices. This text provides a powerful blueprint linking ancient law to the ideal of a new church-state, emphasizing righteous governance and spiritual reconciliation through Christ's ultimate sacrifice."
 weight: 45
 ---
 

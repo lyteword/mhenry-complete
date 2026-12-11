@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 29 | The Complete Matthew Henry Bible Commentary"
+title: "Ezekiel 29"
 linkTitle: "29"
-description: >
-  Dive deep into Ezekiel Chapter 29 to explore the profound prophecies against Pharaoh's arrogance and the ultimate judgment upon Egypt. This commentary analyzes the detailed predictions of destruction, the humbling of a proud kingdom, and the divine promise of restoration for the house of Israel. Discover the powerful theological insights into God's sovereignty, Nebuchadnezzar's conquest, and the enduring hope for the future.
+description: "Dive deep into Ezekiel Chapter 29 to explore the profound prophecies against Pharaoh's arrogance and the ultimate judgment upon Egypt. This commentary analyzes the detailed predictions of destruction, the humbling of a proud kingdom, and the divine promise of restoration for the house of Israel. Discover the powerful theological insights into God's sovereignty, Nebuchadnezzar's conquest, and the enduring hope for the future."
 weight: 29
 ---
 

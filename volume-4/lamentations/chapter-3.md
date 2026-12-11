@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 3 | The Complete Matthew Henry Bible Commentary"
+title: "Lamentations 3"
 linkTitle: "3"
-description: >
-  Discover profound hope and deep comfort in Lamentations 3. This commentary explores how God's inexhaustible mercy and unwavering faithfulness provide the strength to endure any trial, offering guidance on repentance, persistent prayer, and trusting in His sovereign providence. Learn how to transform affliction into enduring faith and find solace in God's steadfast love during life's darkest moments.
+description: "Discover profound hope and deep comfort in Lamentations 3. This commentary explores how God's inexhaustible mercy and unwavering faithfulness provide the strength to endure any trial, offering guidance on repentance, persistent prayer, and trusting in His sovereign providence. Learn how to transform affliction into enduring faith and find solace in God's steadfast love during life's darkest moments."
 weight: 3
 ---
 
