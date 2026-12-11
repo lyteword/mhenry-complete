@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 3 | The Complete Matthew Henry Bible Commentary"
+title: "Nehemiah 3"
 linkTitle: "3"
-description: >
-  Dive into Nehemiah chapter 3 to explore the incredible, collaborative effort of rebuilding the wall of Jerusalem. Discover how priests, nobles, merchants, and common people worked together with zeal and dedication for the public good. This commentary highlights the spiritual commitment and teamwork required for such monumental historical projects in ancient Israel.
+description: "Dive into Nehemiah chapter 3 to explore the incredible, collaborative effort of rebuilding the wall of Jerusalem. Discover how priests, nobles, merchants, and common people worked together with zeal and dedication for the public good. This commentary highlights the spiritual commitment and teamwork required for such monumental historical projects in ancient Israel."
 weight: 3
 ---
 

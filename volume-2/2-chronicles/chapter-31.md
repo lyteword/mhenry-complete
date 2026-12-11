@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 31 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 31"
 linkTitle: "31"
-description: >
-  We have here a further account of that blessed reformation of which Hezekiah was a glorious instrument, and of the happy advances he made in it. I. All the remnants of idolatry wer...
+description: "We have here a further account of that blessed reformation of which Hezekiah was a glorious instrument, and of the happy advances he made in it. I. All the remnants of idolatry wer..."
 weight: 31
 ---
 

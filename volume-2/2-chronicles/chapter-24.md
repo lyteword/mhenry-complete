@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 24 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 24"
 linkTitle: "24"
-description: >
-  This deep dive into 2 Chronicles 24 explores the dramatic downfall of King Joash, contrasting his initial efforts to repair the Temple with his ultimate apostasy. Uncover powerful biblical wisdom regarding faithful leadership, the perils of poor counsel, and the severe judgments that follow spiritual decline. Essential reading for understanding the true cost of unrepentance and the importance of sincere devotion to God.
+description: "This deep dive into 2 Chronicles 24 explores the dramatic downfall of King Joash, contrasting his initial efforts to repair the Temple with his ultimate apostasy. Uncover powerful biblical wisdom regarding faithful leadership, the perils of poor counsel, and the severe judgments that follow spiritual decline. Essential reading for understanding the true cost of unrepentance and the importance of sincere devotion to God."
 weight: 24
 ---
 

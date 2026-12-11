@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 2 | The Complete Matthew Henry Bible Commentary"
+title: "1 Chronicles 2"
 linkTitle: "2"
-description: >
-  Explore the detailed genealogy of the Children of Israel in 1 Chronicles 2, tracing the illustrious lineage of the Tribe of Judah that leads directly to the Messiah, David. Discover profound insights into the divine providence shaping these ancient family lines and the importance of scripture-learning families throughout biblical history.
+description: "Explore the detailed genealogy of the Children of Israel in 1 Chronicles 2, tracing the illustrious lineage of the Tribe of Judah that leads directly to the Messiah, David. Discover profound insights into the divine providence shaping these ancient family lines and the importance of scripture-learning families throughout biblical history."
 weight: 2
 ---
 

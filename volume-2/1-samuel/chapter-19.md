@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 19 | The Complete Matthew Henry Bible Commentary"
+title: "1 Samuel 19"
 linkTitle: "19"
-description: >
-  Dive deep into 1 Samuel 19 to analyze the dramatic conflict between Saul's jealousy and Jonathan's steadfast loyalty to David. This detailed commentary explores David's escapes and the profound role of divine providence, showcasing how God protects His people through friendship, prophecy, and unwavering faith.
+description: "Dive deep into 1 Samuel 19 to analyze the dramatic conflict between Saul's jealousy and Jonathan's steadfast loyalty to David. This detailed commentary explores David's escapes and the profound role of divine providence, showcasing how God protects His people through friendship, prophecy, and unwavering faith."
 weight: 19
 ---
 

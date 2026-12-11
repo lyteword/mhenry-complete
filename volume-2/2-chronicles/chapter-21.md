@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 21 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 21"
 linkTitle: "21"
-description: >
-  Dive deep into 2 Chronicles 21 to understand the profound downfall of King Jehoram, a ruler whose corruption led to national revolt and severe divine judgment. This powerful biblical commentary reveals the devastating consequences of idolatry, betrayal, and disobedience, offering timeless lessons on leadership and covenant faithfulness.
+description: "Dive deep into 2 Chronicles 21 to understand the profound downfall of King Jehoram, a ruler whose corruption led to national revolt and severe divine judgment. This powerful biblical commentary reveals the devastating consequences of idolatry, betrayal, and disobedience, offering timeless lessons on leadership and covenant faithfulness."
 weight: 21
 ---
 

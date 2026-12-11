@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 5 | The Complete Matthew Henry Bible Commentary"
+title: "Nehemiah 5"
 linkTitle: "5"
-description: >
-  Discover the powerful lessons from Nehemiah chapter 5, as this commentary explores how a faithful governor confronted the severe oppression of the poor, including debt and forced servitude. This deep dive into biblical leadership reveals timeless principles of social justice, the dangers of usury, and the true meaning of compassionate governance rooted in the fear of God. Learn how to lead with mercy and restore the oppressed.
+description: "Discover the powerful lessons from Nehemiah chapter 5, as this commentary explores how a faithful governor confronted the severe oppression of the poor, including debt and forced servitude. This deep dive into biblical leadership reveals timeless principles of social justice, the dangers of usury, and the true meaning of compassionate governance rooted in the fear of God. Learn how to lead with mercy and restore the oppressed."
 weight: 5
 ---
 

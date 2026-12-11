@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 36 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 36"
 linkTitle: "36"
-description: >
-  We have here, I. A short but sad account of the utter ruin of Judah and Jerusalem within a few years after Josiah's death. 1. The history of it in the unhappy reigns of Jehoahaz fo...
+description: "We have here, I. A short but sad account of the utter ruin of Judah and Jerusalem within a few years after Josiah's death. 1. The history of it in the unhappy reigns of Jehoahaz fo..."
 weight: 36
 ---
 

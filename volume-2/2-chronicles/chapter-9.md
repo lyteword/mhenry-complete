@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 9 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 9"
 linkTitle: "9"
-description: >
-  Discover the unparalleled grandeur of King Solomon in 2 Chronicles Chapter 9, examining the lavish gifts from the Queen of Sheba and the immense wealth of his reign. This insightful commentary explores how Solomon's wisdom and splendor demonstrated the connection between earthly success and divine favor, offering timeless lessons on using wisdom and resources for God's glory.
+description: "Discover the unparalleled grandeur of King Solomon in 2 Chronicles Chapter 9, examining the lavish gifts from the Queen of Sheba and the immense wealth of his reign. This insightful commentary explores how Solomon's wisdom and splendor demonstrated the connection between earthly success and divine favor, offering timeless lessons on using wisdom and resources for God's glory."
 weight: 9
 ---
 

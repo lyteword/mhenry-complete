@@ -1,8 +1,7 @@
 ---
-title: "Joshua 8 | The Complete Matthew Henry Bible Commentary"
+title: "Joshua 8"
 linkTitle: "8"
-description: >
-  Discover the detailed biblical commentary on Joshua Chapter 8, exploring the strategic brilliance behind the conquest of Ai and God's guiding hand in warfare. This analysis delves into the profound theological significance of renewing the covenant through the solemn reading of the Law of Moses, offering timeless lessons on faith, obedience, and applying biblical principles to victory. Uncover how Joshua's courage and wisdom serve as a powerful model for spiritual perseverance.
+description: "Discover the detailed biblical commentary on Joshua Chapter 8, exploring the strategic brilliance behind the conquest of Ai and God's guiding hand in warfare. This analysis delves into the profound theological significance of renewing the covenant through the solemn reading of the Law of Moses, offering timeless lessons on faith, obedience, and applying biblical principles to victory. Uncover how Joshua's courage and wisdom serve as a powerful model for spiritual perseverance."
 weight: 8
 ---
 

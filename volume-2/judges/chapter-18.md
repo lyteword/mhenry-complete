@@ -1,8 +1,7 @@
 ---
-title: "Judges 18 | The Complete Matthew Henry Bible Commentary"
+title: "Judges 18"
 linkTitle: "18"
-description: >
-  Explore Judges chapter 18 to see how idolatry crept into the Danite family, leading to the theft of Micah's idols and the conquest of Laish. This biblical commentary reveals the dangers of spiritual complacency, poor governance, and the destructive power of worshipping false gods. Discover lessons on security, moral failure, and seeking God's true path in ancient Israel.
+description: "Explore Judges chapter 18 to see how idolatry crept into the Danite family, leading to the theft of Micah's idols and the conquest of Laish. This biblical commentary reveals the dangers of spiritual complacency, poor governance, and the destructive power of worshipping false gods. Discover lessons on security, moral failure, and seeking God's true path in ancient Israel."
 weight: 18
 ---
 

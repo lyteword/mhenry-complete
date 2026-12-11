@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 13 | The Complete Matthew Henry Bible Commentary"
+title: "1 Kings 13"
 linkTitle: "13"
-description: >
-  Uncover the dramatic confrontation in 1 Kings 13 as a profound biblical commentary on the dangers of idolatry and the power of God's word. This chapter explores the conflict between a true prophet and a deceptive messenger, revealing deep truths about divine judgment, the pitfalls of false prophets, and the enduring nature of prophecy. Dive into the story of Jeroboam's downfall and discover how God executes justice through both warning and ultimate consequence.
+description: "Uncover the dramatic confrontation in 1 Kings 13 as a profound biblical commentary on the dangers of idolatry and the power of God's word. This chapter explores the conflict between a true prophet and a deceptive messenger, revealing deep truths about divine judgment, the pitfalls of false prophets, and the enduring nature of prophecy. Dive into the story of Jeroboam's downfall and discover how God executes justice through both warning and ultimate consequence."
 weight: 13
 ---
 

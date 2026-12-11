@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 15 | The Complete Matthew Henry Bible Commentary"
+title: "1 Chronicles 15"
 linkTitle: "15"
-description: >
-  Explore this in-depth commentary on 1 Chronicles 15 to discover the meticulous procedures involved in bringing the Ark of the Covenant to David's city. Discover profound lessons on obedience, divine providence, and the vital roles of the Levites and musicians in sacred worship. Understand how faithful action and God's help lead to complete and joyous devotion.
+description: "Explore this in-depth commentary on 1 Chronicles 15 to discover the meticulous procedures involved in bringing the Ark of the Covenant to David's city. Discover profound lessons on obedience, divine providence, and the vital roles of the Levites and musicians in sacred worship. Understand how faithful action and God's help lead to complete and joyous devotion."
 weight: 15
 ---
 

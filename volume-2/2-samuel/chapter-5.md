@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 5 | The Complete Matthew Henry Bible Commentary"
+title: "2 Samuel 5"
 linkTitle: "5"
-description: >
-  Explore 2 Samuel 5 to discover how David was anointed king over Israel, conquered Jerusalem, and secured divine victory over the Philistines through powerful providence. This comprehensive commentary reveals the foundational establishment of the Messiah's kingdom and the role of God in guiding historical events.
+description: "Explore 2 Samuel 5 to discover how David was anointed king over Israel, conquered Jerusalem, and secured divine victory over the Philistines through powerful providence. This comprehensive commentary reveals the foundational establishment of the Messiah's kingdom and the role of God in guiding historical events."
 weight: 5
 ---
 

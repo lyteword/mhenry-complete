@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 5 | The Complete Matthew Henry Bible Commentary"
+title: "2 Kings 5"
 linkTitle: "5"
-description: >
-  Discover the powerful miracles of Elisha in 2 Kings 5, featuring the dramatic cleansing of the Syrian leper Naaman. This chapter offers a profound lesson on the contrast between worldly pride and humble submission to God's divine grace. Learn how greed and deceit lead to devastating consequences, underscoring the importance of spiritual humility.
+description: "Discover the powerful miracles of Elisha in 2 Kings 5, featuring the dramatic cleansing of the Syrian leper Naaman. This chapter offers a profound lesson on the contrast between worldly pride and humble submission to God's divine grace. Learn how greed and deceit lead to devastating consequences, underscoring the importance of spiritual humility."
 weight: 5
 ---
 

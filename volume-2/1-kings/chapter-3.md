@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 3 | The Complete Matthew Henry Bible Commentary"
+title: "1 Kings 3"
 linkTitle: "3"
-description: >
-  Explore the profound wisdom of King Solomon in 1 Kings Chapter 3 through this in-depth Bible commentary. This analysis delves into Solomon's prayer for understanding, divine guidance, and the critical distinction between worldly power and true spiritual discernment. Discover powerful biblical lessons on seeking God's wisdom, the balance of grace and riches, and how godly judgment builds lasting, revered leadership.
+description: "Explore the profound wisdom of King Solomon in 1 Kings Chapter 3 through this in-depth Bible commentary. This analysis delves into Solomon's prayer for understanding, divine guidance, and the critical distinction between worldly power and true spiritual discernment. Discover powerful biblical lessons on seeking God's wisdom, the balance of grace and riches, and how godly judgment builds lasting, revered leadership."
 weight: 3
 ---
 

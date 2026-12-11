@@ -1,8 +1,7 @@
 ---
-title: "Joshua 9 | The Complete Matthew Henry Bible Commentary"
+title: "Joshua 9"
 linkTitle: "9"
-description: >
-  Dive deep into Joshua 9 and uncover the intricate story of the Gibeonites' fraudulent plea, revealing crucial theological insights on deception, covenant, and divine justice. Learn how this chapter illustrates the critical need for seeking God's counsel and the profound consequences of oaths, leading to a powerful lesson in faith and submission.
+description: "Dive deep into Joshua 9 and uncover the intricate story of the Gibeonites' fraudulent plea, revealing crucial theological insights on deception, covenant, and divine justice. Learn how this chapter illustrates the critical need for seeking God's counsel and the profound consequences of oaths, leading to a powerful lesson in faith and submission."
 weight: 9
 ---
 

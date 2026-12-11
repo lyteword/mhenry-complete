@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 26 | The Complete Matthew Henry Bible Commentary"
+title: "1 Samuel 26"
 linkTitle: "26"
-description: >
-  Dive deep into 1 Samuel 26 to explore the intense conflict between David and Saul. This detailed biblical commentary analyzes themes of loyalty, divine providence, and Saul's eventual repentance, offering profound insights into biblical leadership and the power of faith.
+description: "Dive deep into 1 Samuel 26 to explore the intense conflict between David and Saul. This detailed biblical commentary analyzes themes of loyalty, divine providence, and Saul's eventual repentance, offering profound insights into biblical leadership and the power of faith."
 weight: 26
 ---
 

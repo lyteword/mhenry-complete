@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 5 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 5"
 linkTitle: "5"
-description: >
-  Uncover the profound theological significance of 2 Chronicles 5, exploring the solemn dedication of the Ark of the Covenant into Solomon's new Temple. This expert commentary reveals the meaning behind the "cloud of glory," connecting the ancient ceremony to the true presence of Christ in the church today. Dive deep into this pivotal biblical event to understand the enduring power of worship and divine presence.
+description: "Uncover the profound theological significance of 2 Chronicles 5, exploring the solemn dedication of the Ark of the Covenant into Solomon's new Temple. This expert commentary reveals the meaning behind the \"cloud of glory,\" connecting the ancient ceremony to the true presence of Christ in the church today. Dive deep into this pivotal biblical event to understand the enduring power of worship and divine presence."
 weight: 5
 ---
 
