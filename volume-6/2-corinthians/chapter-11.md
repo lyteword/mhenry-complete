@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 11 | The Complete Matthew Henry Bible Commentary"
+title: "2 Corinthians 11"
 linkTitle: "11"
-description: >
-  Uncover the powerful defense of the Apostle Paul in 2 Corinthians Chapter 11 as he confronts false apostles who sought to undermine his authority. This deep dive explores Paul's qualifications, extraordinary labors, and profound sufferings, revealing the true cost of ministry and the unwavering commitment required to preach the Gospel. Discover the spiritual resilience and biblical truth behind enduring persecution and maintaining apostolic integrity.
+description: "Uncover the powerful defense of the Apostle Paul in 2 Corinthians Chapter 11 as he confronts false apostles who sought to undermine his authority. This deep dive explores Paul's qualifications, extraordinary labors, and profound sufferings, revealing the true cost of ministry and the unwavering commitment required to preach the Gospel. Discover the spiritual resilience and biblical truth behind enduring persecution and maintaining apostolic integrity."
 weight: 11
 ---
 

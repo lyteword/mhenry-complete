@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 16 | The Complete Matthew Henry Bible Commentary"
+title: "1 Corinthians 16"
 linkTitle: "16"
-description: >
-  Dive deep into 1 Corinthians 16 to unlock powerful insights on Christian stewardship, selfless charity, and maintaining unwavering faith in a challenging world. This commentary offers essential guidance on conduct, ministerial relationships, and the profound nature of love as taught by the Apostle Paul.
+description: "Dive deep into 1 Corinthians 16 to unlock powerful insights on Christian stewardship, selfless charity, and maintaining unwavering faith in a challenging world. This commentary offers essential guidance on conduct, ministerial relationships, and the profound nature of love as taught by the Apostle Paul."
 weight: 16
 ---
 

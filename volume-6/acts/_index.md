@@ -1,46 +1,11 @@
 ---
-title: "Acts | Matthew Henry Complete Commentary"
+title: "Acts"
 linkTitle: "Acts"
+description: "Read Matthew Henry's Complete Commentary on Acts."
+group: "New Testament"
 weight: 44
-description: >
-  Read commentary notes on Acts. We have with an abundant satisfaction seen the foundation of our holy religion laid in the history of our blessed Saviour, its great author, which was related and left upon record by four several inspired writers, who all agree in this sacred truth, and the incontestable proofs of it, that *Jesus is the Christ, the Son of the living God.* Upon this rock the Christian church is built.
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Acts
-
-## Table of Contents
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< card link="./chapter-4" title="Chapter 4" icon="book-open" >}}
-{{< card link="./chapter-5" title="Chapter 5" icon="book-open" >}}
-{{< card link="./chapter-6" title="Chapter 6" icon="book-open" >}}
-{{< card link="./chapter-7" title="Chapter 7" icon="book-open" >}}
-{{< card link="./chapter-8" title="Chapter 8" icon="book-open" >}}
-{{< card link="./chapter-9" title="Chapter 9" icon="book-open" >}}
-{{< card link="./chapter-10" title="Chapter 10" icon="book-open" >}}
-{{< card link="./chapter-11" title="Chapter 11" icon="book-open" >}}
-{{< card link="./chapter-12" title="Chapter 12" icon="book-open" >}}
-{{< card link="./chapter-13" title="Chapter 13" icon="book-open" >}}
-{{< card link="./chapter-14" title="Chapter 14" icon="book-open" >}}
-{{< card link="./chapter-15" title="Chapter 15" icon="book-open" >}}
-{{< card link="./chapter-16" title="Chapter 16" icon="book-open" >}}
-{{< card link="./chapter-17" title="Chapter 17" icon="book-open" >}}
-{{< card link="./chapter-18" title="Chapter 18" icon="book-open" >}}
-{{< card link="./chapter-19" title="Chapter 19" icon="book-open" >}}
-{{< card link="./chapter-20" title="Chapter 20" icon="book-open" >}}
-{{< card link="./chapter-21" title="Chapter 21" icon="book-open" >}}
-{{< card link="./chapter-22" title="Chapter 22" icon="book-open" >}}
-{{< card link="./chapter-23" title="Chapter 23" icon="book-open" >}}
-{{< card link="./chapter-24" title="Chapter 24" icon="book-open" >}}
-{{< card link="./chapter-25" title="Chapter 25" icon="book-open" >}}
-{{< card link="./chapter-26" title="Chapter 26" icon="book-open" >}}
-{{< card link="./chapter-27" title="Chapter 27" icon="book-open" >}}
-{{< card link="./chapter-28" title="Chapter 28" icon="book-open" >}}
-{{< /cards >}}
 
 ## Introduction
 
@@ -51,5 +16,3 @@ I\. As looking back to the preceding gospels, giving light to them, and greatly 
 II\. As looking forward to the following epistles, which are an explication of the gospels, which open the mysteries of Christ's death and resurrection, the history of which we had in the gospels. This book introduces them and is a key to them, as the history of David is to David's psalms. We are members of the Christian church, that *tabernacle of God among men,* and it is our honour and privilege that we are so. Now this book gives us an account of the framing and rearing of that tabernacle. The four gospels showed us how the foundation of that house was laid; this shows us how the superstructure began to be raised, 1. Among the Jews and Samaritans, which we have an account of in the former part of this book. 2. Among the Gentiles, which we have an account of in the latter part: from thence, and downward to our own day, we find the Christian church subsisting in a visible profession of faith in Christ, as the Son of God and Saviour of the world, made by his baptized disciples, incorporated into religious societies, statedly meeting in religious assemblies, attending on the apostles' doctrine, and joining in prayers and the breaking of bread, under the guidance and presidency of men that gave themselves to prayer and the ministry of the word, and in a spiritual communion with all in every place that do likewise. Such a body as this thee is now in the world, which we belong to: and, to our great satisfaction and honour, in this book we find the rise and origin of it, vastly different from the Jewish church, and erected upon its ruins; but undeniably appearing to be of God, and not of man. With what confidence and comfort may we proceed in, and adhere to, our Christian profession, as far as we find it agrees with this *pattern in the mount,* to which we ought religiously to conform and confine ourselves!
 
 Two things more are to be observed concerning this book:—(1.) The penman of it. It was written by Luke, who wrote the third of the four gospels, which bears his name; and who (as the learned Dr. Whitby shows) was, very probably, one of the seventy disciples, whose commission (Lu 10:1, etc.) was little inferior to that of the twelve apostles. This Luke was very much a companion of Paul in his services and sufferings. *Only Luke is with me,* 2Ti 4:11. We may know by his style in the latter part of this book when and where he was with him, for then he writes, We did so and so, as Ac 16:10,20:6; and thenceforward to the end of the book. He was with Paul in his dangerous voyage to Rome, when he was carried thither a prisoner, was with him when from his prison there he wrote his epistles to the Colossians and Philemon, in both which he is named. And it should seem that St. Luke wrote this history when he was with St. Paul at Rome, during his imprisonment there, and was assistant to him; for the history concludes with St. Paul's preaching there in his *own hired house.* (2.) The title of it: *The Acts of the Apostles; of the holy Apostles,* so the Greek copies generally read it, and so they are called, Re 18:20, *Rejoice over her you holy apostles.* One copy inscribes it, *The Acts of the Apostles by Luke the Evangelist.* [1.] It is the history of the apostles; yet there is in it the history of Stephen, Barnabas, and some other apostolical men, who, though not of the twelve, were endued with the same Spirit, and employed in the same work; and, of those that were apostles, it is the history of Peter and Paul only that is here recorded (and Paul was now of the twelve), Peter the apostle of the circumcision, and Paul the apostles of the Gentiles, Ga 2:7. But this suffices as a specimen of what the rest did in other places, pursuant to their commission, for there were none of them idle; and as we are to think what is related in the gospels concerning Christ sufficient, because Infinite Wisdom thought so, the same we are to think here concerning what is related of the apostles and their labours; for what more is told us from tradition of the labours and sufferings of the apostles, and the churches they planted, is altogether doubtful and uncertain, and what I think we cannot build upon with any satisfaction at all. This is *gold, silver,* and *precious stones,* built upon the *foundation:* that is *wood, hay, and stubble.* [2.] It is called their *acts,* or *doings; Gesta apostolorum;* so some. *Praxeis*—their practices of the lessons their Master had taught them. The apostles where active men; and though the wonders they did were by the word, yet they are fitly called *their acts;* they spoke, or rather the Spirit by them *spoke, and it was done.* The history is filled with their sermons and their sufferings; yet so much did they labour in their preaching, and so voluntarily did they expose themselves to sufferings, and such were their achievements by both, that they may very well be called their *acts.*
-
-

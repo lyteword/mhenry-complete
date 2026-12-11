@@ -1,8 +1,7 @@
 ---
-title: "Revelation 6 | The Complete Matthew Henry Bible Commentary"
+title: "Revelation 6"
 linkTitle: "6"
-description: >
-  Explore the profound theological meaning of Revelation Chapter 6 as we delve into the opening of the seals. Discover the escalating sequence of divine judgments—from Christ's conquering victory on the white horse to the terrible consequences of war, famine, and death. Uncover the ultimate vision of God's wrath and the unfolding of the end times through these powerful prophetic visions.
+description: "Explore the profound theological meaning of Revelation Chapter 6 as we delve into the opening of the seals. Discover the escalating sequence of divine judgments—from Christ's conquering victory on the white horse to the terrible consequences of war, famine, and death. Uncover the ultimate vision of God's wrath and the unfolding of the end times through these powerful prophetic visions."
 weight: 6
 ---
 

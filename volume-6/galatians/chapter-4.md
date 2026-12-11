@@ -1,8 +1,7 @@
 ---
-title: "Galatians 4 | The Complete Matthew Henry Bible Commentary"
+title: "Galatians 4"
 linkTitle: "4"
-description: >
-  Discover the profound truth of Galatians 4: Christians are freed from the bondage of the Law of Moses and adopted as sons and heirs of God through the grace of Christ. This chapter powerfully contrasts the old dispensation of legal bondage with the new liberty found in the Gospel, urging believers to reject works-based justification and embrace the spiritual freedom of being children of God. Learn how the Spirit of adoption empowers you to live in the grace and liberty Christ has secured for you.
+description: "Discover the profound truth of Galatians 4: Christians are freed from the bondage of the Law of Moses and adopted as sons and heirs of God through the grace of Christ. This chapter powerfully contrasts the old dispensation of legal bondage with the new liberty found in the Gospel, urging believers to reject works-based justification and embrace the spiritual freedom of being children of God. Learn how the Spirit of adoption empowers you to live in the grace and liberty Christ has secured for you."
 weight: 4
 ---
 

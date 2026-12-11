@@ -1,8 +1,7 @@
 ---
-title: "Acts 7 | The Complete Matthew Henry Bible Commentary"
+title: "Acts 7"
 linkTitle: "7"
-description: >
-  Explore the powerful defense of St. Stephen in Acts 7, where he uses the history of Abraham, Joseph, and Moses to prove that God's promises are fulfilled in Christ. This commentary offers deep insights into the Old Testament covenants, revealing how the nation's history points toward the ultimate deliverance and the true meaning of the law. Discover the profound connection between prophecy, persecution, and the coming of the Messiah.
+description: "Explore the powerful defense of St. Stephen in Acts 7, where he uses the history of Abraham, Joseph, and Moses to prove that God's promises are fulfilled in Christ. This commentary offers deep insights into the Old Testament covenants, revealing how the nation's history points toward the ultimate deliverance and the true meaning of the law. Discover the profound connection between prophecy, persecution, and the coming of the Messiah."
 weight: 7
 ---
 

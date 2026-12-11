@@ -1,8 +1,7 @@
 ---
-title: "Galatians 5 | The Complete Matthew Henry Bible Commentary"
+title: "Galatians 5"
 linkTitle: "5"
-description: >
-  Discover the powerful lessons of Galatians 5, exploring the vital spiritual struggle between the flesh and the spirit. Learn how to walk in the Spirit, cultivate the Fruits of the Spirit like love and peace, and stand firm in the liberty of Christ against the snares of sin and false teachings. This guide offers practical guidance for a vibrant and righteous Christian life.
+description: "Discover the powerful lessons of Galatians 5, exploring the vital spiritual struggle between the flesh and the spirit. Learn how to walk in the Spirit, cultivate the Fruits of the Spirit like love and peace, and stand firm in the liberty of Christ against the snares of sin and false teachings. This guide offers practical guidance for a vibrant and righteous Christian life."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Philippians 2 | The Complete Matthew Henry Bible Commentary"
+title: "Philippians 2"
 linkTitle: "2"
-description: >
-  Discover the profound lessons of Philippians Chapter 2, exploring the path to genuine Christian living through the example of Christ's supreme humility and love. This chapter powerfully exhorts believers to cultivate brotherly love, be lowly-minded, and diligently work out their own salvation with fear and trembling. Learn practical principles for maintaining a blameless conduct and finding joy in serving God's will.
+description: "Discover the profound lessons of Philippians Chapter 2, exploring the path to genuine Christian living through the example of Christ's supreme humility and love. This chapter powerfully exhorts believers to cultivate brotherly love, be lowly-minded, and diligently work out their own salvation with fear and trembling. Learn practical principles for maintaining a blameless conduct and finding joy in serving God's will."
 weight: 2
 ---
 

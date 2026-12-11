@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 1 | The Complete Matthew Henry Bible Commentary"
+title: "1 Thessalonians 1"
 linkTitle: "1"
-description: >
-  Dive deep into 1 Thessalonians Chapter 1 with this comprehensive Bible commentary. Explore Paul's profound thanksgiving for the Thessalonians' powerful faith, enduring love, and hope, and discover how the gospel spread through the power of the Holy Spirit. Understand the core principles of Christian living, eternal election, and the significance of waiting for Christ's return.
+description: "Dive deep into 1 Thessalonians Chapter 1 with this comprehensive Bible commentary. Explore Paul's profound thanksgiving for the Thessalonians' powerful faith, enduring love, and hope, and discover how the gospel spread through the power of the Holy Spirit. Understand the core principles of Christian living, eternal election, and the significance of waiting for Christ's return."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Philippians 4 | The Complete Matthew Henry Bible Commentary"
+title: "Philippians 4"
 linkTitle: "4"
-description: >
-  Dive into Philippians Chapter 4 to discover essential Christian duties, including how to maintain steadfastness, cultivate holy joy, and practice diligent prayer to find the peace of God. This powerful passage offers profound lessons on contentment, mutual support among believers, and how to seek a good name through moderation and gratitude.
+description: "Dive into Philippians Chapter 4 to discover essential Christian duties, including how to maintain steadfastness, cultivate holy joy, and practice diligent prayer to find the peace of God. This powerful passage offers profound lessons on contentment, mutual support among believers, and how to seek a good name through moderation and gratitude."
 weight: 4
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Acts 1 | The Complete Matthew Henry Bible Commentary"
+title: "Acts 1"
 linkTitle: "1"
-description: >
-  Dive deep into Acts Chapter 1 with this comprehensive Bible commentary to explore the profound events following Christ's ascension, including the irrefutable proofs of the resurrection and the promise of the Holy Spirit. Discover the foundational history of the early Christian church, the roles of the apostles, and the mission entrusted to them. Perfect for serious Bible study and understanding the origins of the Christian faith.
+description: "Dive deep into Acts Chapter 1 with this comprehensive Bible commentary to explore the profound events following Christ's ascension, including the irrefutable proofs of the resurrection and the promise of the Holy Spirit. Discover the foundational history of the early Christian church, the roles of the apostles, and the mission entrusted to them. Perfect for serious Bible study and understanding the origins of the Christian faith."
 weight: 1
 ---
 
