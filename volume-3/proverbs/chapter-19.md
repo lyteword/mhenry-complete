@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 19 | The Complete Matthew Henry Bible Commentary"
+title: "Proverbs 19"
 linkTitle: "19"
-description: >
-  Discover the profound wisdom of Proverbs 19, exploring the stark contrast between the integrity of the poor and the folly of the rich. Learn essential life lessons on gaining wisdom, avoiding rashness, and living with the fear of the Lord to secure true satisfaction and a blessed future.
+description: "Discover the profound wisdom of Proverbs 19, exploring the stark contrast between the integrity of the poor and the folly of the rich. Learn essential life lessons on gaining wisdom, avoiding rashness, and living with the fear of the Lord to secure true satisfaction and a blessed future."
 weight: 19
 ---
 

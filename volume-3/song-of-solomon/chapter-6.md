@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 6 | The Complete Matthew Henry Bible Commentary"
+title: "Song Of Solomon 6"
 linkTitle: "6"
-description: >
-  Discover the profound spiritual meaning of Song of Solomon Chapter 6. This commentary explores how the daughters of Jerusalem's quest for Christ leads to a deeper understanding of covenant love and the beauty of the Christian life. Learn how believers find their ultimate peace and strength by recognizing the church as the "heavenly Jerusalem"—a beautiful, powerful army of faith. Optimize your spiritual journey and explore the passionate devotion of Christ to His people.
+description: "Discover the profound spiritual meaning of Song of Solomon Chapter 6. This commentary explores how the daughters of Jerusalem's quest for Christ leads to a deeper understanding of covenant love and the beauty of the Christian life. Learn how believers find their ultimate peace and strength by recognizing the church as the \"heavenly Jerusalem\"—a beautiful, powerful army of faith. Optimize your spiritual journey and explore the passionate devotion of Christ to His people."
 weight: 6
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 7 | The Complete Matthew Henry Bible Commentary"
+title: "Song Of Solomon 7"
 linkTitle: "7"
-description: >
-  Explore the profound beauty of the Church as described in Song of Solomon 7, where Christ expresses His deep love and delight in His believers. This commentary delves into powerful biblical metaphors—from jewels to grapes—to show the incredible intimacy between Christ and His people, encouraging readers to seek deeper communion and self-examination.
+description: "Explore the profound beauty of the Church as described in Song of Solomon 7, where Christ expresses His deep love and delight in His believers. This commentary delves into powerful biblical metaphors—from jewels to grapes—to show the incredible intimacy between Christ and His people, encouraging readers to seek deeper communion and self-examination."
 weight: 7
 ---
 

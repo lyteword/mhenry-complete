@@ -1,8 +1,7 @@
 ---
-title: "Psalm 146 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 146"
 linkTitle: "146"
-description: >
-  Discover Psalm 146, a powerful psalm of praise that urges us to place our trust not in fleeting human rulers, but in the mighty God. This scripture highlights God's omnipotence—as the Creator, Judge of the oppressed, and eternal King—offering profound hope for those who rely on His everlasting grace and promises.
+description: "Discover Psalm 146, a powerful psalm of praise that urges us to place our trust not in fleeting human rulers, but in the mighty God. This scripture highlights God's omnipotence—as the Creator, Judge of the oppressed, and eternal King—offering profound hope for those who rely on His everlasting grace and promises."
 weight: 146
 ---
 

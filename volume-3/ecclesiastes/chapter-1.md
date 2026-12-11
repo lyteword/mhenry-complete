@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 1 | The Complete Matthew Henry Bible Commentary"
+title: "Ecclesiastes 1"
 linkTitle: "1"
-description: >
-  Discover the profound truth of Ecclesiastes: why all worldly pursuits, material wealth, and the endless search for human knowledge are ultimately vanity. This chapter explores the futility of labor, the fleeting nature of life, and the unsatisfying nature of earthly satisfaction. Learn how to shift your focus from temporary achievements to the enduring wisdom found in spiritual life.
+description: "Discover the profound truth of Ecclesiastes: why all worldly pursuits, material wealth, and the endless search for human knowledge are ultimately vanity. This chapter explores the futility of labor, the fleeting nature of life, and the unsatisfying nature of earthly satisfaction. Learn how to shift your focus from temporary achievements to the enduring wisdom found in spiritual life."
 weight: 1
 ---
 

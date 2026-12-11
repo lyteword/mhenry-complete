@@ -1,8 +1,7 @@
 ---
-title: "Psalm 79 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 79"
 linkTitle: "79"
-description: >
-  Explore Psalm 79, a profound biblical lament detailing the devastating destruction of Jerusalem and the temple by the Chaldeans. This powerful text explores themes of national suffering, the consequences of sin, and the desperate, yet faith-filled, petition for God's mercy and deliverance. Discover how this ancient psalm offers deep theological insights into prayer, forgiveness, and finding hope amidst tribulation.
+description: "Explore Psalm 79, a profound biblical lament detailing the devastating destruction of Jerusalem and the temple by the Chaldeans. This powerful text explores themes of national suffering, the consequences of sin, and the desperate, yet faith-filled, petition for God's mercy and deliverance. Discover how this ancient psalm offers deep theological insights into prayer, forgiveness, and finding hope amidst tribulation."
 weight: 79
 ---
 

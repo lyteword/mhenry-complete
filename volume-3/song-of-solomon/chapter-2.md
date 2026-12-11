@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 2 | The Complete Matthew Henry Bible Commentary"
+title: "Song Of Solomon 2"
 linkTitle: "2"
-description: >
-  Discover the profound beauty of Christ's love as explored in Song of Solomon 2. This commentary delves into how believers are like lilies among thorns, finding deep comfort in communion with Christ, and receiving an urgent call to pursue purity and hope. Embrace the encouragement to overcome spiritual distractions and anticipate the glorious day of His return.
+description: "Discover the profound beauty of Christ's love as explored in Song of Solomon 2. This commentary delves into how believers are like lilies among thorns, finding deep comfort in communion with Christ, and receiving an urgent call to pursue purity and hope. Embrace the encouragement to overcome spiritual distractions and anticipate the glorious day of His return."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 98 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 98"
 linkTitle: "98"
-description: >
-  Explore Psalm 98, a powerful prophecy detailing the kingdom of the Messiah's triumph and the establishment of salvation in the world. Discover the wonders wrought by Christ's victory and the universal salvation revealed to the Gentiles. Sing a new song of praise and experience the profound joy of God's triumphant reign.
+description: "Explore Psalm 98, a powerful prophecy detailing the kingdom of the Messiah's triumph and the establishment of salvation in the world. Discover the wonders wrought by Christ's victory and the universal salvation revealed to the Gentiles. Sing a new song of praise and experience the profound joy of God's triumphant reign."
 weight: 98
 ---
 

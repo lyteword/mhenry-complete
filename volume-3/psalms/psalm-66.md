@@ -1,8 +1,7 @@
 ---
-title: "Psalm 66 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 66"
 linkTitle: "66"
-description: >
-  Discover Psalm 66, a profound thanksgiving psalm calling all nations to praise God for His sovereign power and incredible works in creation. Explore themes of divine deliverance from trials, the profound comfort of His mercy, and the importance of sincere prayer. This scripture inspires a heart of gratitude and a call to worship in every aspect of life.
+description: "Discover Psalm 66, a profound thanksgiving psalm calling all nations to praise God for His sovereign power and incredible works in creation. Explore themes of divine deliverance from trials, the profound comfort of His mercy, and the importance of sincere prayer. This scripture inspires a heart of gratitude and a call to worship in every aspect of life."
 weight: 66
 ---
 

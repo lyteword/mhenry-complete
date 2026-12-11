@@ -1,8 +1,7 @@
 ---
-title: "Psalm 144 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 144"
 linkTitle: "144"
-description: >
-  Explore Psalm 144 to discover profound reflections on God's strength, His protection against enemies, and the deep desire for national and personal prosperity. This powerful psalm encourages believers to acknowledge divine goodness, pray for victory, and seek lasting peace, revealing how true faith leads to abundant blessings.
+description: "Explore Psalm 144 to discover profound reflections on God's strength, His protection against enemies, and the deep desire for national and personal prosperity. This powerful psalm encourages believers to acknowledge divine goodness, pray for victory, and seek lasting peace, revealing how true faith leads to abundant blessings."
 weight: 144
 ---
 

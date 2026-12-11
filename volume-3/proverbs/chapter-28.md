@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 28 | The Complete Matthew Henry Bible Commentary"
+title: "Proverbs 28"
 linkTitle: "28"
-description: >
-  Discover the profound moral wisdom of Proverbs 28, contrasting the fleeting fear of the wicked with the enduring boldness of the righteous. This chapter offers timeless guidance on achieving life security through integrity, understanding the dangers of greed and oppression, and realizing that true wisdom secures lasting prosperity. Learn how to walk uprightly and secure a blessed future by prioritizing faith over false security.
+description: "Discover the profound moral wisdom of Proverbs 28, contrasting the fleeting fear of the wicked with the enduring boldness of the righteous. This chapter offers timeless guidance on achieving life security through integrity, understanding the dangers of greed and oppression, and realizing that true wisdom secures lasting prosperity. Learn how to walk uprightly and secure a blessed future by prioritizing faith over false security."
 weight: 28
 ---
 

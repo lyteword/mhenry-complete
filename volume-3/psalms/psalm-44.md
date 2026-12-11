@@ -1,8 +1,7 @@
 ---
-title: "Psalm 44 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 44"
 linkTitle: "44"
-description: >
-  Explore Psalm 44, a deep commentary on faith during persecution and captivity. This psalm guides believers through remembering God's past mercies, maintaining integrity amidst suffering, and earnestly petitioning the throne of grace for divine relief and ultimate redemption. Find encouragement and steadfast hope in this powerful biblical reflection on trials and deliverance.
+description: "Explore Psalm 44, a deep commentary on faith during persecution and captivity. This psalm guides believers through remembering God's past mercies, maintaining integrity amidst suffering, and earnestly petitioning the throne of grace for divine relief and ultimate redemption. Find encouragement and steadfast hope in this powerful biblical reflection on trials and deliverance."
 weight: 44
 ---
 

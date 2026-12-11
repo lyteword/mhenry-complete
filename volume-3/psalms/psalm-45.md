@@ -1,8 +1,7 @@
 ---
-title: "Psalm 45 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 45"
 linkTitle: "45"
-description: >
-  Discover the profound prophecy of Psalm 45, revealing Jesus Christ as the glorious Royal Bridegroom and the Church as the eternal Bride. Explore the transcendent excellency of Christ's love, his victorious government, and the splendor of his reign. Uncover the deep theological truths of the Messiah's glory and the destiny of the redeemed.
+description: "Discover the profound prophecy of Psalm 45, revealing Jesus Christ as the glorious Royal Bridegroom and the Church as the eternal Bride. Explore the transcendent excellency of Christ's love, his victorious government, and the splendor of his reign. Uncover the deep theological truths of the Messiah's glory and the destiny of the redeemed."
 weight: 45
 ---
 

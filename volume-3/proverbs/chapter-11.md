@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 11 | The Complete Matthew Henry Bible Commentary"
+title: "Proverbs 11"
 linkTitle: "11"
-description: >
-  Unlock the timeless wisdom of Proverbs 11 and discover the core principles of a flourishing life. This chapter reveals how integrity, humility, and generosity serve as the surest path to success, guiding you away from the pitfalls of deceit, pride, and malice. Learn how righteousness delivers you from ruin and how a wise heart leads to lasting reward.
+description: "Unlock the timeless wisdom of Proverbs 11 and discover the core principles of a flourishing life. This chapter reveals how integrity, humility, and generosity serve as the surest path to success, guiding you away from the pitfalls of deceit, pride, and malice. Learn how righteousness delivers you from ruin and how a wise heart leads to lasting reward."
 weight: 11
 ---
 

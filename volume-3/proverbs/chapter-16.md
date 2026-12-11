@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 16 | The Complete Matthew Henry Bible Commentary"
+title: "Proverbs 16"
 linkTitle: "16"
-description: >
-  Discover the profound truth of Proverbs 16: The Sovereignty of Divine Providence teaches us that while we plan our ways, the ultimate outcome rests in God's hands. Learn how cultivating wisdom, practicing humility, and committing your works to the Lord leads to lasting peace, true understanding, and a life established by divine direction. Unlock the secrets to navigating life's challenges through faith and righteous living.
+description: "Discover the profound truth of Proverbs 16: The Sovereignty of Divine Providence teaches us that while we plan our ways, the ultimate outcome rests in God's hands. Learn how cultivating wisdom, practicing humility, and committing your works to the Lord leads to lasting peace, true understanding, and a life established by divine direction. Unlock the secrets to navigating life's challenges through faith and righteous living."
 weight: 16
 ---
 

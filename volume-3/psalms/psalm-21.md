@@ -1,8 +1,7 @@
 ---
-title: "Psalm 21 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 21"
 linkTitle: "21"
-description: >
-  Explore Psalm 21, a powerful reflection on thanksgiving for God's blessings and the king's triumph. This commentary reveals profound themes of trusting in God's strength and finding ultimate hope in the victory of the Messiah over all enemies. Discover deep encouragement and spiritual assurance in this inspiring passage about God's mercy and power.
+description: "Explore Psalm 21, a powerful reflection on thanksgiving for God's blessings and the king's triumph. This commentary reveals profound themes of trusting in God's strength and finding ultimate hope in the victory of the Messiah over all enemies. Discover deep encouragement and spiritual assurance in this inspiring passage about God's mercy and power."
 weight: 21
 ---
 

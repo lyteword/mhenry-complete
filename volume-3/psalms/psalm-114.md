@@ -1,8 +1,7 @@
 ---
-title: "Psalm 114 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 114"
 linkTitle: "114"
-description: >
-  Celebrate the incredible deliverance of Israel from Egypt in Psalm 114, a powerful testament to God's awe-inspiring power and mercy. This psalm recounts the miraculous parting of the Red Sea and the provision of water from the rock, serving as a profound reminder of God's faithfulness. Discover how this ancient story applies directly to our personal redemption through Christ and how to find unwavering trust in God during life's greatest challenges.
+description: "Celebrate the incredible deliverance of Israel from Egypt in Psalm 114, a powerful testament to God's awe-inspiring power and mercy. This psalm recounts the miraculous parting of the Red Sea and the provision of water from the rock, serving as a profound reminder of God's faithfulness. Discover how this ancient story applies directly to our personal redemption through Christ and how to find unwavering trust in God during life's greatest challenges."
 weight: 114
 ---
 
