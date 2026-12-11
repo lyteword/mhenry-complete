@@ -1,8 +1,7 @@
 ---
-title: "Genesis 3 | The Complete Matthew Henry Bible Commentary"
+title: "Genesis 3"
 linkTitle: "3"
-description: >
-  Dive into the foundational narrative of the Fall of Man in Genesis 3. This detailed commentary analyzes the subtle tactics of the serpent, the nature of temptation, and the devastating consequences of human disobedience. Essential reading for understanding the origins of sin, human nature, and the relationship between humanity and God.
+description: "Dive into the foundational narrative of the Fall of Man in Genesis 3. This detailed commentary analyzes the subtle tactics of the serpent, the nature of temptation, and the devastating consequences of human disobedience. Essential reading for understanding the origins of sin, human nature, and the relationship between humanity and God."
 weight: 3
 ---
 

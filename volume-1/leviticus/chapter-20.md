@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 20 | The Complete Matthew Henry Bible Commentary"
+title: "Leviticus 20"
 linkTitle: "20"
-description: >
-  Discover the stringent moral laws of Leviticus Chapter 20, detailing capital crimes such as idolatry, incest, and sexual immorality. This chapter powerfully emphasizes the necessity of holiness and obedience to maintain God's covenant standards. Explore the severe consequences prescribed by divine law for transgressions against purity and sanctity.
+description: "Discover the stringent moral laws of Leviticus Chapter 20, detailing capital crimes such as idolatry, incest, and sexual immorality. This chapter powerfully emphasizes the necessity of holiness and obedience to maintain God's covenant standards. Explore the severe consequences prescribed by divine law for transgressions against purity and sanctity."
 weight: 20
 ---
 

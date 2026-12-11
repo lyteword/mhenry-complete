@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 4 | The Complete Matthew Henry Bible Commentary"
+title: "Leviticus 4"
 linkTitle: "4"
-description: >
-  Explore Leviticus Chapter 4 to deeply understand the Law of the Sin-Offering, examining how atonement was provided for sins committed through ignorance. This powerful commentary explores the profound theological significance of blood sacrifice, revealing how this ancient ritual foreshadows Christ's perfect, once-for-all sacrifice and ultimate forgiveness. Discover the timeless principles of repentance and redemption found in this essential biblical passage.
+description: "Explore Leviticus Chapter 4 to deeply understand the Law of the Sin-Offering, examining how atonement was provided for sins committed through ignorance. This powerful commentary explores the profound theological significance of blood sacrifice, revealing how this ancient ritual foreshadows Christ's perfect, once-for-all sacrifice and ultimate forgiveness. Discover the timeless principles of repentance and redemption found in this essential biblical passage."
 weight: 4
 ---
 

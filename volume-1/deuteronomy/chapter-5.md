@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 5 | The Complete Matthew Henry Bible Commentary"
+title: "Deuteronomy 5"
 linkTitle: "5"
-description: >
-  Dive deep into Deuteronomy 5 with this expert commentary to unlock the profound meaning behind the Ten Commandments and the covenant relationship with God. Discover the significance of Moses as the mediator and learn how faithful obedience leads to a blessed and long life. Explore the powerful themes of divine law, covenant, and spiritual guidance for a deeper understanding of scripture.
+description: "Dive deep into Deuteronomy 5 with this expert commentary to unlock the profound meaning behind the Ten Commandments and the covenant relationship with God. Discover the significance of Moses as the mediator and learn how faithful obedience leads to a blessed and long life. Explore the powerful themes of divine law, covenant, and spiritual guidance for a deeper understanding of scripture."
 weight: 5
 ---
 

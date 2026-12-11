@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 24 | The Complete Matthew Henry Bible Commentary"
+title: "Deuteronomy 24"
 linkTitle: "24"
-description: >
-  Explore Deuteronomy 24 to uncover ancient laws on family matters, including strict rules governing divorce, pledges, and the rights of servants. This chapter delves into profound social ethics, emphasizing the necessity of justice for the poor, the dangers of oppression, and the importance of charity and generosity. Discover how divine law balances strict regulation with mercy to ensure fairness in society.
+description: "Explore Deuteronomy 24 to uncover ancient laws on family matters, including strict rules governing divorce, pledges, and the rights of servants. This chapter delves into profound social ethics, emphasizing the necessity of justice for the poor, the dangers of oppression, and the importance of charity and generosity. Discover how divine law balances strict regulation with mercy to ensure fairness in society."
 weight: 24
 ---
 

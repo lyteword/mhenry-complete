@@ -1,8 +1,7 @@
 ---
-title: "Genesis 38 | The Complete Matthew Henry Bible Commentary"
+title: "Genesis 38"
 linkTitle: "38"
-description: >
-  Explore the dramatic narrative of Genesis 38, detailing Judah's scandalous actions, including his incest with Tamar and the subsequent shame. Discover how this pivotal story unfolds the lineage that leads to the Messiah, highlighting themes of sin, grace, and divine providence in this powerful chapter.
+description: "Explore the dramatic narrative of Genesis 38, detailing Judah's scandalous actions, including his incest with Tamar and the subsequent shame. Discover how this pivotal story unfolds the lineage that leads to the Messiah, highlighting themes of sin, grace, and divine providence in this powerful chapter."
 weight: 38
 ---
 

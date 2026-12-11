@@ -1,8 +1,7 @@
 ---
-title: "Exodus 18 | The Complete Matthew Henry Bible Commentary"
+title: "Exodus 18"
 linkTitle: "18"
-description: >
-  Explore Exodus Chapter 18 to discover the wisdom behind Moses's leadership. Learn how Jethro, his father-in-law, advised Moses on establishing an efficient judicial system for Israel by delegating authority to lesser magistrates. This chapter highlights the importance of wise counsel and prudent governance in leading a nation.
+description: "Explore Exodus Chapter 18 to discover the wisdom behind Moses's leadership. Learn how Jethro, his father-in-law, advised Moses on establishing an efficient judicial system for Israel by delegating authority to lesser magistrates. This chapter highlights the importance of wise counsel and prudent governance in leading a nation."
 weight: 18
 ---
 

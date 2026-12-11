@@ -1,8 +1,7 @@
 ---
-title: "Numbers 1 | The Complete Matthew Henry Bible Commentary"
+title: "Numbers 1"
 linkTitle: "1"
-description: >
-  Uncover the profound theological and administrative significance of Numbers Chapter 1 in this detailed biblical commentary. Explore Moses' commission to number the Israelites, revealing how this census proves God's divine promise of His multiplying seed and demonstrates His meticulous providence. Discover the distinct, sacred role of the Levites and the overarching structure of the nascent kingdom of Israel.
+description: "Uncover the profound theological and administrative significance of Numbers Chapter 1 in this detailed biblical commentary. Explore Moses' commission to number the Israelites, revealing how this census proves God's divine promise of His multiplying seed and demonstrates His meticulous providence. Discover the distinct, sacred role of the Levites and the overarching structure of the nascent kingdom of Israel."
 weight: 1
 ---
 

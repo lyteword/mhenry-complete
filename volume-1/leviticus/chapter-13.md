@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 13 | The Complete Matthew Henry Bible Commentary"
+title: "Leviticus 13"
 linkTitle: "13"
-description: >
-  Explore Leviticus Chapter 13 to uncover the intricate biblical law concerning leprosy, detailing the priest's judgment criteria and the profound spiritual meaning behind this ceremonial uncleanness. This deep dive explores how physical affliction reflects moral pollution, highlighting the ultimate cleansing power of Christ's grace over sin.
+description: "Explore Leviticus Chapter 13 to uncover the intricate biblical law concerning leprosy, detailing the priest's judgment criteria and the profound spiritual meaning behind this ceremonial uncleanness. This deep dive explores how physical affliction reflects moral pollution, highlighting the ultimate cleansing power of Christ's grace over sin."
 weight: 13
 ---
 

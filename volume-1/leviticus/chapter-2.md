@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 2 | The Complete Matthew Henry Bible Commentary"
+title: "Leviticus 2"
 linkTitle: "2"
-description: >
-  Explore Leviticus Chapter 2 to understand the detailed laws governing the ancient Israelite meat-offering, including specific requirements for flour, oil, and frankincense. Discover the profound spiritual significance behind these sacrificial rules, such as the role of salt and the prohibition of leaven, connecting ancient practice to modern devotion.
+description: "Explore Leviticus Chapter 2 to understand the detailed laws governing the ancient Israelite meat-offering, including specific requirements for flour, oil, and frankincense. Discover the profound spiritual significance behind these sacrificial rules, such as the role of salt and the prohibition of leaven, connecting ancient practice to modern devotion."
 weight: 2
 ---
 

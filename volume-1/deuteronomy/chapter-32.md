@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 32 | The Complete Matthew Henry Bible Commentary"
+title: "Deuteronomy 32"
 linkTitle: "32"
-description: >
-  Dive deep into Deuteronomy 32 with this comprehensive commentary, exploring the powerful Song of Moses that serves as a standing admonition to Israel. This analysis reveals the profound character of God—the Rock of perfect justice—contrasted sharply with the corruption and ingratitude of the people. Discover the biblical prophecies of divine judgment, the call for true devotion, and the enduring lessons on covenant faithfulness.
+description: "Dive deep into Deuteronomy 32 with this comprehensive commentary, exploring the powerful Song of Moses that serves as a standing admonition to Israel. This analysis reveals the profound character of God—the Rock of perfect justice—contrasted sharply with the corruption and ingratitude of the people. Discover the biblical prophecies of divine judgment, the call for true devotion, and the enduring lessons on covenant faithfulness."
 weight: 32
 ---
 

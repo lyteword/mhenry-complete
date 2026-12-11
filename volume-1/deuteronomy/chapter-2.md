@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 2 | The Complete Matthew Henry Bible Commentary"
+title: "Deuteronomy 2"
 linkTitle: "2"
-description: >
-  Explore Deuteronomy Chapter 2 with this detailed biblical commentary to understand Moses' instructions for Israel's journey to Canaan. Discover the divine providence behind conquering Sihon and navigating complex relations with the Moabites, Edomites, and Ammonites. Learn profound lessons on obedience, warfare, and God's ultimate plan for Israel's destiny.
+description: "Explore Deuteronomy Chapter 2 with this detailed biblical commentary to understand Moses' instructions for Israel's journey to Canaan. Discover the divine providence behind conquering Sihon and navigating complex relations with the Moabites, Edomites, and Ammonites. Learn profound lessons on obedience, warfare, and God's ultimate plan for Israel's destiny."
 weight: 2
 ---
 

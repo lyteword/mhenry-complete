@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 9 | The Complete Matthew Henry Bible Commentary"
+title: "Deuteronomy 9"
 linkTitle: "9"
-description: >
-  Explore Deuteronomy Chapter 9 through this in-depth commentary to grasp Moses's powerful message about Israel's unworthiness. This analysis delves into themes of self-righteousness, past rebellions like the golden calf incident, and the profound theological truth that God's blessings are rooted in His mercy, not human merit. Discover why recognizing our sinfulness is essential for understanding God's incredible grace and covenant faithfulness.
+description: "Explore Deuteronomy Chapter 9 through this in-depth commentary to grasp Moses's powerful message about Israel's unworthiness. This analysis delves into themes of self-righteousness, past rebellions like the golden calf incident, and the profound theological truth that God's blessings are rooted in His mercy, not human merit. Discover why recognizing our sinfulness is essential for understanding God's incredible grace and covenant faithfulness."
 weight: 9
 ---
 

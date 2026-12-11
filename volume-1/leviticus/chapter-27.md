@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 27 | The Complete Matthew Henry Bible Commentary"
+title: "Leviticus 27"
 linkTitle: "27"
-description: >
-  Uncover the profound legal and spiritual wisdom of Leviticus 27. This commentary meticulously breaks down the rules for singular vows, sanctifying property, and tithes, offering deep insights into ancient Israel's dedication rituals. Learn how these ancient laws illuminate the path toward true free-will offerings and the Gospel message.
+description: "Uncover the profound legal and spiritual wisdom of Leviticus 27. This commentary meticulously breaks down the rules for singular vows, sanctifying property, and tithes, offering deep insights into ancient Israel's dedication rituals. Learn how these ancient laws illuminate the path toward true free-will offerings and the Gospel message."
 weight: 27
 ---
 
