@@ -1,8 +1,7 @@
 ---
-title: "Mark 13 | The Complete Matthew Henry Bible Commentary"
+title: "Mark 13"
 linkTitle: "13"
-description: >
-  Uncover the profound prophecies of Mark 13 in this comprehensive commentary. Explore detailed insights into the destruction of Jerusalem, the rise of deceivers, and the signs of the end of the world. Learn the crucial lessons on watchfulness and spiritual preparation for Christ's Second Coming.
+description: "Uncover the profound prophecies of Mark 13 in this comprehensive commentary. Explore detailed insights into the destruction of Jerusalem, the rise of deceivers, and the signs of the end of the world. Learn the crucial lessons on watchfulness and spiritual preparation for Christ's Second Coming."
 weight: 13
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Matthew 18 | The Complete Matthew Henry Bible Commentary"
+title: "Matthew 18"
 linkTitle: "18"
-description: >
-  Discover the profound spiritual wisdom of Matthew 18, focusing on the path to true greatness through radical humility and the necessity of conversion. This expert commentary provides practical, actionable guidance on navigating personal conflict, understanding church discipline, and preserving the purity and order of the Christian community. Learn how to apply Christ's tender care for every believer to build a life rooted in grace and righteous conduct.
+description: "Discover the profound spiritual wisdom of Matthew 18, focusing on the path to true greatness through radical humility and the necessity of conversion. This expert commentary provides practical, actionable guidance on navigating personal conflict, understanding church discipline, and preserving the purity and order of the Christian community. Learn how to apply Christ's tender care for every believer to build a life rooted in grace and righteous conduct."
 weight: 18
 ---
 

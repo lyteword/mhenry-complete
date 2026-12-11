@@ -1,8 +1,7 @@
 ---
-title: "Luke 20 | The Complete Matthew Henry Bible Commentary"
+title: "Luke 20"
 linkTitle: "20"
-description: >
-  Dive deep into Luke Chapter 20 with this expert commentary, exploring Christ's definitive answers regarding his authority, the profound Parable of the Vineyard, and the ultimate truth of the Resurrection. Uncover powerful lessons on spiritual responsibility and a stark warning against the hypocrisy of the scribes, ensuring you grasp the core Christian doctrines that shape eternal life.
+description: "Dive deep into Luke Chapter 20 with this expert commentary, exploring Christ's definitive answers regarding his authority, the profound Parable of the Vineyard, and the ultimate truth of the Resurrection. Uncover powerful lessons on spiritual responsibility and a stark warning against the hypocrisy of the scribes, ensuring you grasp the core Christian doctrines that shape eternal life."
 weight: 20
 ---
 

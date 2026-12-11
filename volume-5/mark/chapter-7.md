@@ -1,8 +1,7 @@
 ---
-title: "Mark 7 | The Complete Matthew Henry Bible Commentary"
+title: "Mark 7"
 linkTitle: "7"
-description: >
-  Dive deep into Mark 7 to understand Christ's profound teaching on internal purification versus external tradition. This chapter explores the true source of defilement and showcases Christ's boundless mercy through compelling stories like the Syrophenician woman and the miraculous cure of the deaf and dumb. Discover how to discern genuine faith from mere ritual and embrace God's universal compassion.
+description: "Dive deep into Mark 7 to understand Christ's profound teaching on internal purification versus external tradition. This chapter explores the true source of defilement and showcases Christ's boundless mercy through compelling stories like the Syrophenician woman and the miraculous cure of the deaf and dumb. Discover how to discern genuine faith from mere ritual and embrace God's universal compassion."
 weight: 7
 ---
 

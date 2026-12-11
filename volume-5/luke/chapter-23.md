@@ -1,8 +1,7 @@
 ---
-title: "Luke 23 | The Complete Matthew Henry Bible Commentary"
+title: "Luke 23"
 linkTitle: "23"
-description: >
-  Uncover the profound theological narrative of Luke 23, tracing the journey from Jesus' unjust trial to his ultimate sacrifice on the cross. This expert commentary explores themes of political malice, the power of forgiveness, and the transformative grace found even in the moments of deepest suffering. Essential reading for in-depth Bible study and understanding the core of Christian faith.
+description: "Uncover the profound theological narrative of Luke 23, tracing the journey from Jesus' unjust trial to his ultimate sacrifice on the cross. This expert commentary explores themes of political malice, the power of forgiveness, and the transformative grace found even in the moments of deepest suffering. Essential reading for in-depth Bible study and understanding the core of Christian faith."
 weight: 23
 ---
 

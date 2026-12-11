@@ -1,8 +1,7 @@
 ---
-title: "Luke 3 | The Complete Matthew Henry Bible Commentary"
+title: "Luke 3"
 linkTitle: "3"
-description: >
-  Dive deep into the Luke 3 commentary to explore the powerful ministry of John the Baptist and the profound meaning of his baptism. Discover how this chapter sets the stage for the Messiah's arrival and unveils the divine genealogy of Christ, revealing his unique nature as the Son of God.
+description: "Dive deep into the Luke 3 commentary to explore the powerful ministry of John the Baptist and the profound meaning of his baptism. Discover how this chapter sets the stage for the Messiah's arrival and unveils the divine genealogy of Christ, revealing his unique nature as the Son of God."
 weight: 3
 ---
 
