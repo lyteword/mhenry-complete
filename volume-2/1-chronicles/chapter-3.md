@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 3 | The Complete Matthew Henry Bible Commentary"
+title: "1 Chronicles 3"
 linkTitle: "3"
-description: >
-  Uncover the illustrious Family of David in this in-depth commentary, tracing the royal lineage through his sons and successors. Explore the profound connection between this pivotal biblical history and the promised Messiah, offering deep insights into ancient Israelite genealogy and prophetic scripture. Perfect for Bible study and understanding the foundation of the New Testament.
+description: "Uncover the illustrious Family of David in this in-depth commentary, tracing the royal lineage through his sons and successors. Explore the profound connection between this pivotal biblical history and the promised Messiah, offering deep insights into ancient Israelite genealogy and prophetic scripture. Perfect for Bible study and understanding the foundation of the New Testament."
 weight: 3
 ---
 

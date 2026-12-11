@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 3 | The Complete Matthew Henry Bible Commentary"
+title: "Leviticus 3"
 linkTitle: "3"
-description: >
-  Explore Leviticus Chapter 3 to uncover the profound biblical laws concerning peace-offerings—whether of the herd or the flock. This commentary delves into the spiritual significance of these ancient sacrificial rites, exploring how peace signifies reconciliation and thanksgiving, and ultimately connecting these practices to Christ as our perfect peace-offering. Discover the deep theological meaning behind these sacrificial laws and their relevance to modern faith.
+description: "Explore Leviticus Chapter 3 to uncover the profound biblical laws concerning peace-offerings—whether of the herd or the flock. This commentary delves into the spiritual significance of these ancient sacrificial rites, exploring how peace signifies reconciliation and thanksgiving, and ultimately connecting these practices to Christ as our perfect peace-offering. Discover the deep theological meaning behind these sacrificial laws and their relevance to modern faith."
 weight: 3
 ---
 

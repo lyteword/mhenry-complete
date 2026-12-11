@@ -1,8 +1,7 @@
 ---
-title: "Genesis 45 | The Complete Matthew Henry Bible Commentary"
+title: "Genesis 45"
 linkTitle: "45"
-description: >
-  Dive into Genesis Chapter 45 to explore the powerful story of Joseph's self-discovery and the profound role of divine providence. This commentary highlights themes of forgiveness, reconciliation, and enduring hope amidst famine, offering deep spiritual lessons for modern life.
+description: "Dive into Genesis Chapter 45 to explore the powerful story of Joseph's self-discovery and the profound role of divine providence. This commentary highlights themes of forgiveness, reconciliation, and enduring hope amidst famine, offering deep spiritual lessons for modern life."
 weight: 45
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 3 | The Complete Matthew Henry Bible Commentary"
+title: "Zechariah 3"
 linkTitle: "3"
-description: >
-  Explore the profound theological meaning of Zechariah Chapter 3. This commentary reveals how Joshua's purification foreshadows Jesus Christ as the ultimate High Priest, who removes our sin and restores our standing. Discover the powerful promises of redemption, sanctification, and the sweet fellowship awaiting believers in His reign.
+description: "Explore the profound theological meaning of Zechariah Chapter 3. This commentary reveals how Joshua's purification foreshadows Jesus Christ as the ultimate High Priest, who removes our sin and restores our standing. Discover the powerful promises of redemption, sanctification, and the sweet fellowship awaiting believers in His reign."
 weight: 3
 ---
 

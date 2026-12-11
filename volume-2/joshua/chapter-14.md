@@ -1,8 +1,7 @@
 ---
-title: "Joshua 14 | The Complete Matthew Henry Bible Commentary"
+title: "Joshua 14"
 linkTitle: "14"
-description: >
-  Dive into Joshua chapter 14 to understand the biblical process of land distribution and the profound significance of covenant faithfulness. This commentary explores Caleb's powerful petition for Hebron, revealing how unwavering trust in God's promise secured his inheritance through obedience, not just by chance. Discover deep insights into divine providence, the power of faith, and the enduring lessons of following God's will.
+description: "Dive into Joshua chapter 14 to understand the biblical process of land distribution and the profound significance of covenant faithfulness. This commentary explores Caleb's powerful petition for Hebron, revealing how unwavering trust in God's promise secured his inheritance through obedience, not just by chance. Discover deep insights into divine providence, the power of faith, and the enduring lessons of following God's will."
 weight: 14
 ---
 

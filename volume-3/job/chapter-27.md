@@ -1,8 +1,7 @@
 ---
-title: "Job 27 | The Complete Matthew Henry Bible Commentary"
+title: "Job 27"
 linkTitle: "27"
-description: >
-  Explore Job chapter 27 as Job passionately defends his integrity against his friends' accusations. This in-depth biblical commentary delves into the deep themes of hypocrisy, the miserable fate of the wicked, and the terrifying reality of divine judgment. Discover profound lessons on maintaining moral righteousness and standing firm against spiritual adversity.
+description: "Explore Job chapter 27 as Job passionately defends his integrity against his friends' accusations. This in-depth biblical commentary delves into the deep themes of hypocrisy, the miserable fate of the wicked, and the terrifying reality of divine judgment. Discover profound lessons on maintaining moral righteousness and standing firm against spiritual adversity."
 weight: 27
 ---
 

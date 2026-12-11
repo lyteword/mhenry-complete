@@ -1,8 +1,7 @@
 ---
-title: "Job 40 | The Complete Matthew Henry Bible Commentary"
+title: "Job 40"
 linkTitle: "40"
-description: >
-  Explore Job chapter 40 to understand the humbling confrontation between man and God. Discover profound lessons on true repentance, divine sovereignty, and the immense power of the Creator, illustrated by the mighty Behemoth. Learn why humility is the key to facing God's ultimate judgment and embracing God's limitless majesty.
+description: "Explore Job chapter 40 to understand the humbling confrontation between man and God. Discover profound lessons on true repentance, divine sovereignty, and the immense power of the Creator, illustrated by the mighty Behemoth. Learn why humility is the key to facing God's ultimate judgment and embracing God's limitless majesty."
 weight: 40
 ---
 

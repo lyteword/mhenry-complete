@@ -1,8 +1,7 @@
 ---
-title: "Genesis 29 | The Complete Matthew Henry Bible Commentary"
+title: "Genesis 29"
 linkTitle: "29"
-description: >
-  Discover the profound story of Genesis Chapter 29, exploring how God's divine providence guides Jacob's journey and secures his path to destiny. This chapter beautifully illustrates the importance of diligence, neighborly kindness, and the balanced blessings within family life, showcasing how God honors those who lack. Dive into this compelling biblical commentary to understand the deep themes of covenant, marriage, and divine guidance in the Old Testament narrative.
+description: "Discover the profound story of Genesis Chapter 29, exploring how God's divine providence guides Jacob's journey and secures his path to destiny. This chapter beautifully illustrates the importance of diligence, neighborly kindness, and the balanced blessings within family life, showcasing how God honors those who lack. Dive into this compelling biblical commentary to understand the deep themes of covenant, marriage, and divine guidance in the Old Testament narrative."
 weight: 29
 ---
 

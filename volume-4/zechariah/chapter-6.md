@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 6 | The Complete Matthew Henry Bible Commentary"
+title: "Zechariah 6"
 linkTitle: "6"
-description: >
-  Discover the profound connection between divine providence and the fulfillment of prophecy in Zechariah Chapter 6. This chapter unveils the vision of the four chariots, illustrating God's sovereign rule over history, alongside the powerful foreshadowing of the Messiah—The Branch—who will build the spiritual temple and bear eternal glory. Dive deep into this commentary to understand how God's intricate plan brings together history, kingship, and ultimate redemption.
+description: "Discover the profound connection between divine providence and the fulfillment of prophecy in Zechariah Chapter 6. This chapter unveils the vision of the four chariots, illustrating God's sovereign rule over history, alongside the powerful foreshadowing of the Messiah—The Branch—who will build the spiritual temple and bear eternal glory. Dive deep into this commentary to understand how God's intricate plan brings together history, kingship, and ultimate redemption."
 weight: 6
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 12 | The Complete Matthew Henry Bible Commentary"
+title: "Genesis 12"
 linkTitle: "12"
-description: >
-  Explore Genesis 12 to discover the profound call of Abram from his homeland to the promised land of Canaan. This chapter powerfully illustrates the importance of obedience, unwavering faith, and the immense promises God makes to those who follow His divine direction. Learn how Abram's journey, trials, and deliverance highlight the eternal covenant and the blessings awaiting believers.
+description: "Explore Genesis 12 to discover the profound call of Abram from his homeland to the promised land of Canaan. This chapter powerfully illustrates the importance of obedience, unwavering faith, and the immense promises God makes to those who follow His divine direction. Learn how Abram's journey, trials, and deliverance highlight the eternal covenant and the blessings awaiting believers."
 weight: 12
 ---
 

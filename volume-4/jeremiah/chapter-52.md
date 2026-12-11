@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 52 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 52"
 linkTitle: "52"
-description: >
-  Explore Jeremiah Chapter 52 to read the complete historical account of Jerusalem's destruction by Nebuchadnezzar and the Babylonian captivity. This detailed commentary provides a profound look at God's judgment, the fall of the Temple, and the ultimate lessons of hope for the people of Judah. Discover how biblical history reveals prophecy and the enduring message of divine justice amid affliction.
+description: "Explore Jeremiah Chapter 52 to read the complete historical account of Jerusalem's destruction by Nebuchadnezzar and the Babylonian captivity. This detailed commentary provides a profound look at God's judgment, the fall of the Temple, and the ultimate lessons of hope for the people of Judah. Discover how biblical history reveals prophecy and the enduring message of divine justice amid affliction."
 weight: 52
 ---
 

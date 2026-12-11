@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 1 | The Complete Matthew Henry Bible Commentary"
+title: "Nehemiah 1"
 linkTitle: "1"
-description: >
-  Discover Nehemiah's powerful response to the destruction of Jerusalem. This commentary explores his profound sorrow, fervent prayer, and repentance, revealing how faith and covenant promises lead to restoration amidst national distress. Learn how to apply Nehemiah's example of seeking God's mercy and divine guidance during times of crisis.
+description: "Discover Nehemiah's powerful response to the destruction of Jerusalem. This commentary explores his profound sorrow, fervent prayer, and repentance, revealing how faith and covenant promises lead to restoration amidst national distress. Learn how to apply Nehemiah's example of seeking God's mercy and divine guidance during times of crisis."
 weight: 1
 ---
 

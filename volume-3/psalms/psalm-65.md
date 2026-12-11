@@ -1,8 +1,7 @@
 ---
-title: "Psalm 65 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 65"
 linkTitle: "65"
-description: >
-  Explore Psalm 65 to discover the profound power and goodness of God revealed in His creation. This scripture guides us to offer praise, trust in His mercy to pardon sin, and marvel at His sovereign providence over the mountains, seas, and the fruitful earth. Deepen your faith by meditating on these blessings and experiencing the comfort of God's unwavering care.
+description: "Explore Psalm 65 to discover the profound power and goodness of God revealed in His creation. This scripture guides us to offer praise, trust in His mercy to pardon sin, and marvel at His sovereign providence over the mountains, seas, and the fruitful earth. Deepen your faith by meditating on these blessings and experiencing the comfort of God's unwavering care."
 weight: 65
 ---
 

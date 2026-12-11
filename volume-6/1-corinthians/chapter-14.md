@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 14 | The Complete Matthew Henry Bible Commentary"
+title: "1 Corinthians 14"
 linkTitle: "14"
-description: >
-  Unlock the profound wisdom of 1 Corinthians 14 with this expert SEO-optimized summary. Discover the biblical guidance on maximizing your spiritual gifts, learning why prophesying is superior to speaking in tongues for true church edification. This essential commentary offers deep insights into maintaining order, discerning divine revelation, and ensuring Christian worship is conducted with grace and purpose.
+description: "Unlock the profound wisdom of 1 Corinthians 14 with this expert SEO-optimized summary. Discover the biblical guidance on maximizing your spiritual gifts, learning why prophesying is superior to speaking in tongues for true church edification. This essential commentary offers deep insights into maintaining order, discerning divine revelation, and ensuring Christian worship is conducted with grace and purpose."
 weight: 14
 ---
 

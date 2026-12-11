@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 37 | The Complete Matthew Henry Bible Commentary"
+title: "Ezekiel 37"
 linkTitle: "37"
-description: >
-  Discover the profound message of Ezekiel 37, featuring the powerful vision of dry bones rising to life, symbolizing the glorious resurrection and restoration of the people of Israel. This commentary explores the promises of national unity between Judah and Israel, culminating in the establishment of the kingdom of Christ. Gain deep insight into hope, divine power, and God's ultimate plan for salvation and eternal dwelling.
+description: "Discover the profound message of Ezekiel 37, featuring the powerful vision of dry bones rising to life, symbolizing the glorious resurrection and restoration of the people of Israel. This commentary explores the promises of national unity between Judah and Israel, culminating in the establishment of the kingdom of Christ. Gain deep insight into hope, divine power, and God's ultimate plan for salvation and eternal dwelling."
 weight: 37
 ---
 

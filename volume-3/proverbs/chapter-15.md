@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 15 | The Complete Matthew Henry Bible Commentary"
+title: "Proverbs 15"
 linkTitle: "15"
-description: >
-  Discover the profound wisdom of Proverbs 15, exploring the critical relationship between your words and your destiny. This chapter offers powerful guidance on using soft speech to turn away wrath, distinguishing between the folly of fools and the wisdom of the righteous, and understanding how the fear of the Lord guides a life of true contentment and eternal peace. Learn how to cultivate a wise heart and speak words that lead to blessing and lasting prosperity.
+description: "Discover the profound wisdom of Proverbs 15, exploring the critical relationship between your words and your destiny. This chapter offers powerful guidance on using soft speech to turn away wrath, distinguishing between the folly of fools and the wisdom of the righteous, and understanding how the fear of the Lord guides a life of true contentment and eternal peace. Learn how to cultivate a wise heart and speak words that lead to blessing and lasting prosperity."
 weight: 15
 ---
 

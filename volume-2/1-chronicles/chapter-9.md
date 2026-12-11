@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 9 | The Complete Matthew Henry Bible Commentary"
+title: "1 Chronicles 9"
 linkTitle: "9"
-description: >
-  Trace the essential genealogies of the Israelites, priests, and Levites in 1 Chronicles Chapter 9, detailing their history from the Babylonian exile back to the rebuilding of Jerusalem. This chapter provides profound insights into the organizational structure of Temple service, emphasizing diligence, divine order, and the zealous commitment required to restore worship. Discover the foundational historical and religious context of ancient Israel.
+description: "Trace the essential genealogies of the Israelites, priests, and Levites in 1 Chronicles Chapter 9, detailing their history from the Babylonian exile back to the rebuilding of Jerusalem. This chapter provides profound insights into the organizational structure of Temple service, emphasizing diligence, divine order, and the zealous commitment required to restore worship. Discover the foundational historical and religious context of ancient Israel."
 weight: 9
 ---
 

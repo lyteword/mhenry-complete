@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 23 | The Complete Matthew Henry Bible Commentary"
+title: "2 Samuel 23"
 linkTitle: "23"
-description: >
-  Uncover the powerful legacy of King David in 2 Samuel 23, analyzing his final words on justice, covenant, and divine inspiration. This deep commentary details the exploits of David's mighty men, revealing how courage and faith paved the way for God's everlasting promises. Essential reading for understanding kingship, spiritual warfare, and enduring hope.
+description: "Uncover the powerful legacy of King David in 2 Samuel 23, analyzing his final words on justice, covenant, and divine inspiration. This deep commentary details the exploits of David's mighty men, revealing how courage and faith paved the way for God's everlasting promises. Essential reading for understanding kingship, spiritual warfare, and enduring hope."
 weight: 23
 ---
 

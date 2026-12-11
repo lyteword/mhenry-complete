@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 7 | The Complete Matthew Henry Bible Commentary"
+title: "1 Corinthians 7"
 linkTitle: "7"
-description: >
-  Discover the profound biblical wisdom of 1 Corinthians 7, exploring God's guidance on marriage as a remedy for fornication and the sanctity of the marital bond. This chapter offers essential advice for Christians on maintaining spiritual focus, navigating worldly distractions, and finding contentment in their calling, whether single or married. Learn how to embrace Christian conduct and live with purpose amidst life's challenges.
+description: "Discover the profound biblical wisdom of 1 Corinthians 7, exploring God's guidance on marriage as a remedy for fornication and the sanctity of the marital bond. This chapter offers essential advice for Christians on maintaining spiritual focus, navigating worldly distractions, and finding contentment in their calling, whether single or married. Learn how to embrace Christian conduct and live with purpose amidst life's challenges."
 weight: 7
 ---
 

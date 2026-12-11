@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 14 | The Complete Matthew Henry Bible Commentary"
+title: "2 Samuel 14"
 linkTitle: "14"
-description: >
-  Uncover the intricate political maneuvering in 2 Samuel 14 as this commentary details Joab's ingenious stratagem to bring the exiled Absalom back to King David. Explore profound themes of divine mercy, the complexities of justice, and the deep emotional reconciliation between father and son. This in-depth analysis offers crucial biblical insight into sin, repentance, and the power of compassion in ancient history.
+description: "Uncover the intricate political maneuvering in 2 Samuel 14 as this commentary details Joab's ingenious stratagem to bring the exiled Absalom back to King David. Explore profound themes of divine mercy, the complexities of justice, and the deep emotional reconciliation between father and son. This in-depth analysis offers crucial biblical insight into sin, repentance, and the power of compassion in ancient history."
 weight: 14
 ---
 

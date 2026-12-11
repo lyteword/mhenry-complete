@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 20 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 20"
 linkTitle: "20"
-description: >
-  Explore the intense spiritual struggle of Jeremiah in chapter 20, detailing the persecution, mockery, and internal conflict faced by a prophet of God. This profound commentary explores how unwavering faith and reliance on God's presence empower believers to overcome discouragement, turning suffering into a powerful testimony of divine vindication. Discover timeless lessons on perseverance, handling criticism, and finding ultimate hope amidst life's deepest trials.
+description: "Explore the intense spiritual struggle of Jeremiah in chapter 20, detailing the persecution, mockery, and internal conflict faced by a prophet of God. This profound commentary explores how unwavering faith and reliance on God's presence empower believers to overcome discouragement, turning suffering into a powerful testimony of divine vindication. Discover timeless lessons on perseverance, handling criticism, and finding ultimate hope amidst life's deepest trials."
 weight: 20
 ---
 

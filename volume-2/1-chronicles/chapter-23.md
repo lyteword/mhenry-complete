@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 23 | The Complete Matthew Henry Bible Commentary"
+title: "1 Chronicles 23"
 linkTitle: "23"
-description: >
-  Explore 1 Chronicles Chapter 23 to discover how King David organized the Levites, establishing the structure and duties for the temple service. Learn about the specific roles of the Levites—from porters and judges to those who set forward the work of the house of the Lord—and understand the theological significance of their arrangement. This chapter offers deep insight into biblical organization, priesthood, and divine order in ancient Israel.
+description: "Explore 1 Chronicles Chapter 23 to discover how King David organized the Levites, establishing the structure and duties for the temple service. Learn about the specific roles of the Levites—from porters and judges to those who set forward the work of the house of the Lord—and understand the theological significance of their arrangement. This chapter offers deep insight into biblical organization, priesthood, and divine order in ancient Israel."
 weight: 23
 ---
 

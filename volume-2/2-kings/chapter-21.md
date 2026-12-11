@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 21 | The Complete Matthew Henry Bible Commentary"
+title: "2 Kings 21"
 linkTitle: "21"
-description: >
-  Explore the tragic reigns of kings Manasseh and Amon in 2 Kings Chapter 21, detailing how their rampant idolatry and wickedness led to the severe judgment and impending destruction of Jerusalem. This profound biblical commentary highlights the devastating consequences of sin, warning readers about the perils of forsaking God's covenant and the prophecies of divine retribution. Discover the story of how spiritual decay brought Judah to ruin.
+description: "Explore the tragic reigns of kings Manasseh and Amon in 2 Kings Chapter 21, detailing how their rampant idolatry and wickedness led to the severe judgment and impending destruction of Jerusalem. This profound biblical commentary highlights the devastating consequences of sin, warning readers about the perils of forsaking God's covenant and the prophecies of divine retribution. Discover the story of how spiritual decay brought Judah to ruin."
 weight: 21
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 32 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 32"
 linkTitle: "32"
-description: >
-  Explore Isaiah 32, a profound prophecy detailing the reign of a righteous king and a sweeping spiritual reformation. Discover how God promises an era of abundant peace, social justice, and profound spiritual clarity through the pouring out of the Spirit. This commentary reveals the path to true righteousness, contrasting the wicked with the liberal and showcasing the glorious future promised by the Messiah.
+description: "Explore Isaiah 32, a profound prophecy detailing the reign of a righteous king and a sweeping spiritual reformation. Discover how God promises an era of abundant peace, social justice, and profound spiritual clarity through the pouring out of the Spirit. This commentary reveals the path to true righteousness, contrasting the wicked with the liberal and showcasing the glorious future promised by the Messiah."
 weight: 32
 ---
 

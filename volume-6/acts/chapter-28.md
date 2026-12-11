@@ -1,8 +1,7 @@
 ---
-title: "Acts 28 | The Complete Matthew Henry Bible Commentary"
+title: "Acts 28"
 linkTitle: "28"
-description: >
-  Discover the incredible journey of Paul in Acts 28, from a dangerous shipwreck in Malta to his imprisonment in Rome. This commentary explores divine providence, the profound kindness of strangers, and Paul's powerful defense of the Christian gospel against persecution.
+description: "Discover the incredible journey of Paul in Acts 28, from a dangerous shipwreck in Malta to his imprisonment in Rome. This commentary explores divine providence, the profound kindness of strangers, and Paul's powerful defense of the Christian gospel against persecution."
 weight: 28
 ---
 

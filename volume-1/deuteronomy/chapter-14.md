@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 14 | The Complete Matthew Henry Bible Commentary"
+title: "Deuteronomy 14"
 linkTitle: "14"
-description: >
-  Explore Deuteronomy Chapter 14 to understand how God distinguished Israel as a holy people through election, conduct, and devotion. This chapter details the biblical laws concerning diet, mourning practices, and the essential practices of tithing and charity for the poor. Discover the powerful principles of stewardship and faithfulness that define the covenant relationship with God.
+description: "Explore Deuteronomy Chapter 14 to understand how God distinguished Israel as a holy people through election, conduct, and devotion. This chapter details the biblical laws concerning diet, mourning practices, and the essential practices of tithing and charity for the poor. Discover the powerful principles of stewardship and faithfulness that define the covenant relationship with God."
 weight: 14
 ---
 

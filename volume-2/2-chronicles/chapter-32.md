@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 32 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 32"
 linkTitle: "32"
-description: >
-  This chapter continues and concludes the history of the reign of Hezekiah. I. The descent which Sennacherib made upon him, and the care he took to fortify himself, his city, and th...
+description: "This chapter continues and concludes the history of the reign of Hezekiah. I. The descent which Sennacherib made upon him, and the care he took to fortify himself, his city, and th..."
 weight: 32
 ---
 

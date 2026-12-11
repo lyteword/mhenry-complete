@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 51 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 51"
 linkTitle: "51"
-description: >
-  Uncover the powerful message of Jeremiah 51, detailing the divine judgment and complete destruction of Babylon. This commentary explores the prophecy, God's sovereignty, and the encouragement offered to the Israelite captives, revealing themes of ultimate victory and hope.
+description: "Uncover the powerful message of Jeremiah 51, detailing the divine judgment and complete destruction of Babylon. This commentary explores the prophecy, God's sovereignty, and the encouragement offered to the Israelite captives, revealing themes of ultimate victory and hope."
 weight: 51
 ---
 

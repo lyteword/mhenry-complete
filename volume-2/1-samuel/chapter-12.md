@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 12 | The Complete Matthew Henry Bible Commentary"
+title: "1 Samuel 12"
 linkTitle: "12"
-description: >
-  Dive into 1 Samuel 12 with this deep commentary, featuring Samuel's powerful farewell address to Israel. Explore profound themes of leadership, divine accountability, and the critical choice between obedience to God's will and worldly desires. Discover timeless lessons on faith, deliverance, and the true meaning of fearing the Lord to guide your path.
+description: "Dive into 1 Samuel 12 with this deep commentary, featuring Samuel's powerful farewell address to Israel. Explore profound themes of leadership, divine accountability, and the critical choice between obedience to God's will and worldly desires. Discover timeless lessons on faith, deliverance, and the true meaning of fearing the Lord to guide your path."
 weight: 12
 ---
 

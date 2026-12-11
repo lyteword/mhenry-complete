@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 14 | The Complete Matthew Henry Bible Commentary"
+title: "1 Samuel 14"
 linkTitle: "14"
-description: >
-  Uncover the profound lessons of 1 Samuel 14 through this expert biblical commentary, detailing Jonathan's courageous, faith-driven attack on the Philistines and the role of divine providence in their victory. Explore the complex interplay between human folly, rash leadership decisions, and God's unwavering grace, offering deep theological insights into courage, justice, and the true meaning of faithful service.
+description: "Uncover the profound lessons of 1 Samuel 14 through this expert biblical commentary, detailing Jonathan's courageous, faith-driven attack on the Philistines and the role of divine providence in their victory. Explore the complex interplay between human folly, rash leadership decisions, and God's unwavering grace, offering deep theological insights into courage, justice, and the true meaning of faithful service."
 weight: 14
 ---
 

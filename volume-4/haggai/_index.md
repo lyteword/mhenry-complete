@@ -1,20 +1,11 @@
 ---
-title: "Haggai | Matthew Henry Complete Commentary"
+title: "Haggai"
 linkTitle: "Haggai"
+description: "Read Matthew Henry's Complete Commentary on Haggai."
+group: "Old Testament"
 weight: 37
-description: >
-  Read commentary notes on Haggai. The captivity in Babylon gave a very remarkable turn to the affairs of the Jewish church both in history and prophecy.
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Haggai
-
-## Table of Contents
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< /cards >}}
 
 ## Introduction
 

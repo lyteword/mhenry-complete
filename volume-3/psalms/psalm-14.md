@@ -1,8 +1,7 @@
 ---
-title: "Psalm 14 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 14"
 linkTitle: "14"
-description: >
-  Explore Psalm 14 to delve into the profound depravity of human nature, examining the depths of sin, folly, and the widespread corruption of mankind. This insightful commentary reveals how sin is an epidemic, while simultaneously offering a powerful message of hope in the salvation of Israel through the Redeemer. Discover the truth about human corruption and find ultimate refuge in God's grace.
+description: "Explore Psalm 14 to delve into the profound depravity of human nature, examining the depths of sin, folly, and the widespread corruption of mankind. This insightful commentary reveals how sin is an epidemic, while simultaneously offering a powerful message of hope in the salvation of Israel through the Redeemer. Discover the truth about human corruption and find ultimate refuge in God's grace."
 weight: 14
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Micah 7 | The Complete Matthew Henry Bible Commentary"
+title: "Micah 7"
 linkTitle: "7"
-description: >
-  Discover the profound spiritual reflection in Micah chapter 7, where the prophet laments the decay of religion and societal wickedness. This powerful commentary explores the deep struggles of the age but pivots to the ultimate comfort found in God's unwavering mercy and faithfulness. Learn how to find hope, endure tribulations, and trust in God's promise of ultimate deliverance and renewal.
+description: "Discover the profound spiritual reflection in Micah chapter 7, where the prophet laments the decay of religion and societal wickedness. This powerful commentary explores the deep struggles of the age but pivots to the ultimate comfort found in God's unwavering mercy and faithfulness. Learn how to find hope, endure tribulations, and trust in God's promise of ultimate deliverance and renewal."
 weight: 7
 ---
 

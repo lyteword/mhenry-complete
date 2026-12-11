@@ -1,8 +1,7 @@
 ---
-title: "Hosea 7 | The Complete Matthew Henry Bible Commentary"
+title: "Hosea 7"
 linkTitle: "7"
-description: >
-  Explore Hosea Chapter 7 to uncover the severe indictment against Israel's deep spiritual corruption, detailing the sins of the ruling class, the people's rebellion, and dangerous hypocrisy. This commentary reveals how pride, ingratitude, and false repentance led to divine judgment and destruction. Read the full analysis to understand the powerful warning of God's wrath against spiritual apathy.
+description: "Explore Hosea Chapter 7 to uncover the severe indictment against Israel's deep spiritual corruption, detailing the sins of the ruling class, the people's rebellion, and dangerous hypocrisy. This commentary reveals how pride, ingratitude, and false repentance led to divine judgment and destruction. Read the full analysis to understand the powerful warning of God's wrath against spiritual apathy."
 weight: 7
 ---
 

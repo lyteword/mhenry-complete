@@ -1,8 +1,7 @@
 ---
-title: "Psalm 55 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 55"
 linkTitle: "55"
-description: >
-  Discover the profound comfort of Psalm 55, where David expresses deep distress and fear while pleading for God's intervention against enemies' treachery and oppression. This powerful psalm offers believers a roadmap for prayer, teaching us to cast our burdens upon the Lord and find unwavering confidence in His ultimate deliverance and righteous judgment. Use this text to find solace, courage, and assurance amidst life's storms.
+description: "Discover the profound comfort of Psalm 55, where David expresses deep distress and fear while pleading for God's intervention against enemies' treachery and oppression. This powerful psalm offers believers a roadmap for prayer, teaching us to cast our burdens upon the Lord and find unwavering confidence in His ultimate deliverance and righteous judgment. Use this text to find solace, courage, and assurance amidst life's storms."
 weight: 55
 ---
 

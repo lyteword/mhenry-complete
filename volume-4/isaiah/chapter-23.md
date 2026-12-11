@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 23 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 23"
 linkTitle: "23"
-description: >
-  Discover the dramatic biblical prophecy of Isaiah Chapter 23, detailing the rise and catastrophic fall of the ancient, wealthy trading city of Tyre. This profound text explores the vanity of earthly pride, showing how immense commercial glory can be utterly destroyed, and promises a powerful restoration where worldly wealth is transformed into holiness for God's service. Explore the deep lessons on pride, commerce, and spiritual devotion within this timeless scripture.
+description: "Discover the dramatic biblical prophecy of Isaiah Chapter 23, detailing the rise and catastrophic fall of the ancient, wealthy trading city of Tyre. This profound text explores the vanity of earthly pride, showing how immense commercial glory can be utterly destroyed, and promises a powerful restoration where worldly wealth is transformed into holiness for God's service. Explore the deep lessons on pride, commerce, and spiritual devotion within this timeless scripture."
 weight: 23
 ---
 

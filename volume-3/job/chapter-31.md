@@ -1,8 +1,7 @@
 ---
-title: "Job 31 | The Complete Matthew Henry Bible Commentary"
+title: "Job 31"
 linkTitle: "31"
-description: >
-  Discover the profound self-vindication of Job in Chapter 31 through this detailed biblical commentary. Explore a timeless model of biblical integrity, showcasing how Job maintained purity, honesty in business, and deep compassion for the poor amidst intense accusations. Learn enduring lessons on piety, the dangers of greed, and the ultimate assurance of standing firm on righteous principles.
+description: "Discover the profound self-vindication of Job in Chapter 31 through this detailed biblical commentary. Explore a timeless model of biblical integrity, showcasing how Job maintained purity, honesty in business, and deep compassion for the poor amidst intense accusations. Learn enduring lessons on piety, the dangers of greed, and the ultimate assurance of standing firm on righteous principles."
 weight: 31
 ---
 

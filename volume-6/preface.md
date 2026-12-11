@@ -1,9 +1,9 @@
 ---
-title: "Preface - Volume 6 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Preface to Volume VI"
 linkTitle: "Preface"
-description: >
-  After much expectation, and many enquiries, the last volume of the late reverend Mr. Henry's Exposition now appears in the world...
+description: "After much expectation, and many enquiries, the last volume of the late reverend Mr. Henry's Exposition now appears in the world..."
 weight: 1
+toc: true
 ---
 
 # Preface to Volume VI

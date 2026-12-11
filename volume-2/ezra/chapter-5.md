@@ -1,8 +1,7 @@
 ---
-title: "Ezra 5 | The Complete Matthew Henry Bible Commentary"
+title: "Ezra 5"
 linkTitle: "5"
-description: >
-  Dive into Ezra Chapter 5 to witness the miraculous revival of the Temple project, illustrating how God uses prophets and divine providence to overcome political hindrance. This powerful biblical commentary explores the themes of perseverance, faith, and how divine decree leads to the fulfillment of God's eternal plans.
+description: "Dive into Ezra Chapter 5 to witness the miraculous revival of the Temple project, illustrating how God uses prophets and divine providence to overcome political hindrance. This powerful biblical commentary explores the themes of perseverance, faith, and how divine decree leads to the fulfillment of God's eternal plans."
 weight: 5
 ---
 

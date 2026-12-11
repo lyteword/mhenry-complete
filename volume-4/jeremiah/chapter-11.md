@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 11 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 11"
 linkTitle: "11"
-description: >
-  Explore Jeremiah Chapter 11 to uncover the devastating consequences of Judah's stubborn disobedience to God's covenant. Discover the terrifying conspiracy against the prophet Jeremiah and witness God's severe, inescapable judgment through sword and famine. This deep commentary reveals profound truths about covenant obedience, idolatry, and divine sovereignty.
+description: "Explore Jeremiah Chapter 11 to uncover the devastating consequences of Judah's stubborn disobedience to God's covenant. Discover the terrifying conspiracy against the prophet Jeremiah and witness God's severe, inescapable judgment through sword and famine. This deep commentary reveals profound truths about covenant obedience, idolatry, and divine sovereignty."
 weight: 11
 ---
 

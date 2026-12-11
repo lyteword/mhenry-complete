@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 25 | The Complete Matthew Henry Bible Commentary"
+title: "2 Kings 25"
 linkTitle: "25"
-description: >
-  Explore 2 Kings Chapter 25 to witness the catastrophic siege and utter destruction of Jerusalem by the Chaldeans, detailing the fall of the holy city and the burning of the Temple. This profound account explores divine judgment, the captivity of Judah, and the dispersion of the remnant, offering deep theological insight into the consequences of sin. Discover the dramatic history of Zedekiah's fate and the surprising providence shown to the captive king, Jehoiachin.
+description: "Explore 2 Kings Chapter 25 to witness the catastrophic siege and utter destruction of Jerusalem by the Chaldeans, detailing the fall of the holy city and the burning of the Temple. This profound account explores divine judgment, the captivity of Judah, and the dispersion of the remnant, offering deep theological insight into the consequences of sin. Discover the dramatic history of Zedekiah's fate and the surprising providence shown to the captive king, Jehoiachin."
 weight: 25
 ---
 

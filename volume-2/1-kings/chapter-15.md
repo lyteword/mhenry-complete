@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 15 | The Complete Matthew Henry Bible Commentary"
+title: "1 Kings 15"
 linkTitle: "15"
-description: >
-  Explore 1 Kings Chapter 15 to trace the contrasting reigns of Judah's kings Abijam and the righteous reformer Asa, alongside the destructive reigns of Nadab and Baasha. Discover profound lessons on piety, the dangers of idolatry, and how a king can pursue genuine reformation according to God's law. This deep dive into biblical history illuminates the path to true devotion and the consequences of ambition.
+description: "Explore 1 Kings Chapter 15 to trace the contrasting reigns of Judah's kings Abijam and the righteous reformer Asa, alongside the destructive reigns of Nadab and Baasha. Discover profound lessons on piety, the dangers of idolatry, and how a king can pursue genuine reformation according to God's law. This deep dive into biblical history illuminates the path to true devotion and the consequences of ambition."
 weight: 15
 ---
 

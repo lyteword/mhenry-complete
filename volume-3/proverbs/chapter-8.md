@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 8 | The Complete Matthew Henry Bible Commentary"
+title: "Proverbs 8"
 linkTitle: "8"
-description: >
-  Unlock the profound truths of Proverbs 8 with this detailed commentary, exploring how Divine Wisdom—embodied in Christ—is the ultimate guide to a righteous life. Discover why wisdom surpasses all earthly treasures and learn how to heed God's counsel to find lasting happiness and eternal favor. Dive deep into the scriptures to gain invaluable spiritual understanding and navigate life's path with clarity and purpose.
+description: "Unlock the profound truths of Proverbs 8 with this detailed commentary, exploring how Divine Wisdom—embodied in Christ—is the ultimate guide to a righteous life. Discover why wisdom surpasses all earthly treasures and learn how to heed God's counsel to find lasting happiness and eternal favor. Dive deep into the scriptures to gain invaluable spiritual understanding and navigate life's path with clarity and purpose."
 weight: 8
 ---
 

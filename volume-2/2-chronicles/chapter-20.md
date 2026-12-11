@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 20 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 20"
 linkTitle: "20"
-description: >
-  Discover the powerful story of 2 Chronicles 20, where King Jehoshaphat turned to fervent prayer and national fasting against a massive foreign invasion, leading to an undeniable divine victory. This chapter offers profound lessons on the power of faith, collective worship, and trusting in God's sovereign promise over overwhelming odds. Explore this rich biblical commentary to find spiritual encouragement on how to seek God for deliverance in your own life.
+description: "Discover the powerful story of 2 Chronicles 20, where King Jehoshaphat turned to fervent prayer and national fasting against a massive foreign invasion, leading to an undeniable divine victory. This chapter offers profound lessons on the power of faith, collective worship, and trusting in God's sovereign promise over overwhelming odds. Explore this rich biblical commentary to find spiritual encouragement on how to seek God for deliverance in your own life."
 weight: 20
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 11 | The Complete Matthew Henry Bible Commentary"
+title: "Nehemiah 11"
 linkTitle: "11"
-description: >
-  Dive deep into Nehemiah 11 to uncover the powerful story of Jerusalem's re-peopling. This detailed biblical commentary explores how the city was populated by rulers, priests, and Levites, analyzing the ancient distribution methods and the spiritual significance behind establishing a holy habitation.
+description: "Dive deep into Nehemiah 11 to uncover the powerful story of Jerusalem's re-peopling. This detailed biblical commentary explores how the city was populated by rulers, priests, and Levites, analyzing the ancient distribution methods and the spiritual significance behind establishing a holy habitation."
 weight: 11
 ---
 

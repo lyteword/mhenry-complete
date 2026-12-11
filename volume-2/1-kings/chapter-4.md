@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 4 | The Complete Matthew Henry Bible Commentary"
+title: "1 Kings 4"
 linkTitle: "4"
-description: >
-  Discover the unparalleled wisdom, immense wealth, and glorious reign of King Solomon in this detailed biblical commentary. Explore the magnificent court, vast dominion, and the profound understanding that positions Solomon as a timeless symbol of divine wisdom and the Messiah. Dive deep into the history and theology that reveals how God grants wisdom to those who seek it.
+description: "Discover the unparalleled wisdom, immense wealth, and glorious reign of King Solomon in this detailed biblical commentary. Explore the magnificent court, vast dominion, and the profound understanding that positions Solomon as a timeless symbol of divine wisdom and the Messiah. Dive deep into the history and theology that reveals how God grants wisdom to those who seek it."
 weight: 4
 ---
 

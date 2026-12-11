@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 17 | The Complete Matthew Henry Bible Commentary"
+title: "Leviticus 17"
 linkTitle: "17"
-description: >
-  Explore Leviticus Chapter 17 to uncover the profound laws concerning sacrifices and the strict prohibition against eating blood. This chapter deeply explores how these ancient regulations served to guard the honor of God's tabernacle, prevent idolatry, and ultimately point toward the true, final atonement found in Christ's blood. Understand the historical and theological significance of these sacred commandments for deep biblical insight.
+description: "Explore Leviticus Chapter 17 to uncover the profound laws concerning sacrifices and the strict prohibition against eating blood. This chapter deeply explores how these ancient regulations served to guard the honor of God's tabernacle, prevent idolatry, and ultimately point toward the true, final atonement found in Christ's blood. Understand the historical and theological significance of these sacred commandments for deep biblical insight."
 weight: 17
 ---
 

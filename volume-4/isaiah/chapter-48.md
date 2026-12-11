@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 48 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 48"
 linkTitle: "48"
-description: >
-  Discover the profound message of Isaiah 48: God's unwavering sovereignty and immense mercy as He orchestrates the deliverance of His people from captivity. This powerful commentary explores how divine providence, prophecy, and His redemptive plan ensure that salvation is accomplished for His own glory, even amidst human sin and obstinacy. Find deep encouragement and assurance in God's unfailing power to bring about His promises.
+description: "Discover the profound message of Isaiah 48: God's unwavering sovereignty and immense mercy as He orchestrates the deliverance of His people from captivity. This powerful commentary explores how divine providence, prophecy, and His redemptive plan ensure that salvation is accomplished for His own glory, even amidst human sin and obstinacy. Find deep encouragement and assurance in God's unfailing power to bring about His promises."
 weight: 48
 ---
 

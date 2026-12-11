@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 49 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 49"
 linkTitle: "49"
-description: >
-  Explore the profound biblical prophecy of Jeremiah Chapter 49, detailing the coming divine judgments upon ancient nations like the Ammonites, Edomites, Damascus, Kedar, and Elam. This in-depth commentary reveals the sovereignty of God, the downfall of pride, and the cyclical nature of history, offering deep insight into ancient world events. Discover the powerful message of divine retribution and ultimate restoration.
+description: "Explore the profound biblical prophecy of Jeremiah Chapter 49, detailing the coming divine judgments upon ancient nations like the Ammonites, Edomites, Damascus, Kedar, and Elam. This in-depth commentary reveals the sovereignty of God, the downfall of pride, and the cyclical nature of history, offering deep insight into ancient world events. Discover the powerful message of divine retribution and ultimate restoration."
 weight: 49
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 2 | The Complete Matthew Henry Bible Commentary"
+title: "1 Kings 2"
 linkTitle: "2"
-description: >
-  Explore 1 Kings 2 with this in-depth Bible commentary on the transition from David to Solomon. Discover David's final charges, Solomon's wise judgments against rivals like Adonijah and Joab, and the theological foundation of a divinely established kingdom. This commentary offers profound insights into divine justice, kingship, and the enduring promise of God.
+description: "Explore 1 Kings 2 with this in-depth Bible commentary on the transition from David to Solomon. Discover David's final charges, Solomon's wise judgments against rivals like Adonijah and Joab, and the theological foundation of a divinely established kingdom. This commentary offers profound insights into divine justice, kingship, and the enduring promise of God."
 weight: 2
 ---
 

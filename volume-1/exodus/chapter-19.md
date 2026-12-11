@@ -1,8 +1,7 @@
 ---
-title: "Exodus 19 | The Complete Matthew Henry Bible Commentary"
+title: "Exodus 19"
 linkTitle: "19"
-description: >
-  Discover the profound solemnity of the covenant as detailed in Exodus 19. This chapter explores the divine giving of the Law upon Mount Sinai, the spectacular appearance of God's glory, and the conditions for Israel to become a holy nation. Learn about the requirements of obedience, divine sovereignty, and the deep meaning behind this foundational biblical event.
+description: "Discover the profound solemnity of the covenant as detailed in Exodus 19. This chapter explores the divine giving of the Law upon Mount Sinai, the spectacular appearance of God's glory, and the conditions for Israel to become a holy nation. Learn about the requirements of obedience, divine sovereignty, and the deep meaning behind this foundational biblical event."
 weight: 19
 ---
 

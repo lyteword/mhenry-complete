@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 37 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 37"
 linkTitle: "37"
-description: >
-  Explore Isaiah 37 to witness the powerful story of Hezekiah's prayer leading to the downfall of the mighty King Sennacherib of Assyria. This profound biblical commentary reveals the ultimate truth about the power of faith, divine protection, and how God defends His people against overwhelming threats. Discover the deep lessons on prayer, prophecy fulfillment, and God's sovereignty.
+description: "Explore Isaiah 37 to witness the powerful story of Hezekiah's prayer leading to the downfall of the mighty King Sennacherib of Assyria. This profound biblical commentary reveals the ultimate truth about the power of faith, divine protection, and how God defends His people against overwhelming threats. Discover the deep lessons on prayer, prophecy fulfillment, and God's sovereignty."
 weight: 37
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 10 | The Complete Matthew Henry Bible Commentary"
+title: "Leviticus 10"
 linkTitle: "10"
-description: >
-  Dive into Leviticus Chapter 10 to explore the dramatic story of Nadab and Abihu's fatal sin and the terrifying divine judgment that followed. This in-depth commentary examines the sanctity of the priesthood, the gravity of obeying God's commands, and the essential cautions for ministers, offering profound insights into holiness and divine wrath.
+description: "Dive into Leviticus Chapter 10 to explore the dramatic story of Nadab and Abihu's fatal sin and the terrifying divine judgment that followed. This in-depth commentary examines the sanctity of the priesthood, the gravity of obeying God's commands, and the essential cautions for ministers, offering profound insights into holiness and divine wrath."
 weight: 10
 ---
 

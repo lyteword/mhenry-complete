@@ -1,8 +1,7 @@
 ---
-title: "Psalm 131 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 131"
 linkTitle: "131"
-description: >
-  Discover Psalm 131, David's profound declaration of humility and trust in God's grace. This powerful psalm teaches us to quiet our hearts, let go of worldly pride, and find true contentment by living as a child under God's care. Learn how to cultivate unwavering hope and peace by resting in the Lord for eternal salvation.
+description: "Discover Psalm 131, David's profound declaration of humility and trust in God's grace. This powerful psalm teaches us to quiet our hearts, let go of worldly pride, and find true contentment by living as a child under God's care. Learn how to cultivate unwavering hope and peace by resting in the Lord for eternal salvation."
 weight: 131
 ---
 

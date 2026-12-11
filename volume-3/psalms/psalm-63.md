@@ -1,8 +1,7 @@
 ---
-title: "Psalm 63 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 63"
 linkTitle: "63"
-description: >
-  Discover the profound journey of longing and devotion in Psalm 63. This deeply moving psalm explores the intense desire for God's presence, the pursuit of His glory, and the deep spiritual satisfaction found in His lovingkindness. Use this powerful biblical reflection to strengthen your faith, build confidence in God's unwavering support, and find joyful communion with Him, even in life's wilderness.
+description: "Discover the profound journey of longing and devotion in Psalm 63. This deeply moving psalm explores the intense desire for God's presence, the pursuit of His glory, and the deep spiritual satisfaction found in His lovingkindness. Use this powerful biblical reflection to strengthen your faith, build confidence in God's unwavering support, and find joyful communion with Him, even in life's wilderness."
 weight: 63
 ---
 

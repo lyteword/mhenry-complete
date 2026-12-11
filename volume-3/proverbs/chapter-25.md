@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 25 | The Complete Matthew Henry Bible Commentary"
+title: "Proverbs 25"
 linkTitle: "25"
-description: >
-  Unlock the profound wisdom of Proverbs 25 with this detailed commentary, exploring key themes like the advantages of true wisdom, the honor of seeking justice, and the power of moral governance. Discover essential prudential maxims on handling conflict, avoiding false witness, and practicing radical forgiveness to build a righteous life. Gain timeless insights on self-control, humility, and leadership that will guide your decisions and strengthen your character.
+description: "Unlock the profound wisdom of Proverbs 25 with this detailed commentary, exploring key themes like the advantages of true wisdom, the honor of seeking justice, and the power of moral governance. Discover essential prudential maxims on handling conflict, avoiding false witness, and practicing radical forgiveness to build a righteous life. Gain timeless insights on self-control, humility, and leadership that will guide your decisions and strengthen your character."
 weight: 25
 ---
 

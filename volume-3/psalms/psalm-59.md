@@ -1,8 +1,7 @@
 ---
-title: "Psalm 59 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 59"
 linkTitle: "59"
-description: >
-  Explore Psalm 59, where David passionately prays for deliverance from malicious enemies. This powerful text offers deep insights into trusting in God's unwavering mercy and seeking divine protection amidst life's troubles. Discover the biblical wisdom on faith, judgment, and finding strength in God's defense.
+description: "Explore Psalm 59, where David passionately prays for deliverance from malicious enemies. This powerful text offers deep insights into trusting in God's unwavering mercy and seeking divine protection amidst life's troubles. Discover the biblical wisdom on faith, judgment, and finding strength in God's defense."
 weight: 59
 ---
 

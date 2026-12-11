@@ -1,8 +1,7 @@
 ---
-title: "Psalm 64 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 64"
 linkTitle: "64"
-description: >
-  Explore Psalm 64 to understand the intense battles faced by the righteous against malicious enemies and slanderers. This powerful text offers profound assurance of divine protection, revealing how God executes judgment against the wicked while bringing joy and glory to those who trust in Him. Discover hope, faith, and the ultimate victory of the righteous.
+description: "Explore Psalm 64 to understand the intense battles faced by the righteous against malicious enemies and slanderers. This powerful text offers profound assurance of divine protection, revealing how God executes judgment against the wicked while bringing joy and glory to those who trust in Him. Discover hope, faith, and the ultimate victory of the righteous."
 weight: 64
 ---
 

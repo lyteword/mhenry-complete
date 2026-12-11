@@ -1,8 +1,7 @@
 ---
-title: "Psalm 90 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 90"
 linkTitle: "90"
-description: >
-  Explore Psalm 90, a profound prayer by Moses that confronts the frailty of human life against the backdrop of God's eternal existence. This powerful reflection encourages believers to acknowledge mortality, confess their sins, and earnestly pray for divine mercy, wisdom, and joy in God's favor throughout their transient days. Discover a timeless meditation on seeking God's enduring grace.
+description: "Explore Psalm 90, a profound prayer by Moses that confronts the frailty of human life against the backdrop of God's eternal existence. This powerful reflection encourages believers to acknowledge mortality, confess their sins, and earnestly pray for divine mercy, wisdom, and joy in God's favor throughout their transient days. Discover a timeless meditation on seeking God's enduring grace."
 weight: 90
 ---
 

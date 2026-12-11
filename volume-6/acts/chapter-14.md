@@ -1,8 +1,7 @@
 ---
-title: "Acts 14 | The Complete Matthew Henry Bible Commentary"
+title: "Acts 14"
 linkTitle: "14"
-description: >
-  Dive deep into Acts Chapter 14 to explore the transformative ministry of Paul and Barnabas among the Gentiles. This commentary details the challenges of persecution, the power of miracles, and the vital lessons on enduring faith and perseverance in the Christian journey.
+description: "Dive deep into Acts Chapter 14 to explore the transformative ministry of Paul and Barnabas among the Gentiles. This commentary details the challenges of persecution, the power of miracles, and the vital lessons on enduring faith and perseverance in the Christian journey."
 weight: 14
 ---
 

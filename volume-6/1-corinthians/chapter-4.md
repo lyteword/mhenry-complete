@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 4 | The Complete Matthew Henry Bible Commentary"
+title: "1 Corinthians 4"
 linkTitle: "4"
-description: >
-  Dive deep into 1 Corinthians 4 to master the principles of faithful stewardship, humility, and enduring spiritual suffering. This powerful commentary explores Paul's tender fatherly love, the danger of pride, and the true source of God's power to guide Christian leadership.
+description: "Dive deep into 1 Corinthians 4 to master the principles of faithful stewardship, humility, and enduring spiritual suffering. This powerful commentary explores Paul's tender fatherly love, the danger of pride, and the true source of God's power to guide Christian leadership."
 weight: 4
 ---
 

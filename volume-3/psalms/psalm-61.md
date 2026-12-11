@@ -1,8 +1,7 @@
 ---
-title: "Psalm 61 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 61"
 linkTitle: "61"
-description: >
-  Discover the profound message of Psalm 61, a timeless guide on how to cry out to God in times of overwhelming distress. Explore themes of seeking refuge, unwavering trust in divine protection, and finding ultimate comfort in God's presence. This powerful psalm inspires believers to maintain steadfast faith and offer eternal praise, no matter the trial.
+description: "Discover the profound message of Psalm 61, a timeless guide on how to cry out to God in times of overwhelming distress. Explore themes of seeking refuge, unwavering trust in divine protection, and finding ultimate comfort in God's presence. This powerful psalm inspires believers to maintain steadfast faith and offer eternal praise, no matter the trial."
 weight: 61
 ---
 

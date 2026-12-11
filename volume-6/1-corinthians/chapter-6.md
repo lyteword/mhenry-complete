@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 6 | The Complete Matthew Henry Bible Commentary"
+title: "1 Corinthians 6"
 linkTitle: "6"
-description: >
-  Dive deep into 1 Corinthians Chapter 6 to uncover the apostle's profound teachings on Christian conduct, addressing issues like litigiousness, the gravity of fornication, and the sanctity of the body as the temple of the Holy Spirit. This essential commentary explores the call to prioritize brotherhood, recognize the ultimate judgment of the saints, and understand why glorifying God through our body and spirit is paramount. Learn how to navigate conflicts and maintain holiness in light of these critical biblical truths.
+description: "Dive deep into 1 Corinthians Chapter 6 to uncover the apostle's profound teachings on Christian conduct, addressing issues like litigiousness, the gravity of fornication, and the sanctity of the body as the temple of the Holy Spirit. This essential commentary explores the call to prioritize brotherhood, recognize the ultimate judgment of the saints, and understand why glorifying God through our body and spirit is paramount. Learn how to navigate conflicts and maintain holiness in light of these critical biblical truths."
 weight: 6
 ---
 

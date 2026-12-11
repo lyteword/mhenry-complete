@@ -1,8 +1,7 @@
 ---
-title: "Judges 12 | The Complete Matthew Henry Bible Commentary"
+title: "Judges 12"
 linkTitle: "12"
-description: >
-  Dive deep into Judges Chapter 12 with this comprehensive commentary, exploring the intense conflict between Jephthah and the proud Ephraimites. This analysis reveals profound themes of pride, divine justice, and the consequences of tribal strife in ancient Israel's history. Discover the detailed biblical narrative and theological insights that illuminate the dynamics of leadership and conflict.
+description: "Dive deep into Judges Chapter 12 with this comprehensive commentary, exploring the intense conflict between Jephthah and the proud Ephraimites. This analysis reveals profound themes of pride, divine justice, and the consequences of tribal strife in ancient Israel's history. Discover the detailed biblical narrative and theological insights that illuminate the dynamics of leadership and conflict."
 weight: 12
 ---
 

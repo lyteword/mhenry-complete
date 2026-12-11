@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 21 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 21"
 linkTitle: "21"
-description: >
-  Explore the profound prophecy of Isaiah 21, detailing the impending destruction of Babylon and the fate of Kedar, interpreted through a detailed biblical commentary. Discover the spiritual warnings and the ultimate assurance of hope for God's people amidst times of tribulation. This comprehensive study unlocks the deep theological meaning behind this pivotal ancient text.
+description: "Explore the profound prophecy of Isaiah 21, detailing the impending destruction of Babylon and the fate of Kedar, interpreted through a detailed biblical commentary. Discover the spiritual warnings and the ultimate assurance of hope for God's people amidst times of tribulation. This comprehensive study unlocks the deep theological meaning behind this pivotal ancient text."
 weight: 21
 ---
 

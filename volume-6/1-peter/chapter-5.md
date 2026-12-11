@@ -1,8 +1,7 @@
 ---
-title: "1 Peter 5 | The Complete Matthew Henry Bible Commentary"
+title: "1 Peter 5"
 linkTitle: "5"
-description: >
-  Discover the essential pastoral advice in 1 Peter 5, offering clear direction for church leaders on leading with humility and dedication. Learn practical strategies on how to feed your flock willingly, resist temptation, and cast all your care upon God for eternal glory. This powerful chapter guides believers toward spiritual vigilance and perseverance, strengthening your faith through submission and trust in God's mighty grace.
+description: "Discover the essential pastoral advice in 1 Peter 5, offering clear direction for church leaders on leading with humility and dedication. Learn practical strategies on how to feed your flock willingly, resist temptation, and cast all your care upon God for eternal glory. This powerful chapter guides believers toward spiritual vigilance and perseverance, strengthening your faith through submission and trust in God's mighty grace."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 8 | The Complete Matthew Henry Bible Commentary"
+title: "Genesis 8"
 linkTitle: "8"
-description: >
-  Discover the profound story of Genesis Chapter 8, where God demonstrates His immense divine mercy by repairing the world after the great flood. This chapter explores how Noah's patience and faith led to salvation, highlighting God's sovereign providence and the promise of a new beginning. Explore the powerful themes of divine remembrance, hope, and God's unwavering commitment to His covenant.
+description: "Discover the profound story of Genesis Chapter 8, where God demonstrates His immense divine mercy by repairing the world after the great flood. This chapter explores how Noah's patience and faith led to salvation, highlighting God's sovereign providence and the promise of a new beginning. Explore the powerful themes of divine remembrance, hope, and God's unwavering commitment to His covenant."
 weight: 8
 ---
 

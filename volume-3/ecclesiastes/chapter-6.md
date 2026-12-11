@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 6 | The Complete Matthew Henry Bible Commentary"
+title: "Ecclesiastes 6"
 linkTitle: "6"
-description: >
-  Uncover the profound vanity of worldly wealth and insatiable desire in this chapter. Explore why chasing material riches leads to a restless soul and emptiness, and discover the true path to lasting fulfillment beyond the temporary pleasures of the world. Learn the wisdom of contentment and embrace the perspective that true happiness lies in acceptance, not acquisition.
+description: "Uncover the profound vanity of worldly wealth and insatiable desire in this chapter. Explore why chasing material riches leads to a restless soul and emptiness, and discover the true path to lasting fulfillment beyond the temporary pleasures of the world. Learn the wisdom of contentment and embrace the perspective that true happiness lies in acceptance, not acquisition."
 weight: 6
 ---
 

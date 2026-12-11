@@ -1,8 +1,7 @@
 ---
-title: "Ezra 10 | The Complete Matthew Henry Bible Commentary"
+title: "Ezra 10"
 linkTitle: "10"
-description: >
-  Explore Ezra Chapter 10 in this detailed biblical commentary to understand the powerful process of national reformation. Discover how the people responded to Ezra's confession, the covenant proposed by Shechaniah, and the successful redress of the sin of taking strange wives through repentance and adherence to God's law. Uncover themes of hope, justice, and spiritual renewal in this essential study of biblical history.
+description: "Explore Ezra Chapter 10 in this detailed biblical commentary to understand the powerful process of national reformation. Discover how the people responded to Ezra's confession, the covenant proposed by Shechaniah, and the successful redress of the sin of taking strange wives through repentance and adherence to God's law. Uncover themes of hope, justice, and spiritual renewal in this essential study of biblical history."
 weight: 10
 ---
 

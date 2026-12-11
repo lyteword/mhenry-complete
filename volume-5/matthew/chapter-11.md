@@ -1,8 +1,7 @@
 ---
-title: "Matthew 11 | The Complete Matthew Henry Bible Commentary"
+title: "Matthew 11"
 linkTitle: "11"
-description: >
-  Dive deep into Matthew 11 to understand the profound message of Jesus' tireless ministry, the compelling evidence of His divine works, and the crucial role of John the Baptist as the forerunner. Discover how hearing the gospel and striving for the kingdom of heaven is the ultimate path to salvation, offering powerful insights into divine grace and perseverance.
+description: "Dive deep into Matthew 11 to understand the profound message of Jesus' tireless ministry, the compelling evidence of His divine works, and the crucial role of John the Baptist as the forerunner. Discover how hearing the gospel and striving for the kingdom of heaven is the ultimate path to salvation, offering powerful insights into divine grace and perseverance."
 weight: 11
 ---
 

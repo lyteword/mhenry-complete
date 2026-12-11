@@ -1,8 +1,7 @@
 ---
-title: "Psalm 75 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 75"
 linkTitle: "75"
-description: >
-  Delve into Psalm 75 to explore the profound themes of God's absolute sovereignty, the proper use of power, and the true source of all earthly promotion. This in-depth biblical commentary examines David's thanksgiving, the duty of righteous judgment, and the inescapable divine judgment awaiting the wicked.
+description: "Delve into Psalm 75 to explore the profound themes of God's absolute sovereignty, the proper use of power, and the true source of all earthly promotion. This in-depth biblical commentary examines David's thanksgiving, the duty of righteous judgment, and the inescapable divine judgment awaiting the wicked."
 weight: 75
 ---
 

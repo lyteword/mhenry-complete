@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 22 | The Complete Matthew Henry Bible Commentary"
+title: "Ezekiel 22"
 linkTitle: "22"
-description: >
-  Explore Ezekiel Chapter 22 to discover the comprehensive catalogue of sins that led to the downfall of Jerusalem. This powerful biblical commentary details how the nation was condemned as dross and faces inevitable divine wrath and judgment. Understand the profound warnings about idolatry, oppression, and the failure of religious leadership.
+description: "Explore Ezekiel Chapter 22 to discover the comprehensive catalogue of sins that led to the downfall of Jerusalem. This powerful biblical commentary details how the nation was condemned as dross and faces inevitable divine wrath and judgment. Understand the profound warnings about idolatry, oppression, and the failure of religious leadership."
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 29 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 29"
 linkTitle: "29"
-description: >
-  Discover the powerful religious reformation under King Hezekiah in 2 Chronicles 29. This chapter details the zealous cleansing of the Temple, the making of atonement sacrifices, and the revival of God's ordinances. Learn how true repentance and diligent service can bring about a sudden and marvelous turnaround for a nation.
+description: "Discover the powerful religious reformation under King Hezekiah in 2 Chronicles 29. This chapter details the zealous cleansing of the Temple, the making of atonement sacrifices, and the revival of God's ordinances. Learn how true repentance and diligent service can bring about a sudden and marvelous turnaround for a nation."
 weight: 29
 ---
 

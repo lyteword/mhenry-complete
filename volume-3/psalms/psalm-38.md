@@ -1,8 +1,7 @@
 ---
-title: "Psalm 38 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 38"
 linkTitle: "38"
-description: >
-  Explore Psalm 38, a profound penitential psalm detailing David's intense grief over sin, bodily sickness, and betrayal. This commentary helps readers process deep suffering by exploring themes of God's wrath, the burden of guilt, and finding ultimate comfort and hope in trusting in God's presence and salvation.
+description: "Explore Psalm 38, a profound penitential psalm detailing David's intense grief over sin, bodily sickness, and betrayal. This commentary helps readers process deep suffering by exploring themes of God's wrath, the burden of guilt, and finding ultimate comfort and hope in trusting in God's presence and salvation."
 weight: 38
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 5 | The Complete Matthew Henry Bible Commentary"
+title: "2 Corinthians 5"
 linkTitle: "5"
-description: >
-  Discover the profound assurance of eternal happiness and the vital call to action in 2 Corinthians chapter 5. This deep dive explores the believer's hope beyond death, the transformative power of regeneration, and the essential role of reconciliation through Jesus Christ. Learn how to live with confident faith, fulfilling our duty as ambassadors for God and embracing the ministry of reconciliation for lasting spiritual growth.
+description: "Discover the profound assurance of eternal happiness and the vital call to action in 2 Corinthians chapter 5. This deep dive explores the believer's hope beyond death, the transformative power of regeneration, and the essential role of reconciliation through Jesus Christ. Learn how to live with confident faith, fulfilling our duty as ambassadors for God and embracing the ministry of reconciliation for lasting spiritual growth."
 weight: 5
 ---
 

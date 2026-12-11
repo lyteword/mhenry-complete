@@ -1,8 +1,7 @@
 ---
-title: "Acts 13 | The Complete Matthew Henry Bible Commentary"
+title: "Acts 13"
 linkTitle: "13"
-description: >
-  Explore Acts 13 through this in-depth commentary, detailing the divine commissioning of Paul and Barnabas to spread the gospel to the Gentiles. Discover the strategic, cautious mission, the encounter with opposition, and Paul's profound sermon that firmly establishes Jesus Christ as the promised Saviour for all nations. Uncover the foundational history of God's covenant faithfulness and the triumphant fulfillment in the New Testament.
+description: "Explore Acts 13 through this in-depth commentary, detailing the divine commissioning of Paul and Barnabas to spread the gospel to the Gentiles. Discover the strategic, cautious mission, the encounter with opposition, and Paul's profound sermon that firmly establishes Jesus Christ as the promised Saviour for all nations. Uncover the foundational history of God's covenant faithfulness and the triumphant fulfillment in the New Testament."
 weight: 13
 ---
 

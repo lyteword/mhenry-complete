@@ -1,8 +1,7 @@
 ---
-title: "Psalm 3 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 3"
 linkTitle: "3"
-description: >
-  Discover the profound comfort of Psalm 3, where David, fleeing from his enemies, shifts from distress to unwavering faith. This powerful passage reveals the security found in divine protection, assuring believers that God is our shield, our glory, and the ultimate source of salvation. Learn how to find peace and courage by trusting in God's unfailing grace, even amidst life's greatest troubles.
+description: "Discover the profound comfort of Psalm 3, where David, fleeing from his enemies, shifts from distress to unwavering faith. This powerful passage reveals the security found in divine protection, assuring believers that God is our shield, our glory, and the ultimate source of salvation. Learn how to find peace and courage by trusting in God's unfailing grace, even amidst life's greatest troubles."
 weight: 3
 ---
 

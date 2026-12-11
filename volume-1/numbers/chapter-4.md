@@ -1,8 +1,7 @@
 ---
-title: "Numbers 4 | The Complete Matthew Henry Bible Commentary"
+title: "Numbers 4"
 linkTitle: "4"
-description: >
-  Explore the detailed biblical commentary on Numbers Chapter 4, revealing the specific roles and organizational structure of the Levites—the Kohathites, Gershonites, and Merarites—in serving the Tabernacle. Discover profound insights into the divine requirements for ministry, including age qualifications and the crucial task of preserving God's holy institutions through dedicated service.
+description: "Explore the detailed biblical commentary on Numbers Chapter 4, revealing the specific roles and organizational structure of the Levites—the Kohathites, Gershonites, and Merarites—in serving the Tabernacle. Discover profound insights into the divine requirements for ministry, including age qualifications and the crucial task of preserving God's holy institutions through dedicated service."
 weight: 4
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 6 | The Complete Matthew Henry Bible Commentary"
+title: "1 Kings 6"
 linkTitle: "6"
-description: >
-  Explore the detailed biblical commentary on 1 Kings Chapter 6, revealing the grand construction of the Temple of Solomon. Discover the architectural details, the symbolism of the cherubim, and the profound theological meaning of the Temple as a representation of Christ and the living church. This in-depth study offers deep insights into God's glory, obedience, and the nature of divine presence.
+description: "Explore the detailed biblical commentary on 1 Kings Chapter 6, revealing the grand construction of the Temple of Solomon. Discover the architectural details, the symbolism of the cherubim, and the profound theological meaning of the Temple as a representation of Christ and the living church. This in-depth study offers deep insights into God's glory, obedience, and the nature of divine presence."
 weight: 6
 ---
 

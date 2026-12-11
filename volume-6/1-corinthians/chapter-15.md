@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 15 | The Complete Matthew Henry Bible Commentary"
+title: "1 Corinthians 15"
 linkTitle: "15"
-description: >
-  Discover the foundational truth of Christianity in 1 Corinthians 15: The apostle powerfully establishes the certainty of the Resurrection of Christ, proving it is the cornerstone of salvation. Explore the profound implications of this resurrection—from the promise of eternal life for believers to the ultimate conquest over death—and understand why this doctrine is the non-negotiable hope for every Christian.
+description: "Discover the foundational truth of Christianity in 1 Corinthians 15: The apostle powerfully establishes the certainty of the Resurrection of Christ, proving it is the cornerstone of salvation. Explore the profound implications of this resurrection—from the promise of eternal life for believers to the ultimate conquest over death—and understand why this doctrine is the non-negotiable hope for every Christian."
 weight: 15
 ---
 

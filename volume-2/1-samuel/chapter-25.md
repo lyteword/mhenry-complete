@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 25 | The Complete Matthew Henry Bible Commentary"
+title: "1 Samuel 25"
 linkTitle: "25"
-description: >
-  Explore the powerful narrative of 1 Samuel 25, detailing the conflict between David and the ungrateful Nabal. Discover how the wisdom and prudence of Abigail saved her husband and family from ruin, offering profound lessons on forgiveness, virtuous conduct, and God's providence. This commentary reveals timeless truths about handling conflict and the power of wise counsel.
+description: "Explore the powerful narrative of 1 Samuel 25, detailing the conflict between David and the ungrateful Nabal. Discover how the wisdom and prudence of Abigail saved her husband and family from ruin, offering profound lessons on forgiveness, virtuous conduct, and God's providence. This commentary reveals timeless truths about handling conflict and the power of wise counsel."
 weight: 25
 ---
 

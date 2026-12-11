@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 26 | The Complete Matthew Henry Bible Commentary"
+title: "Leviticus 26"
 linkTitle: "26"
-description: >
-  Dive deep into Leviticus 26 to understand the profound dualities of God's covenant: the blessings promised for obedience and the severe judgments threatened for disobedience. Uncover the critical path to divine mercy through confession and repentance, revealing the enduring hope rooted in God's faithfulness to His promises.
+description: "Dive deep into Leviticus 26 to understand the profound dualities of God's covenant: the blessings promised for obedience and the severe judgments threatened for disobedience. Uncover the critical path to divine mercy through confession and repentance, revealing the enduring hope rooted in God's faithfulness to His promises."
 weight: 26
 ---
 

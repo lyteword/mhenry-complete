@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 11 | The Complete Matthew Henry Bible Commentary"
+title: "1 Corinthians 11"
 linkTitle: "11"
-description: >
-  Unpack the critical teachings of 1 Corinthians 11, analyzing Paul's stern warnings about church discord, proper gender roles, and the profound reverence required for the Lord's Supper. This essential commentary provides deep insight into Christian ethics, helping you understand the true meaning of remembrance and avoid spiritual profanation.
+description: "Unpack the critical teachings of 1 Corinthians 11, analyzing Paul's stern warnings about church discord, proper gender roles, and the profound reverence required for the Lord's Supper. This essential commentary provides deep insight into Christian ethics, helping you understand the true meaning of remembrance and avoid spiritual profanation."
 weight: 11
 ---
 

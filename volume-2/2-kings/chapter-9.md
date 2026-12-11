@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 9 | The Complete Matthew Henry Bible Commentary"
+title: "2 Kings 9"
 linkTitle: "9"
-description: >
-  Explore 2 Kings Chapter 9 to witness the dramatic execution of divine justice as Jehu is appointed to destroy the house of Ahab. This powerful account details the prophetic mandate, the violent confrontation, and the ultimate downfall of Jezebel, serving as a stark warning against idolatry and persecution in biblical history.
+description: "Explore 2 Kings Chapter 9 to witness the dramatic execution of divine justice as Jehu is appointed to destroy the house of Ahab. This powerful account details the prophetic mandate, the violent confrontation, and the ultimate downfall of Jezebel, serving as a stark warning against idolatry and persecution in biblical history."
 weight: 9
 ---
 

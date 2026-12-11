@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 13 | The Complete Matthew Henry Bible Commentary"
+title: "2 Samuel 13"
 linkTitle: "13"
-description: >
-  Dive deep into 2 Samuel 13 with this expert commentary on the shocking story of Amnon's incest and Absalom's murder. Discover profound insights into the devastating consequences of sin, the nature of revenge, and the tragic ripple effects within a royal family.
+description: "Dive deep into 2 Samuel 13 with this expert commentary on the shocking story of Amnon's incest and Absalom's murder. Discover profound insights into the devastating consequences of sin, the nature of revenge, and the tragic ripple effects within a royal family."
 weight: 13
 ---
 

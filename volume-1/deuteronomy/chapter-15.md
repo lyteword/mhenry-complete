@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 15 | The Complete Matthew Henry Bible Commentary"
+title: "Deuteronomy 15"
 linkTitle: "15"
-description: >
-  Discover the profound wisdom of Deuteronomy Chapter 15, exploring ancient laws on debt release, charitable lending, and the release of servants. Learn how this chapter teaches crucial lessons on stewardship, compassion for the poor, and the blessing that comes from giving cheerfully. This commentary illuminates timeless spiritual principles for modern-day generosity and justice.
+description: "Discover the profound wisdom of Deuteronomy Chapter 15, exploring ancient laws on debt release, charitable lending, and the release of servants. Learn how this chapter teaches crucial lessons on stewardship, compassion for the poor, and the blessing that comes from giving cheerfully. This commentary illuminates timeless spiritual principles for modern-day generosity and justice."
 weight: 15
 ---
 

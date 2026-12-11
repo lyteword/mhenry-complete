@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 16 | The Complete Matthew Henry Bible Commentary"
+title: "Ezekiel 16"
 linkTitle: "16"
-description: >
-  This in-depth study of Ezekiel 16 unveils the shocking history of Israel, detailing how profound idolatry and ungratefulness led to divine judgment. Discover the contrast between God's immense mercy and the catastrophic consequences of spiritual betrayal, offering essential theological lessons on sin, consequence, and the call for repentance.
+description: "This in-depth study of Ezekiel 16 unveils the shocking history of Israel, detailing how profound idolatry and ungratefulness led to divine judgment. Discover the contrast between God's immense mercy and the catastrophic consequences of spiritual betrayal, offering essential theological lessons on sin, consequence, and the call for repentance."
 weight: 16
 ---
 

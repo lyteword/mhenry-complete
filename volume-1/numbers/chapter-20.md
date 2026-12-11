@@ -1,8 +1,7 @@
 ---
-title: "Numbers 20 | The Complete Matthew Henry Bible Commentary"
+title: "Numbers 20"
 linkTitle: "20"
-description: >
-  Explore Numbers Chapter 20, a profound study on the fortieth year of the wilderness journey, detailing the dramatic crisis when Israel lacked water and their resulting murmuring against Moses and Aaron. This chapter powerfully illustrates God's immense power and mercy, as He provides water from the rock, while also examining the solemn transition of the priesthood through the death of Aaron.
+description: "Explore Numbers Chapter 20, a profound study on the fortieth year of the wilderness journey, detailing the dramatic crisis when Israel lacked water and their resulting murmuring against Moses and Aaron. This chapter powerfully illustrates God's immense power and mercy, as He provides water from the rock, while also examining the solemn transition of the priesthood through the death of Aaron."
 weight: 20
 ---
 

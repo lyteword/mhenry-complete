@@ -1,8 +1,7 @@
 ---
-title: "Genesis 20 | The Complete Matthew Henry Bible Commentary"
+title: "Genesis 20"
 linkTitle: "20"
-description: >
-  Explore Genesis 20 to uncover the profound interplay between human error and divine mercy. This commentary delves into Abraham's transgression, the powerful intervention of God through a dream, and the ultimate demonstration of justice and grace as Abimelech restores Abraham's wife. Discover deep theological insights on sin, repentance, and the powerful role of a prophet's prayer in God's plan for restoration.
+description: "Explore Genesis 20 to uncover the profound interplay between human error and divine mercy. This commentary delves into Abraham's transgression, the powerful intervention of God through a dream, and the ultimate demonstration of justice and grace as Abimelech restores Abraham's wife. Discover deep theological insights on sin, repentance, and the powerful role of a prophet's prayer in God's plan for restoration."
 weight: 20
 ---
 

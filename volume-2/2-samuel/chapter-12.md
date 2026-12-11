@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 12 | The Complete Matthew Henry Bible Commentary"
+title: "2 Samuel 12"
 linkTitle: "12"
-description: >
-  Explore the profound journey of David's sin, heartfelt repentance, and the overwhelming grace of God in 2 Samuel Chapter 12. This detailed commentary examines Nathan's confrontation, David's deep humiliation, and the ultimate reconciliation, culminating in the birth of Solomon. Discover powerful lessons on forgiveness, divine mercy, and how God restores hope even after grievous sin.
+description: "Explore the profound journey of David's sin, heartfelt repentance, and the overwhelming grace of God in 2 Samuel Chapter 12. This detailed commentary examines Nathan's confrontation, David's deep humiliation, and the ultimate reconciliation, culminating in the birth of Solomon. Discover powerful lessons on forgiveness, divine mercy, and how God restores hope even after grievous sin."
 weight: 12
 ---
 

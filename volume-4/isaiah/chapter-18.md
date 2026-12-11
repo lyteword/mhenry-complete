@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 18 | The Complete Matthew Henry Bible Commentary"
+title: "Isaiah 18"
 linkTitle: "18"
-description: >
-  Explore Isaiah 18, a profound biblical prophecy detailing God's judgment against threatening nations and His unwavering divine protection for His people. This commentary delves into the sovereignty of God, explaining how His providence ensures that even when enemies seem victorious, He intervenes to bring about ultimate victory and honor. Discover the deep theological insights into divine warfare, national fate, and the lasting triumph of the Lord of hosts.
+description: "Explore Isaiah 18, a profound biblical prophecy detailing God's judgment against threatening nations and His unwavering divine protection for His people. This commentary delves into the sovereignty of God, explaining how His providence ensures that even when enemies seem victorious, He intervenes to bring about ultimate victory and honor. Discover the deep theological insights into divine warfare, national fate, and the lasting triumph of the Lord of hosts."
 weight: 18
 ---
 

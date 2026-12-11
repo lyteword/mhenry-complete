@@ -1,8 +1,7 @@
 ---
-title: "John 11 | The Complete Matthew Henry Bible Commentary"
+title: "John 11"
 linkTitle: "11"
-description: >
-  Uncover the powerful message of John 11 with this in-depth Bible commentary on the raising of Lazarus. Discover how Christ's miracle serves as the crowning proof of his mission, exploring profound themes of death, resurrection, and the assurance of eternal life.
+description: "Uncover the powerful message of John 11 with this in-depth Bible commentary on the raising of Lazarus. Discover how Christ's miracle serves as the crowning proof of his mission, exploring profound themes of death, resurrection, and the assurance of eternal life."
 weight: 11
 ---
 

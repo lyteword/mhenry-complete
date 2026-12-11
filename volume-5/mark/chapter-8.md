@@ -1,8 +1,7 @@
 ---
-title: "Mark 8 | The Complete Matthew Henry Bible Commentary"
+title: "Mark 8"
 linkTitle: "8"
-description: >
-  Dive into Mark Chapter 8 to explore profound teachings on Christ's miraculous provision, the dangers of false religious influences, and the true cost of discipleship. Discover how Jesus uses powerful miracles to demonstrate his compassion and how his message calls believers to radical self-denial and unwavering faith in the face of suffering.
+description: "Dive into Mark Chapter 8 to explore profound teachings on Christ's miraculous provision, the dangers of false religious influences, and the true cost of discipleship. Discover how Jesus uses powerful miracles to demonstrate his compassion and how his message calls believers to radical self-denial and unwavering faith in the face of suffering."
 weight: 8
 ---
 

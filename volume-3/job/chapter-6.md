@@ -1,8 +1,7 @@
 ---
-title: "Job 6 | The Complete Matthew Henry Bible Commentary"
+title: "Job 6"
 linkTitle: "6"
-description: >
-  Dive deep into Job Chapter 6 with this expert commentary, exploring the profound themes of intense suffering, divine struggle, and the complexities of human friendship during crisis. Discover profound biblical wisdom on finding hope, maintaining integrity, and trusting in God amidst life's heaviest afflictions.
+description: "Dive deep into Job Chapter 6 with this expert commentary, exploring the profound themes of intense suffering, divine struggle, and the complexities of human friendship during crisis. Discover profound biblical wisdom on finding hope, maintaining integrity, and trusting in God amidst life's heaviest afflictions."
 weight: 6
 ---
 

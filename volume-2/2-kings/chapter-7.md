@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 7 | The Complete Matthew Henry Bible Commentary"
+title: "2 Kings 7"
 linkTitle: "7"
-description: >
-  Discover the powerful story of 2 Kings Chapter 7, where Elisha's prophecy is fulfilled as relief arrives for Samaria. Explore how divine intervention, the terror of a supernatural noise, and the consequences of unbelief led to a miraculous plenty. Learn about God's power in times of desperate siege and the certainty of divine promises.
+description: "Discover the powerful story of 2 Kings Chapter 7, where Elisha's prophecy is fulfilled as relief arrives for Samaria. Explore how divine intervention, the terror of a supernatural noise, and the consequences of unbelief led to a miraculous plenty. Learn about God's power in times of desperate siege and the certainty of divine promises."
 weight: 7
 ---
 

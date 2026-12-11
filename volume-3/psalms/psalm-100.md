@@ -1,8 +1,7 @@
 ---
-title: "Psalm 100 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 100"
 linkTitle: "100"
-description: >
-  Discover the powerful message of Psalm 100, an ancient call to make a joyful noise to the Lord and serve Him with gladness. Explore the profound truths about God's nature—His mercy, truth, and sovereignty—to deepen your devotion and embrace true worship. This psalm is the ultimate guide to thanksgiving and praise.
+description: "Discover the powerful message of Psalm 100, an ancient call to make a joyful noise to the Lord and serve Him with gladness. Explore the profound truths about God's nature—His mercy, truth, and sovereignty—to deepen your devotion and embrace true worship. This psalm is the ultimate guide to thanksgiving and praise."
 weight: 100
 ---
 

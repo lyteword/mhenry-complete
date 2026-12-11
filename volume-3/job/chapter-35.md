@@ -1,8 +1,7 @@
 ---
-title: "Job 35 | The Complete Matthew Henry Bible Commentary"
+title: "Job 35"
 linkTitle: "35"
-description: >
-  Explore the profound theological insights of Job 35 through this commentary, examining Job's struggles with questioning divine justice and the cries of the oppressed. Discover how to overcome despair by understanding God's infinite wisdom and trusting in His providence, even during the darkest times.
+description: "Explore the profound theological insights of Job 35 through this commentary, examining Job's struggles with questioning divine justice and the cries of the oppressed. Discover how to overcome despair by understanding God's infinite wisdom and trusting in His providence, even during the darkest times."
 weight: 35
 ---
 

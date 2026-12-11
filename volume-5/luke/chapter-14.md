@@ -1,8 +1,7 @@
 ---
-title: "Luke 14 | The Complete Matthew Henry Bible Commentary"
+title: "Luke 14"
 linkTitle: "14"
-description: >
-  Discover the profound lessons of Luke 14, exploring essential themes of humility, radical charity, and the true cost of discipleship. Learn how Jesus teaches us to reject pride, serve the poor, and prepare for the feast in the Kingdom of God through deliberate self-denial. This chapter offers powerful guidance on how to live a life of genuine faith and lasting spiritual reward.
+description: "Discover the profound lessons of Luke 14, exploring essential themes of humility, radical charity, and the true cost of discipleship. Learn how Jesus teaches us to reject pride, serve the poor, and prepare for the feast in the Kingdom of God through deliberate self-denial. This chapter offers powerful guidance on how to live a life of genuine faith and lasting spiritual reward."
 weight: 14
 ---
 

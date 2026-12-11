@@ -1,8 +1,7 @@
 ---
-title: "Nahum 2 | The Complete Matthew Henry Bible Commentary"
+title: "Nahum 2"
 linkTitle: "2"
-description: >
-  Uncover the intense biblical prophecy of Nahum chapter 2, detailing the terrifying military approach and inevitable destruction of Nineveh. This in-depth commentary explores the causes of judgment, the spectacle of the siege, and the ultimate void left by worldly power, offering profound insight into divine justice.
+description: "Uncover the intense biblical prophecy of Nahum chapter 2, detailing the terrifying military approach and inevitable destruction of Nineveh. This in-depth commentary explores the causes of judgment, the spectacle of the siege, and the ultimate void left by worldly power, offering profound insight into divine justice."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Esther 9 | The Complete Matthew Henry Bible Commentary"
+title: "Esther 9"
 linkTitle: "9"
-description: >
-  Dive deep into the powerful biblical narrative of Esther Chapter 9, exploring the decisive victory of the Jews over their enemies and the role of divine providence. This detailed commentary unveils the profound meaning behind the Feast of Purim, teaching timeless lessons on unity, gratitude, and remembering God's faithfulness.
+description: "Dive deep into the powerful biblical narrative of Esther Chapter 9, exploring the decisive victory of the Jews over their enemies and the role of divine providence. This detailed commentary unveils the profound meaning behind the Feast of Purim, teaching timeless lessons on unity, gratitude, and remembering God's faithfulness."
 weight: 9
 ---
 

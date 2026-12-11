@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 38 | The Complete Matthew Henry Bible Commentary"
+title: "Ezekiel 38"
 linkTitle: "38"
-description: >
-  Uncover the profound prophecies of Ezekiel 38, detailing the conflict between the people of Israel and the formidable enemy, Gog and Magog. This analysis explores God's masterful orchestration, revealing His divine protection and ultimate victory over all earthly powers. Discover the assurance of triumph and the deep theological meaning behind these crucial end-times events.
+description: "Uncover the profound prophecies of Ezekiel 38, detailing the conflict between the people of Israel and the formidable enemy, Gog and Magog. This analysis explores God's masterful orchestration, revealing His divine protection and ultimate victory over all earthly powers. Discover the assurance of triumph and the deep theological meaning behind these crucial end-times events."
 weight: 38
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 8 | The Complete Matthew Henry Bible Commentary"
+title: "2 Chronicles 8"
 linkTitle: "8"
-description: >
-  Discover the grand scope of Solomon's reign in 2 Chronicles Chapter 8, exploring his extensive building projects, the meticulous organization of temple service, and his successful trade expeditions for gold. This chapter offers profound insights into the balance between worldly ambition and divine devotion, teaching valuable lessons about diligence, industry, and the true nature of spiritual wealth.
+description: "Discover the grand scope of Solomon's reign in 2 Chronicles Chapter 8, exploring his extensive building projects, the meticulous organization of temple service, and his successful trade expeditions for gold. This chapter offers profound insights into the balance between worldly ambition and divine devotion, teaching valuable lessons about diligence, industry, and the true nature of spiritual wealth."
 weight: 8
 ---
 

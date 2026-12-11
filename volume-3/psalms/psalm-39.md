@@ -1,8 +1,7 @@
 ---
-title: "Psalm 39 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 39"
 linkTitle: "39"
-description: >
-  Explore Psalm 39, a profound meditation on the struggle between human passion and divine patience. Discover how David confronts the vanity of life and mortality, finding ultimate hope and strength by placing his trust entirely in God amidst affliction. This psalm is a powerful guide for seeking peace and enduring life's trials.
+description: "Explore Psalm 39, a profound meditation on the struggle between human passion and divine patience. Discover how David confronts the vanity of life and mortality, finding ultimate hope and strength by placing his trust entirely in God amidst affliction. This psalm is a powerful guide for seeking peace and enduring life's trials."
 weight: 39
 ---
 

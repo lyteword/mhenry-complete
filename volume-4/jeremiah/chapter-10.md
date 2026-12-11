@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 10 | The Complete Matthew Henry Bible Commentary"
+title: "Jeremiah 10"
 linkTitle: "10"
-description: >
-  Explore Jeremiah Chapter 10 to understand the profound warnings against idolatry and the absolute sovereignty of the true God. This commentary delves into the folly of false gods and the devastating judgment awaiting both the captive and the remaining people of Judah. Discover the power of divine providence and why cleaving to the LORD is the only path to lasting happiness.
+description: "Explore Jeremiah Chapter 10 to understand the profound warnings against idolatry and the absolute sovereignty of the true God. This commentary delves into the folly of false gods and the devastating judgment awaiting both the captive and the remaining people of Judah. Discover the power of divine providence and why cleaving to the LORD is the only path to lasting happiness."
 weight: 10
 ---
 

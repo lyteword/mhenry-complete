@@ -1,8 +1,7 @@
 ---
-title: "Psalm 111 | The Complete Matthew Henry Bible Commentary"
+title: "Psalm 111"
 linkTitle: "111"
-description: >
-  Discover the profound praise found in Psalm 111, which celebrates the greatness, righteousness, and power of God's works. Learn how observing His glorious acts, His covenant faithfulness, and His compassion leads to eternal wisdom and lasting happiness. This commentary explores the enduring truth of God's mighty deeds and the path to reverence.
+description: "Discover the profound praise found in Psalm 111, which celebrates the greatness, righteousness, and power of God's works. Learn how observing His glorious acts, His covenant faithfulness, and His compassion leads to eternal wisdom and lasting happiness. This commentary explores the enduring truth of God's mighty deeds and the path to reverence."
 weight: 111
 ---
 
