@@ -1,7 +1,7 @@
 ---
 title: "Psalm 101"
 linkTitle: "101"
-description: "Discover the profound wisdom of Psalm 101, a solemn vow from David outlining the principles of mercy, justice, and righteous living. This passage offers timeless guidance on maintaining personal integrity, governing with wisdom, and zealously purging wickedness from both the family and the nation. Explore David's model for virtue, piety, and the pursuit of a perfect life."
+description: "Matthew Henry's exposition of Psalm 101 examines David's solemn vow of mercy and judgment, offering a godly model for rulers and private households."
 weight: 101
 ---
 

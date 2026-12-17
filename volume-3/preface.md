@@ -1,7 +1,7 @@
 ---
 title: "Preface to Volume III"
 linkTitle: "Preface"
-description: "These five books of scripture which are contained in this third volume and which I have here endeavoured, according to the measure of the gift given to me, to explain and improve..."
+description: "In the Preface to Volume III, Matthew Henry reflects on how God's varied poetic books nourish every believer with spiritual edification."
 weight: 1
 toc: true
 ---

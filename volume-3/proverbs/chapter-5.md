@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 5"
 linkTitle: "5"
-description: "Explore the profound moral wisdom of Proverbs Chapter 5, offering a crucial guide against the dangers of whoredom, fornication, and sensuality. This commentary delves into the severe consequences of fleshly lusts while prescribing powerful remedies, emphasizing the sanctity of conjugal love and the necessity of divine guidance. Learn how to protect your soul and secure a blessed future through fidelity and reverence for God's watchful eye."
+description: "Matthew Henry's commentary on Proverbs 5 warns against sensual temptation, urging conjugal fidelity, reverence for God, and fear of sin's ruin."
 weight: 5
 ---
 

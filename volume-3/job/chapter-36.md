@@ -1,7 +1,7 @@
 ---
 title: "Job 36"
 linkTitle: "36"
-description: "Explore the profound theological depth of Job 36 through this detailed biblical commentary. Discover Elihu's powerful arguments on God's supreme sovereignty, divine providence, and the intricate workings of His justice, showing how affliction serves to reveal truth and lead humanity toward righteous submission. Uncover insights into the majesty of God's creation, from the clouds to the rain, and learn why acknowledging His infinite wisdom is the key to navigating life's trials."
+description: "In Job 36, Matthew Henry's commentary explores Elihu's counsel that trials humble believers, pointing to God's wisdom, care, and majesty."
 weight: 36
 ---
 

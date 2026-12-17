@@ -1,7 +1,7 @@
 ---
 title: "Psalm 134"
 linkTitle: "134"
-description: "Discover the powerful message of Psalm 134, a call to lift up your hands in devotion and bless the Lord. Learn how to find encouragement through mutual prayer and the profound spiritual blessings found in serving God. This psalm inspires active worship and deep communion with the Divine."
+description: "In Psalm 134, Matthew Henry's exposition closes the songs of degrees, calling priests on night watch in the temple to devoutly bless the Lord."
 weight: 134
 ---
 

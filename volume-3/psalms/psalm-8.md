@@ -1,7 +1,7 @@
 ---
 title: "Psalm 8"
 linkTitle: "8"
-description: "Explore Psalm 8 for a profound meditation on the glory and greatness of God and His magnificent creation. This powerful text explores God's divine dominion over all things and highlights the ultimate honor bestowed upon Jesus Christ, the Son of Man, as He is crowned with glory and authority. Discover the deep theological truth about divine condescension and how the Gospel reveals God's power in the world."
+description: "Matthew Henry's commentary on Psalm 8 meditates on the transcendent glory of God's name across creation and His gracious condescension to man."
 weight: 8
 ---
 

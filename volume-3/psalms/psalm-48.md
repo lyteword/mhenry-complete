@@ -1,7 +1,7 @@
 ---
 title: "Psalm 48"
 linkTitle: "48"
-description: "Discover the triumphant power of Psalm 48, a powerful hymn celebrating Jerusalem as the 'city of God' and Mount Zion as a refuge. Explore how this psalm reveals God's unwavering protection, divine guidance, and the eternal hope for the Gospel Church, encouraging believers to stand firm against all challenges."
+description: "In Psalm 48, Matthew Henry's exposition celebrates Zion's beauty and security, viewing Jerusalem's deliverance as a type of the heavenly church."
 weight: 48
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Proverbs"
 linkTitle: "Proverbs"
-description: "Read Matthew Henry's Complete Commentary on Proverbs."
+description: "Matthew Henry's exposition of Proverbs studies Solomon's Spirit-inspired wisdom written during his reign as king of Israel to guide daily godliness."
 group: "Old Testament"
 weight: 20
 listStyle: "chapters"

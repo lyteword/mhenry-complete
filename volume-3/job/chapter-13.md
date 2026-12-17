@@ -1,7 +1,7 @@
 ---
 title: "Job 13"
 linkTitle: "13"
-description: "Explore Job Chapter 13 to delve into the profound conflict between human falsehood and unwavering faith. This commentary explores Job's bold confrontation with his friends, his passionate pleas to God, and his ultimate reliance on divine trust amidst immense suffering. Discover deep theological insights into themes of repentance, divine judgment, and finding strength when facing life's greatest trials."
+description: "In his Job 13 exposition, Matthew Henry covers Job's bold rebuke of his friends' partiality and his resolute turn to God in confident faith."
 weight: 13
 ---
 

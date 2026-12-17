@@ -1,7 +1,7 @@
 ---
 title: "Psalm 120"
 linkTitle: "120"
-description: "Discover the profound comfort of Psalm 120, a powerful meditation on seeking deliverance from deceitful tongues and malicious enemies. This psalm offers deep insight into how fervent prayer can bring divine protection against false accusations and the wrath of liars. Learn how to find peace and strength when facing hostility by trusting in God's unwavering defense and wisdom."
+description: "In Psalm 120, Matthew Henry's exposition introduces the songs of degrees, addressing the psalmist's mournful complaints and private prayers to God."
 weight: 120
 ---
 

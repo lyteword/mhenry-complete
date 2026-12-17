@@ -1,7 +1,7 @@
 ---
 title: "Psalm 135"
 linkTitle: "135"
-description: "This deep dive into Psalm 135 reveals the unparalleled majesty and omnipotence of the Lord. Explore the profound themes of God's goodness, His historical triumphs, and the ultimate call to praise Him above all idols. Discover the power of Hallelujah in this inspiring psalm."
+description: "Matthew Henry presents a reverent exposition of Psalm 135, summoning God's servants to praise the living Creator above all vain earthly idols."
 weight: 135
 ---
 

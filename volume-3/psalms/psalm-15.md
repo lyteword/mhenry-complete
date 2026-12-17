@@ -1,7 +1,7 @@
 ---
 title: "Psalm 15"
 linkTitle: "15"
-description: "Discover the essential character requirements for a citizen of Zion in Psalm 15. This powerful biblical guide outlines the path to heaven by emphasizing walking uprightly, honesty in dealings, and genuine piety. Learn how to live a life of integrity that secures eternal happiness and eternal reward."
+description: "Matthew Henry's Psalm 15 exposition outlines the character of Zion's citizen, showing that holiness and integrity mark the path to heaven."
 weight: 15
 ---
 

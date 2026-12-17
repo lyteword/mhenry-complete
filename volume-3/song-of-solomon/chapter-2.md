@@ -1,7 +1,7 @@
 ---
 title: "Song Of Solomon 2"
 linkTitle: "2"
-description: "Discover the profound beauty of Christ's love as explored in Song of Solomon 2. This commentary delves into how believers are like lilies among thorns, finding deep comfort in communion with Christ, and receiving an urgent call to pursue purity and hope. Embrace the encouragement to overcome spiritual distractions and anticipate the glorious day of His return."
+description: "Song of Solomon 2 commentary by Matthew Henry reflects on Christ as the Rose of Sharon, his gracious call, and the church's joy in his love."
 weight: 2
 ---
 

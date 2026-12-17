@@ -1,7 +1,7 @@
 ---
 title: "Job 38"
 linkTitle: "38"
-description: "Dive deep into Job Chapter 38 and explore the staggering scope of God's creative power—from the foundations of the earth and the depths of the sea to the movements of the stars. This powerful biblical commentary reveals the limits of human understanding and calls for profound humility before the ultimate divine sovereignty."
+description: "In his Job 38 commentary, Matthew Henry expounds God's answer from the whirlwind, displaying His sovereign power in creation as Job falls silent."
 weight: 38
 ---
 

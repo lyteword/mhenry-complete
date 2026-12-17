@@ -1,7 +1,7 @@
 ---
 title: "Volume Three — Job to Song of Solomon"
 linkTitle: "Volume Three"
-description: "The Matthew Henry Commentary on the Whole Bible, Volume 3 (Job to Song of Solomon), provides devotional and practical analysis of the Old Testament's poetic and wisdom literature. It focuses on applying these books to everyday life, encouraging believers to seek heavenly wisdom, endure affliction, and trust in God's providence."
+description: "Matthew Henry's Volume 3 expounds the poetic and wisdom books from Job to Song of Solomon, guiding believers in enduring affliction and seeking wisdom."
 meta: "Old Testament · Job to Song of Solomon"
 weight: 3
 ---

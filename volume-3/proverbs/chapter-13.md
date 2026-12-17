@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 13"
 linkTitle: "13"
-description: "Unlock the timeless wisdom of Proverbs 13 with this comprehensive moral guide. Discover profound maxims on the power of diligence, the necessity of controlling your speech, and the difference between a righteous life and a wicked one. Learn how integrity, fear of God, and wise counsel pave the path to true prosperity and lasting joy."
+description: "Matthew Henry's commentary on Proverbs 13 contrasts a wise son who heeds parental counsel with a scorner, unfolding moral maxims of godly living."
 weight: 13
 ---
 

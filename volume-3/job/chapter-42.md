@@ -1,7 +1,7 @@
 ---
 title: "Job 42"
 linkTitle: "42"
-description: "Discover the profound resolution in Job chapter 42, where true repentance leads to divine vindication. This commentary explores how Job's humility, submission to God's sovereignty, and ultimate restoration—including doubled prosperity and renewed family—offer powerful hope for endurance in life's greatest trials."
+description: "Matthew Henry's exposition of Job 42 traces Job's humble repentance, God's vindication of his servant, and his restored prosperity and peace."
 weight: 42
 ---
 

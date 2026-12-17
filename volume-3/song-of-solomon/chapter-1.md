@@ -1,7 +1,7 @@
 ---
 title: "Song Of Solomon 1"
 linkTitle: "1"
-description: "Explore a deep biblical commentary on Song of Solomon Chapter 1, revealing the profound, intimate love between Christ and His Church. Discover how this chapter illuminates the power of Christ's grace, the pursuit of spiritual devotion, and the ultimate joy found in true communion with the Beloved. This guide offers powerful insights into Christian love, reconciliation, and the eternal beauty of the believer."
+description: "In Song of Solomon 1, Matthew Henry's exposition traces the mutual affection between Christ the bridegroom and his church in sweet communion."
 weight: 1
 ---
 

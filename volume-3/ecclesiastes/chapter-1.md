@@ -1,7 +1,7 @@
 ---
 title: "Ecclesiastes 1"
 linkTitle: "1"
-description: "Discover the profound truth of Ecclesiastes: why all worldly pursuits, material wealth, and the endless search for human knowledge are ultimately vanity. This chapter explores the futility of labor, the fleeting nature of life, and the unsatisfying nature of earthly satisfaction. Learn how to shift your focus from temporary achievements to the enduring wisdom found in spiritual life."
+description: "Matthew Henry's exposition of Ecclesiastes 1 examines the vanity of earthly things, fleeting human life, constant natural cycles, and unfulfilled toil."
 weight: 1
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 51"
 linkTitle: "51"
-description: "Discover the profound message of Psalm 51, the most eminent penitential psalm, offering a powerful guide to genuine repentance. Learn how David's confession, earnest plea for mercy, and pursuit of a clean heart lead to deep spiritual cleansing and reconciliation with God. Use this powerful prayer to seek forgiveness, find inner peace, and experience the renewal of a true, sanctified spirit."
+description: "In Psalm 51, Matthew Henry's commentary traces David's heartfelt repentance, offering timeless words for sinners seeking pardon and renewing grace."
 weight: 51
 ---
 

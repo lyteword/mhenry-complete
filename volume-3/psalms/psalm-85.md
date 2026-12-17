@@ -1,7 +1,7 @@
 ---
 title: "Psalm 85"
 linkTitle: "85"
-description: "Discover the profound message of Psalm 85, a powerful commentary on deliverance, forgiveness, and divine hope. This text guides believers to thank God for past mercies while earnestly praying for continued mercy, grace, and salvation. Explore the promises of divine peace and righteousness awaiting those who turn to Him in times of trouble."
+description: "Psalm 85 commentary by Matthew Henry examines post-exilic prayers for mercy, comparing the church to Noah's ark awaiting peace and divine blessing."
 weight: 85
 ---
 

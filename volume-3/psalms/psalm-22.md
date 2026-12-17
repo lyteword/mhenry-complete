@@ -1,7 +1,7 @@
 ---
 title: "Psalm 22"
 linkTitle: "22"
-description: "Explore Psalm 22 to meditate on the deep suffering of Christ and the profound struggle of faith. This commentary delves into the agony of the crucifixion, offering powerful encouragement through the promise of God's faithfulness and the ultimate triumph of the Kingdom of God. Discover hope, redemption, and everlasting life in this essential reflection on Christ's sacrifice."
+description: "Matthew Henry's exposition of Psalm 22 reveals David's prophetic portrayal of Christ's cross sufferings, triumph, and enduring church."
 weight: 22
 ---
 

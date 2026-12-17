@@ -1,7 +1,7 @@
 ---
 title: "Psalm 142"
 linkTitle: "142"
-description: "Discover Psalm 142, a profound prayer of distress where David cries out to God for help from enemies and isolation. Explore how this psalm teaches believers to find ultimate refuge and assurance in God's constant love, even when facing overwhelming trials and persecution. This powerful text is a guide for finding comfort and praising God for divine deliverance."
+description: "In his Psalm 142 commentary, Matthew Henry explores David's cave prayer, contrasting hostile foes and cold friends with God as his refuge."
 weight: 142
 ---
 

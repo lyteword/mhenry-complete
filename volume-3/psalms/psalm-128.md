@@ -1,7 +1,7 @@
 ---
 title: "Psalm 128"
 linkTitle: "128"
-description: "Discover the divine blueprint for a blessed life in Psalm 128. This powerful scripture reveals that true family prosperity, success in your work, and deep, agreeable relationships are directly linked to fearing the Lord and walking in His ways. Learn how adopting godliness secures abundant blessings for your household, ensuring a thriving legacy that spans generations."
+description: "Matthew Henry provides a practical exposition of Psalm 128, showing how fearing and obeying God brings blessing to families and the church."
 weight: 128
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Job 10"
 linkTitle: "10"
-description: "Explore Job chapter 10 through this in-depth commentary to gain profound insight into the nature of suffering and faith. Discover how Job grapples with divine dealings, finds comfort in God's sovereignty, and navigates the intense questions of life, death, and purpose. This study offers powerful biblical wisdom for anyone seeking deep theological understanding and solace during times of hardship."
+description: "Job 10 commentary by Matthew Henry follows Job's troubled plea, resting in God his Creator amid severe trials while longing for death's quiet end."
 weight: 10
 ---
 

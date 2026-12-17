@@ -1,7 +1,7 @@
 ---
 title: "Job 8"
 linkTitle: "8"
-description: "Dive deep into Job Chapter 8 with this expert commentary, analyzing the arguments of Bildad regarding divine justice, the nature of suffering, and the inevitable downfall of hypocrisy. Explore profound insights into how worldly hopes wither and what true righteousness looks like in the face of immense trial. Perfect for Bible study enthusiasts seeking deep theological understanding of Job's intense struggle."
+description: "In his Job 8 commentary, Matthew Henry examines Bildad's stern address, which echoes Eliphaz in treating Job's great suffering as proof of wickedness."
 weight: 8
 ---
 

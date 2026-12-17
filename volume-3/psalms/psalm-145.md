@@ -1,7 +1,7 @@
 ---
 title: "Psalm 145"
 linkTitle: "145"
-description: "Discover the profound truths of Psalm 145 through this commentary, exploring God's unsearchable greatness, boundless goodness, and the everlasting nature of His kingdom. Learn how to offer constant praise and experience His mighty works and tender mercy in every aspect of life. Dive deep into this scripture to find inspiration for worship and eternal hope."
+description: "Discover Matthew Henry's commentary on Psalm 145, marking the shift from David's prayers to overflowing praise and grateful acknowledgments of God."
 weight: 145
 ---
 

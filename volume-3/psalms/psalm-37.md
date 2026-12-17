@@ -1,7 +1,7 @@
 ---
 title: "Psalm 37"
 linkTitle: "37"
-description: "Discover the profound spiritual wisdom of Psalm 37, a sermon focused on overcoming envy and embracing divine providence. This powerful text provides practical instruction on how to trust in the Lord, live a righteous life, and find lasting peace amidst worldly corruption. Learn the promises of inheritance and salvation for those who wait upon God for eternal security."
+description: "Matthew Henry examines Psalm 37 in this commentary, unfolding David's counsel on God's providence when the wicked prosper and saints wait."
 weight: 37
 ---
 

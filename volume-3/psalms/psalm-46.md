@@ -1,7 +1,7 @@
 ---
 title: "Psalm 46"
 linkTitle: "46"
-description: "Discover the profound hope and unshakable trust found in Psalm 46. This powerful scripture assures believers that God is our ultimate refuge and strength, providing divine protection and comfort even when facing the worst storms and worldly turmoil. Find deep spiritual assurance and conquer fear by resting in the unwavering power and gracious presence of the Lord."
+description: "Matthew Henry's exposition of Psalm 46 encourages steadfast trust in God's sovereign protection, celebrating his victories and presence with the church."
 weight: 46
 ---
 

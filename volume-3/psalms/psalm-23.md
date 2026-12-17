@@ -1,7 +1,7 @@
 ---
 title: "Psalm 23"
 linkTitle: "23"
-description: "Discover profound comfort and unwavering hope in Psalm 23. This passage reveals the assurance of being guided by the Divine Shepherd, providing total provision, fearlessness through every trial, and enduring mercy throughout life. Explore how to anchor your faith in God's constant care and eternal dwelling in His presence."
+description: "Psalm 23 commentary by Matthew Henry meditates on the Lord as a faithful Shepherd, offering comfort, fearless trust, and abiding mercy."
 weight: 23
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Job 32"
 linkTitle: "32"
-description: "Explore Job Chapter 32 through this deep biblical commentary, focusing on the profound intervention of Elihu. Discover timeless lessons on true wisdom, the necessity of impartiality in conflict, and the ethical courage required to speak truth when facing judgment. This commentary illuminates the complex nature of human understanding and God's sovereignty in navigating intense disputes."
+description: "Matthew Henry's Job 32 commentary introduces Elihu, a younger moderator who humbly defends his right to speak after Job's three friends fall silent."
 weight: 32
 ---
 

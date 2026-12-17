@@ -1,7 +1,7 @@
 ---
 title: "Ecclesiastes 2"
 linkTitle: "2"
-description: "Uncover the profound truths about life's purpose by examining the vanity of fleeting worldly pleasures and transient pursuits. This chapter guides you in distinguishing between wisdom and folly, revealing that lasting contentment is found not in material gain, but in meaningful labor and good works guided by divine wisdom. Learn how to use your resources cheerfully and focus on what truly matters for enduring spiritual satisfaction."
+description: "Ecclesiastes 2 commentary by Matthew Henry follows Solomon as he tests mirth, sensual pleasure, and human wisdom, finding all insufficient for true joy."
 weight: 2
 ---
 

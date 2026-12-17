@@ -1,7 +1,7 @@
 ---
 title: "Psalm 92"
 linkTitle: "92"
-description: "Discover the profound message of Psalm 92, an inspiring call to praise God for His eternal works and faithfulness. This scripture offers powerful encouragement to the righteous, promising triumph, flourishing in old age, and unwavering hope in the face of any adversity. Explore how to celebrate God's greatness and stand firm in righteousness."
+description: "In this Psalm 92 commentary, Matthew Henry examines David's Sabbath song praising God's unsearchable works of providence and redemption."
 weight: 92
 ---
 

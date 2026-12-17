@@ -1,7 +1,7 @@
 ---
 title: "Psalm 2"
 linkTitle: "2"
-description: "Explore Psalm 2 to discover the divine decree behind the establishment of the Kingdom of the Messiah and witness the triumphant victory over all earthly opposition. This deep commentary reveals the profound theological truth of Christ's sovereignty and issues a powerful call to believers to embrace submission and worship, ensuring the triumph of God's reign. Discover the ultimate authority and eternal promise found in this essential biblical text."
+description: "Psalm 2 commentary by Matthew Henry unfolds the prophetic triumph of Messiah's kingdom over hostile nations and urges rulers to kiss the Son."
 weight: 2
 ---
 

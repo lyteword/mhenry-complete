@@ -1,7 +1,7 @@
 ---
 title: "Psalm 144"
 linkTitle: "144"
-description: "Explore Psalm 144 to discover profound reflections on God's strength, His protection against enemies, and the deep desire for national and personal prosperity. This powerful psalm encourages believers to acknowledge divine goodness, pray for victory, and seek lasting peace, revealing how true faith leads to abundant blessings."
+description: "Matthew Henry's exposition of Psalm 144 highlights King David's gratitude for God's goodness, prayers against the Philistines, and national blessing."
 weight: 144
 ---
 

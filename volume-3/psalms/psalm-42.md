@@ -1,7 +1,7 @@
 ---
 title: "Psalm 42"
 linkTitle: "42"
-description: "Navigate deep spiritual distress with Psalm 42. This powerful psalm explores the internal conflict between human lament and unwavering faith, urging believers to shift from complaints about loss to profound hope in God's lovingkindness. Discover how to find solace, renew your hope, and maintain a fervent desire for communion with God, even in times of exile or sorrow."
+description: "In Psalm 42, Matthew Henry's commentary explores the soul's thirst for God, grief over lost public worship, and faith conquering despondent fears."
 weight: 42
 ---
 

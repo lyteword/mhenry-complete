@@ -1,7 +1,7 @@
 ---
 title: "Psalm 17"
 linkTitle: "17"
-description: "Discover the powerful prayer of David in Psalm 17, a timeless guide to seeking God's protection and justice when facing enemies. This scripture explores the depth of sincere prayer, the proof of God's unwavering integrity through trials, and the ultimate source of true, eternal satisfaction found only in His presence. Learn how to turn distress into faith and find hope in God's marvelous loving-kindness."
+description: "In Psalm 17, Matthew Henry's commentary explores David's earnest prayer for protection from malicious enemies and hope in future blessedness."
 weight: 17
 ---
 

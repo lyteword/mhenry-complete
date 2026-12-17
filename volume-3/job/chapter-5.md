@@ -1,7 +1,7 @@
 ---
 title: "Job 5"
 linkTitle: "5"
-description: "Dive deep into the theological insights of Job Chapter 5 through this expert commentary. This analysis explores the connection between sin, affliction, and the profound reassurance of God's sovereignty. Discover powerful themes of hope, divine deliverance, and the promise of a peaceful, blessed future for those who trust in God's unwavering power."
+description: "In Job 5, Matthew Henry's exposition follows Eliphaz's counsel on human affliction, the ruin of sin, seeking God in trouble, and promised restoration."
 weight: 5
 ---
 

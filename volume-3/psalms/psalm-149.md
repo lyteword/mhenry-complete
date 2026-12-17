@@ -1,7 +1,7 @@
 ---
 title: "Psalm 149"
 linkTitle: "149"
-description: "Discover the triumphant message of Psalm 149, a powerful hymn of praise celebrating the Creator and Redeemer. This deeply moving commentary explores themes of abundant joy, spiritual victory over enemies, and the call for the saints to sing new songs in glory. Dive into the rich theological depth of this psalm and find renewed encouragement in God's unwavering power and ultimate triumph."
+description: "Psalm 149 commentary by Matthew Henry celebrates Israel's triumph and the saints' joy, pointing ahead to the conquering kingdom of the Messiah."
 weight: 149
 ---
 

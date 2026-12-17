@@ -1,7 +1,7 @@
 ---
 title: "Psalm 32"
 linkTitle: "32"
-description: "Discover the profound gospel in Psalm 32, which explores the path to true blessedness through the forgiveness of sin and sincere repentance. Learn how confessing your faults, praying earnestly, and trusting in God's mercy leads to peace of conscience and divine protection. This psalm offers essential spiritual guidance for finding joy and security in a life reconciled with God."
+description: "Psalm 32 commentary by Matthew Henry highlights the gospel blessing of forgiven sin, honest confession, divine guidance, and holy joy."
 weight: 32
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 78"
 linkTitle: "78"
-description: "Explore Psalm 78, a profound historical narrative detailing the immense mercies God bestowed upon Israel and the corresponding sins of unbelief and ingratitude. This powerful commentary reveals the critical lessons of history, serving as a vital warning against spiritual complacency and reminding readers of God's enduring compassion and faithfulness."
+description: "Psalm 78 commentary by Matthew Henry recounts Israel's history of divine wonders, rebellious provocations, just chastisements, and renewed mercies."
 weight: 78
 ---
 

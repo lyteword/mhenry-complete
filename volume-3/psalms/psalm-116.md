@@ -1,7 +1,7 @@
 ---
 title: "Psalm 116"
 linkTitle: "116"
-description: "Discover the powerful message of Psalm 116, a profound thanksgiving psalm detailing David's deliverance from severe distress. Explore themes of God's unwavering mercy, the power of prayer, and the commitment to lifelong devotion. Learn how to express genuine gratitude and walk in faith through every season of life."
+description: "Matthew Henry's exposition of Psalm 116 examines David's thanksgiving for divine deliverance from distress, answered prayer, and devout resolutions."
 weight: 116
 ---
 

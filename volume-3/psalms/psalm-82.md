@@ -1,7 +1,7 @@
 ---
 title: "Psalm 82"
 linkTitle: "82"
-description: "Discover the profound message of Psalm 82, an essential guide on the dignity and duty of earthly magistrates. This psalm calls upon rulers to uphold justice, defend the poor and afflicted, and administer impartial judgment, reminding us that all authority is ultimately subject to God's sovereign rule. Learn how to recognize corrupt leadership and pray for divine intervention to restore righteousness to the earth."
+description: "Matthew Henry's exposition of Psalm 82 addresses rulers and judges, affirming magistracy's divine accountability and warning corrupt leaders of justice."
 weight: 82
 ---
 

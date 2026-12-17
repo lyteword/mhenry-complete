@@ -1,7 +1,7 @@
 ---
 title: "Job 17"
 linkTitle: "17"
-description: "Dive deep into Job Chapter 17 to explore profound themes of suffering, loss, and the nature of true hope. This insightful commentary analyzes Job's desperate reflections on his trials and contrasts vain worldly expectations with the enduring strength found in righteous perseverance. Discover biblical wisdom on how to maintain faith when facing adversity."
+description: "Matthew Henry's commentary on Job 17 follows Job's appeal to God as a dying man, reproving his friends' harsh censures and vain expectations."
 weight: 17
 ---
 

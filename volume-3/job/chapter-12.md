@@ -1,7 +1,7 @@
 ---
 title: "Job 12"
 linkTitle: "12"
-description: "Explore Job Chapter 12 to understand Job's powerful response, revealing the supreme wisdom and irresistible sovereignty of God over all human affairs and creation. This in-depth commentary delves into divine providence, illustrating how God governs the prosperity of the wicked and orchestrates the revolutions of nations, emphasizing that ultimate control rests with Him. Discover the profound truth behind human folly and the enduring power of God's dominion."
+description: "Matthew Henry's exposition of Job 12 traces Job's answer to Zophar, noting that the wicked often prosper while affirming God's sovereign providence."
 weight: 12
 ---
 

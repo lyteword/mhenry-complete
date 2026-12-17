@@ -1,7 +1,7 @@
 ---
 title: "Job 15"
 linkTitle: "15"
-description: "Dive deep into Job Chapter 15 with this expert commentary, exploring the intense accusations leveled against Job by his friends. This analysis uncovers profound theological insights into the dangers of arrogance, impiety, and the fleeting nature of worldly prosperity. Discover deep lessons on conscience, divine judgment, and the true meaning of spiritual endurance."
+description: "In this Job 15 commentary, Matthew Henry reviews Eliphaz's second address, where he reproves Job's self-justification and renews his charges."
 weight: 15
 ---
 

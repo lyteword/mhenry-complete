@@ -1,7 +1,7 @@
 ---
 title: "Song Of Solomon 4"
 linkTitle: "4"
-description: "Discover the profound beauty of the church as described in Song of Solomon 4. This commentary explores Christ's passionate love for His believers, showing how grace and the Holy Spirit cultivate a beautiful, fruitful spiritual garden. Learn how to deepen your faith and experience God's abundant love."
+description: "Read Matthew Henry's commentary on Song of Solomon 4, where Christ commends his bride's beauty, professes his love, and sustains her by grace."
 weight: 4
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 100"
 linkTitle: "100"
-description: "Discover the powerful message of Psalm 100, an ancient call to make a joyful noise to the Lord and serve Him with gladness. Explore the profound truths about God's nature—His mercy, truth, and sovereignty—to deepen your devotion and embrace true worship. This psalm is the ultimate guide to thanksgiving and praise."
+description: "In this Psalm 100 commentary, Matthew Henry highlights a universal call to joyful worship, extending Israel's thank-offering song to the gospel church."
 weight: 100
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 143"
 linkTitle: "143"
-description: "Explore Psalm 143, a profound prayer of David expressing deep distress and persecution. Discover how this powerful psalm offers guidance, solace, and an earnest plea for God's mercy, teaching us to trust in His faithfulness amidst life's greatest troubles. Find hope and spiritual direction in this timeless message of deliverance and unwavering faith."
+description: "Psalm 143 commentary by Matthew Henry reflects on David's earnest petitions under Saul's persecution for divine grace, mercy, and guidance."
 weight: 143
 ---
 

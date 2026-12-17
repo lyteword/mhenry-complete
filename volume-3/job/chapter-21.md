@@ -1,7 +1,7 @@
 ---
 title: "Job 21"
 linkTitle: "21"
-description: "Explore Job Chapter 21 through this in-depth commentary to unpack the profound theological questions surrounding the prosperity of the wicked and the mystery of divine providence. This analysis delves into Job's powerful defense, examining the paradox of earthly wealth versus eternal judgment and the true meaning of God's sovereignty. Gain deep insights into divine justice, the nature of human suffering, and the ultimate reckoning of all things."
+description: "Job 21 exposition by Matthew Henry examines Job's reply to Zophar, arguing that outward prosperity among the wicked does not prove God's favor."
 weight: 21
 ---
 

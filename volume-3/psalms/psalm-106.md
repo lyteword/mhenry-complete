@@ -1,7 +1,7 @@
 ---
 title: "Psalm 106"
 linkTitle: "106"
-description: "Explore Psalm 106 to deeply reflect on the powerful contrast between God's enduring goodness and Israel's persistent rebellion and sin. This profound commentary examines the history of their provocations, from the Red Sea to idolatry, while highlighting God's astonishing mercy and unwavering covenant faithfulness. Discover a call to humility and repentance, reminding us that even in our failures, God's compassion and desire to restore us are eternal."
+description: "Matthew Henry's commentary on Psalm 106 pairs confession of Israel's wilderness rebellions with Hallelujahs for God's enduring mercy and goodness."
 weight: 106
 ---
 

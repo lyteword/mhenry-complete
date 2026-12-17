@@ -1,7 +1,7 @@
 ---
 title: "Psalm 26"
 linkTitle: "26"
-description: "Discover the profound spiritual lessons of Psalm 26 as David appeals to God for his integrity, devotion to divine ordinances, and his rejection of sin. This powerful text offers guidance on cultivating sincerity, avoiding wicked company, and finding unwavering comfort in God's mercy and grace. Explore how to walk a holy life and seek God's favor in your daily walk."
+description: "In Psalm 26, Matthew Henry's commentary follows David's appeal to God concerning his integrity, hatred of sin, and delight in worship."
 weight: 26
 ---
 

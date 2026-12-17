@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 7"
 linkTitle: "7"
-description: "Explore Proverbs Chapter 7 to learn Solomon's powerful warning against the destructive lusts of the flesh. Discover the perilous snare of the adulteress and how worldly temptation leads to ruin. Learn how to keep God's word as a shield against sin and secure a life of true wisdom."
+description: "Proverbs 7 commentary by Matthew Henry urges young men to treasure God's word as a safeguard against the seductions and ruin of fleshly lust."
 weight: 7
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 31"
 linkTitle: "31"
-description: "Discover the powerful message of Psalm 31, a profound guide for finding unwavering trust in God when facing persecution and deep distress. This psalm offers essential prayers for deliverance, reminding believers that God is our strong rock and that our times are in His sovereign hand. Embrace His mercy, hold onto His hope, and find the courage to persevere through every trial."
+description: "Matthew Henry's exposition of Psalm 31 traces David's prayers under Saul's persecution, blending sorrowful cries with triumphant trust."
 weight: 31
 ---
 

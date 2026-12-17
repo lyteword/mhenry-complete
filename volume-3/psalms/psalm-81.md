@@ -1,7 +1,7 @@
 ---
 title: "Psalm 81"
 linkTitle: "81"
-description: "Discover the profound message of Psalm 81, an ancient call to praise God and heed His divine law. This powerful psalm encourages believers to remember God's mighty acts of deliverance, commit to obedience, and find strength in His grace during solemn feast days. Learn how to align your life with God's ways to receive His abundant blessings and experience true spiritual victory."
+description: "Psalm 81 commentary by Matthew Henry explores this feast-of-trumpets hymn, uniting joyful praise with God's tender expostulation with wayward Israel."
 weight: 81
 ---
 

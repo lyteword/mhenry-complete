@@ -1,7 +1,7 @@
 ---
 title: "Song Of Solomon 5"
 linkTitle: "5"
-description: "Discover the profound depths of Song of Solomon chapter 5 through this in-depth biblical commentary. Explore themes of Christ's gracious invitation, the tender love of God for His people, and the vital role of divine grace in awakening the soul. Uncover the unparalleled, transcendent beauty of Christ, inspiring a renewed commitment and deep spiritual connection."
+description: "In Song of Solomon 5, Matthew Henry provides an exposition of spiritual desertion, the spouse's repentance, and Christ's unmatched perfections."
 weight: 5
 ---
 

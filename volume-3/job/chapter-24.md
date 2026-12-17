@@ -1,7 +1,7 @@
 ---
 title: "Job 24"
 linkTitle: "24"
-description: "Explore Job Chapter 24 in this in-depth biblical commentary to uncover the profound paradox of the prosperity of the wicked. This analysis delves into the types of unrighteousness that thrive in the world, contrasting temporary earthly success with the ultimate, hidden divine judgment. Discover the theological truths about God's providence and the inevitable ruin of those who rebel against the light."
+description: "Matthew Henry's exposition of Job 24 addresses Job's observation that wicked oppressors often prosper unchecked before facing ultimate judgment."
 weight: 24
 ---
 

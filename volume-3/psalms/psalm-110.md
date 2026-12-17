@@ -1,7 +1,7 @@
 ---
 title: "Psalm 110"
 linkTitle: "110"
-description: "Discover the profound gospel of Psalm 110, revealing Christ's identity as the Messiah—King, Prophet, and Priest. Explore the divine dominion of the Lord as He conquers enemies and establishes His eternal kingdom. Embrace the truth of this psalm to find ultimate salvation and reign in Christ."
+description: "Matthew Henry's commentary on Psalm 110 presents this hymn as pure gospel, wholly foretelling Christ's dominion as David's promised Messiah and Lord."
 weight: 110
 ---
 

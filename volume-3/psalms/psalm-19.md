@@ -1,7 +1,7 @@
 ---
 title: "Psalm 19"
 linkTitle: "19"
-description: "Discover the breathtaking glory of God revealed in the vastness of creation and the perfect order of the universe through Psalm 19. This powerful psalm also highlights the supreme value of God's Word and divine law, offering profound spiritual wisdom for purification, guidance against sin, and a path to everlasting joy. Dive deep into the scripture to find clarity and divine direction."
+description: "Matthew Henry's exposition of Psalm 19 highlights God's glory revealed in creation alongside the excellence and spiritual power of Scripture."
 weight: 19
 ---
 

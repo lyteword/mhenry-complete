@@ -1,7 +1,7 @@
 ---
 title: "Psalm 53"
 linkTitle: "53"
-description: "Dive deep into Psalm 53 to explore the profound themes of human depravity and the reality of sin. This commentary examines the corruption of human nature and God's judgment against iniquity, ultimately offering a powerful message of hope and salvation through Jesus Christ. Discover the path to redemption and the glorious promise awaiting believers."
+description: "Psalm 53 commentary by Matthew Henry convicts humanity of universal depravity, echoing Psalm 14 to warn persecutors and awaken penitent hearts."
 weight: 53
 ---
 

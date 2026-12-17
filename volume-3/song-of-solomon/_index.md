@@ -1,7 +1,7 @@
 ---
 title: "Song of Solomon"
 linkTitle: "Song of Solomon"
-description: "Read Matthew Henry's Complete Commentary on Song of Solomon."
+description: "Matthew Henry's exposition of Song of Solomon defends its divine inspiration and spiritual meaning, upheld by the church despite its sacred mysteries."
 group: "Old Testament"
 weight: 22
 listStyle: "chapters"

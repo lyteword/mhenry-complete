@@ -1,7 +1,7 @@
 ---
 title: "Psalm 16"
 linkTitle: "16"
-description: "Discover the profound connection between David's devotion and Christ's resurrection in Psalm 16. This powerful text assures believers of unwavering trust, God's provision as their inheritance, and the glorious hope of eternal life. Explore the deep theology of faith, consecration to God, and the ultimate glory awaiting the faithful."
+description: "Matthew Henry's exposition of Psalm 16 examines David's devotion, consecration to God, and prophetic hope in Christ's resurrection and glory."
 weight: 16
 ---
 

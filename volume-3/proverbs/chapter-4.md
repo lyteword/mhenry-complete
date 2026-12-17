@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 4"
 linkTitle: "4"
-description: "Unlock the timeless wisdom of Proverbs 4 with this in-depth commentary on seeking true instruction and moral guidance. Discover practical biblical principles on how to acquire wisdom, maintain self-control, avoid wicked company, and walk the path of the just for a fulfilling life. Start building a life of integrity and spiritual growth today."
+description: "Matthew Henry's exposition of Proverbs 4 presses Solomon's parental plea to prize true religion, pursue wisdom, and avoid wicked company."
 weight: 4
 ---
 
