@@ -1,7 +1,7 @@
 ---
 title: "Daniel 7"
 linkTitle: "7"
-description: "Uncover the profound prophecies of Daniel Chapter 7, exploring the symbolic visions of the four beasts and the coming divine judgment. Learn how earthly kingdoms rise and fall, leading to the glorious, everlasting dominion of the Kingdom of the Messiah. Find deep hope and encouragement in God's ultimate victory over all opposition and the triumph of His eternal reign."
+description: "Daniel 7 exposition by Matthew Henry studies the prophetic vision of four beasts, God's throne of judgment, and the angel's interpretation."
 weight: 7
 ---
 

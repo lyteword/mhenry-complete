@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 47"
 linkTitle: "47"
-description: "Discover the profound spiritual significance of Ezekiel chapter 47, exploring the vision of the Holy Waters—a powerful symbol for the Gospel of Christ, living water, and divine healing. This commentary reveals how God's grace grows, bringing life to everything, and how the promises of inheritance secure the future for believers and all who seek God's blessing. Dive deep into this prophetic text to unlock powerful truths about spiritual growth and eternal life."
+description: "In this Ezekiel 47 exposition, Matthew Henry unfolds the healing waters flowing from the sanctuary and the appointed borders of Canaan."
 weight: 47
 ---
 

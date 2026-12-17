@@ -1,7 +1,7 @@
 ---
 title: "Daniel 5"
 linkTitle: "5"
-description: "Uncover the dramatic story of Daniel Chapter 5, where King Belshazzar's lavish feast turns into a terrifying display of idolatry and defiance against God. This detailed Bible commentary explores the mysterious writing on the wall—Mene, Mene, Tekel, Upharsin—and Daniel's profound interpretation of God's judgment, revealing the ultimate sovereignty of the Almighty over earthly kingdoms. Read this in-depth analysis to understand the powerful prophecies of judgment and the enduring truth of divine rule."
+description: "In this Daniel 5 commentary, Matthew Henry describes Belshazzar's impious feast, the mysterious handwriting on the wall, and Babylon's sudden fall."
 weight: 5
 ---
 

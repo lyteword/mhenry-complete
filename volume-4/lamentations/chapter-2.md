@@ -1,7 +1,7 @@
 ---
 title: "Lamentations 2"
 linkTitle: "2"
-description: "Explore the profound theological depths of Lamentations Chapter 2 through this expert biblical commentary. This analysis delves into the devastating divine judgment upon Zion, examining God's wrath, the destruction of the sanctuary, and the deep sorrow of the people. Discover how true lamentation and persistent prayer offer essential comfort amidst national calamity."
+description: "In Lamentations 2, Matthew Henry's exposition traces Zion's calamities to divine anger, the deep grief of her children, and prayerful appeals to God."
 weight: 2
 ---
 

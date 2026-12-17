@@ -1,7 +1,7 @@
 ---
 title: "Hosea 12"
 linkTitle: "12"
-description: "Explore the profound message of Hosea Chapter 12, a powerful commentary on the severe charges of Israel and Judah for sin, fraud, and idolatry. This deep dive reveals the tragic forfeiture of Jacob's legacy and issues a compelling call to repentance, emphasizing God's judgment and the hope found in turning back to Him. Discover the biblical lessons on justice, divine mercy, and the enduring power of faith in this essential theological study."
+description: "Matthew Henry offers commentary on Hosea 12, charging Israel and Judah with fraud and idolatry while recalling God's past mercies to Jacob."
 weight: 12
 ---
 

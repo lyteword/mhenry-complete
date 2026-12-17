@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 54"
 linkTitle: "54"
-description: "Discover the profound promises of Isaiah 54, revealing how the church will flourish and be exalted despite trials. This chapter offers deep hope into God's everlasting mercy, the security of His covenant, and the path to righteousness and lasting peace. Read this powerful commentary to find assurance that your faith will prevail against all opposition."
+description: "In this Isaiah 54 exposition, Matthew Henry connects Christ's redeeming work to the promised flourishing, peace, and enlargement of Zion's church."
 weight: 54
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 21"
 linkTitle: "21"
-description: "Explore Jeremiah Chapter 21 to understand the inevitable downfall of Jerusalem under Babylonian siege. This in-depth commentary reveals God's stern judgment, the failure of human resistance, and the urgent call for repentance before complete destruction. Discover the powerful biblical prophecy about divine wrath and the path to survival in this profound commentary."
+description: "Jeremiah 21 commentary by Matthew Henry covers King Zedekiah's inquiry, the certain fall of Jerusalem, and counsel to yield to Babylon."
 weight: 21
 ---
 

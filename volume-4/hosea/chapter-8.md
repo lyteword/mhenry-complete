@@ -1,7 +1,7 @@
 ---
 title: "Hosea 8"
 linkTitle: "8"
-description: "Explore the profound sins and severe punishments detailed in Hosea chapter 8, analyzing Israel's devastating idolatry, false alliances, and breach of covenant. This in-depth commentary reveals the terrifying consequences—from the reaping of the whirlwind to the ultimate destruction of their kingdoms—offering crucial insights into the cost of spiritual neglect."
+description: "In this commentary on Hosea 8, Matthew Henry examines Israel's unauthorized kings and sottish idolatry, urging repentance before ruin arrives."
 weight: 8
 ---
 

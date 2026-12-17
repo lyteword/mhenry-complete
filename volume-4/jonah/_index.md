@@ -1,7 +1,7 @@
 ---
 title: "Jonah"
 linkTitle: "Jonah"
-description: "Read Matthew Henry's Complete Commentary on Jonah."
+description: "Matthew Henry's exposition of Jonah explores this historical narrative of Nineveh's warning, where the prophet candidly records his faults for God's glory."
 group: "Old Testament"
 weight: 32
 listStyle: "chapters"

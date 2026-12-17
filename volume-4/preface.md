@@ -1,7 +1,7 @@
 ---
 title: "Preface to Volume IV"
 linkTitle: "Preface"
-description: "Those books of scripture are all prophetical of which here, in weakness, and in fear, and in much trembling, we have endeavoured a methodical explication and a practical improvement..."
+description: "In the Preface to Volume IV, Matthew Henry presents the Old Testament prophets as the vital bridge uniting Mosaic law with Christ's kingdom of grace."
 weight: 1
 toc: true
 ---

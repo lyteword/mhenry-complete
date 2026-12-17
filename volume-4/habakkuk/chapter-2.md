@@ -1,7 +1,7 @@
 ---
 title: "Habakkuk 2"
 linkTitle: "2"
-description: "Explore the profound message of Habakkuk Chapter 2 in this in-depth Bible commentary, uncovering God's direct answer to the prophet's complaints about world violence and pride. Discover timeless wisdom on waiting patiently upon God's appointed time, and understand the terrifying yet ultimately victorious judgment awaiting the proud powers like Babylon. This commentary offers deep insights into faith, perseverance, and the glory of God's sovereignty."
+description: "Habakkuk 2 commentary from Matthew Henry reveals God's answer to the prophet, promising to humble proud Babylon while trying the faithful."
 weight: 2
 ---
 

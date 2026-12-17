@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 21"
 linkTitle: "21"
-description: "Uncover the profound prophecies of Ezekiel 21, detailing the coming judgment, the sword of God, and the downfall of Israel. This chapter reveals the detailed plans of Babylon, the fate of the wicked king, and the solemn warnings regarding sin and ultimate redemption. Read the complete commentary to understand God's wrath and the promise of a lasting Messianic kingdom."
+description: "In Ezekiel 21, Matthew Henry's commentary details the sword of judgment against Israel, Babylon's divination, Zedekiah's doom, and Ammon's ruin."
 weight: 21
 ---
 

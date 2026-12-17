@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 18"
 linkTitle: "18"
-description: "Explore Isaiah 18, a profound biblical prophecy detailing God's judgment against threatening nations and His unwavering divine protection for His people. This commentary delves into the sovereignty of God, explaining how His providence ensures that even when enemies seem victorious, He intervenes to bring about ultimate victory and honor. Discover the deep theological insights into divine warfare, national fate, and the lasting triumph of the Lord of hosts."
+description: "Matthew Henry's commentary on Isaiah 18 declares God's judgment on a threatening nation, defending his people and revealing his sovereign glory."
 weight: 18
 ---
 

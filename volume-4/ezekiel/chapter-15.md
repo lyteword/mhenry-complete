@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 15"
 linkTitle: "15"
-description: "Explore Ezekiel Chapter 15, where the prophet uses the powerful metaphor of a fruitless vine to describe the utter destruction of Jerusalem. Discover the profound theological meaning behind God's severe divine judgment, spiritual apostasy, and the devastating consequences of losing one's holiness. This commentary reveals the terrifying yet sovereign nature of God's wrath in the Old Testament prophecy."
+description: "Matthew Henry's commentary on Ezekiel 15 explains the parable of the unfruitful vine, showing why Jerusalem was justly condemned to the fire."
 weight: 15
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Hosea 3"
 linkTitle: "3"
-description: "Dive deep into the Hosea 3 commentary to uncover the profound themes of Israel's idolatry and God's mercy. Learn how God uses humbling circumstances to lead a people back to true repentance, focusing on the covenant of grace, seeking David, and embracing the goodness of the Lord for future restoration."
+description: "Hosea 3 commentary by Matthew Henry examines the sign of an adulterous wife, Israel's captivity for idolatry, and their latter-day reformation."
 weight: 3
 ---
 

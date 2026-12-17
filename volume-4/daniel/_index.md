@@ -1,7 +1,7 @@
 ---
 title: "Daniel"
 linkTitle: "Daniel"
-description: "Read Matthew Henry's Complete Commentary on Daniel."
+description: "Matthew Henry's exposition of Daniel studies the wise, pious Judean captive whose visions during late Babylonian exile comforted Israel with divine hope."
 group: "Old Testament"
 weight: 27
 listStyle: "chapters"

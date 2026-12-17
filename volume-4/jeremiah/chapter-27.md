@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 27"
 linkTitle: "27"
-description: "Explore Jeremiah Chapter 27 to discover the profound counsel of the prophet Jeremiah urging Judah to submit to the King of Babylon as a means of mitigating national destruction. This commentary delves into the critical themes of divine providence, the dangers of false prophecy, and the wisdom of meek submission in the face of impending judgment. Uncover the deep theological lessons on choosing peace over resistance and understanding God's sovereign plan."
+description: "In this Jeremiah 27 commentary, Matthew Henry examines counsel urging Zedekiah and neighboring kings to submit to Nebuchadnezzar's rule."
 weight: 27
 ---
 

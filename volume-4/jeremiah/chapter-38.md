@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 38"
 linkTitle: "38"
-description: "Uncover the dramatic climax of Jeremiah Chapter 38, detailing the prophet's unjust imprisonment by the princes and the compassionate intervention of Ebed-melech the Ethiopian. This chapter explores the intense conflict between Jeremiah's divine counsel regarding Jerusalem's fate and King Zedekiah's fear, offering profound insights into faithfulness, divine will, and the heavy cost of resisting God's prophetic word. Dive deep into this pivotal biblical commentary on persecution and royal decision-making."
+description: "In this Jeremiah 38 commentary, Matthew Henry recounts Jeremiah's ordeal in the dungeon, Ebed-melech's rescue, and Zedekiah's secret counsel."
 weight: 38
 ---
 

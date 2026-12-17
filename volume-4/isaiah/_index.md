@@ -1,7 +1,7 @@
 ---
 title: "Isaiah"
 linkTitle: "Isaiah"
-description: "Read Matthew Henry's Complete Commentary on Isaiah."
+description: "Matthew Henry's commentary on Isaiah explains the prophetic office as divine revelation mediated through God's servants with heavenly intimacy and grace."
 group: "Old Testament"
 weight: 23
 listStyle: "chapters"

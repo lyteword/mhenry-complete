@@ -1,7 +1,7 @@
 ---
 title: "Amos 5"
 linkTitle: "5"
-description: "Discover the powerful prophetic message of Amos 5, detailing the devastating consequences of Israel's idolatry, social injustice, and hypocrisy. This commentary explores God's urgent call for repentance, emphasizing that seeking the Lord and establishing true justice is the only path to deliverance from judgment and ruin."
+description: "In this Amos 5 commentary, Matthew Henry urges Israel to forsake idols, seek the Lord and do good, and warns that hypocritical worship brings ruin."
 weight: 5
 ---
 

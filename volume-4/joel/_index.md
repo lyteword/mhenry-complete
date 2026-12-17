@@ -1,7 +1,7 @@
 ---
 title: "Joel"
 linkTitle: "Joel"
-description: "Read Matthew Henry's Complete Commentary on Joel."
+description: "Matthew Henry's commentary on Joel examines the prophet's ministry in Judah, lamenting devastating judgments of locusts, drought, and fire in Israel's day."
 group: "Old Testament"
 weight: 29
 listStyle: "chapters"

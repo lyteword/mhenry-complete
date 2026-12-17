@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 14"
 linkTitle: "14"
-description: "Explore Isaiah 14 to discover the profound prophecy detailing the downfall of the proud King of Babylon. This chapter reveals God's ultimate mercy toward Israel, promising deliverance from bondage and assuring believers of His unstoppable divine purpose in history. Discover hope amidst global turmoil and see how God establishes Zion."
+description: "Matthew Henry's exposition of Isaiah 14 traces Israel's vindication, the fall of Babylon's king, Assyria's defeat, and Philistia's doom."
 weight: 14
 ---
 

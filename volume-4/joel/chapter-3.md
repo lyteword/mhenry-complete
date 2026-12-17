@@ -1,7 +1,7 @@
 ---
 title: "Joel 3"
 linkTitle: "3"
-description: "Uncover the profound prophecies of Joel 3, exploring the grand promises of deliverance, the fierce judgment against God's enemies, and the ultimate redemption through Jesus Christ. This in-depth commentary reveals how the year of recompense leads to the glorious, everlasting hope of the Church—a timeless guide to understanding divine justice and eternal glory. Discover the blueprint for hope in the face of world conflict and prepare for the final, triumphant reign of God."
+description: "Joel 3 commentary by Matthew Henry explains God's judgment on Israel's enemies and the church's promised deliverance, rest, and lasting joy."
 weight: 3
 ---
 

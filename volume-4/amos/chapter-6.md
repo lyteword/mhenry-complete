@@ -1,7 +1,7 @@
 ---
 title: "Amos 6"
 linkTitle: "6"
-description: "Explore Amos Chapter 6 in this comprehensive Bible commentary to understand the devastating consequences of human pride and false security. Discover the dire warnings of God's judgment—including impending captivity and widespread mortality—as the sinful people defy divine justice. This essential reading reveals why trusting in worldly power leads to ultimate ruin."
+description: "Matthew Henry's commentary on Amos 6 contrasts Israel's false security and luxury with the severe desolation God brings on unrepentant sinners."
 weight: 6
 ---
 

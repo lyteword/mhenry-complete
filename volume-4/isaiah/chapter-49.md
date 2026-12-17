@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 49"
 linkTitle: "49"
-description: "Discover the profound meaning of Isaiah 49, exploring how this prophecy points toward the ultimate redemption through Jesus Christ. This commentary reveals God's powerful plan for the salvation of the Gentiles and the triumphant encouragement for the church in times of trouble. Learn about Christ's role as Mediator and the assured victory over all oppressors."
+description: "Matthew Henry's Isaiah 49 exposition points beyond Babylon's return to the global redemption in Christ, offering hope to both Gentiles and Zion."
 weight: 49
 ---
 

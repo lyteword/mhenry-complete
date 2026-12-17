@@ -1,7 +1,7 @@
 ---
 title: "Lamentations 4"
 linkTitle: "4"
-description: "Explore Lamentations Chapter 4 to delve into the devastating destruction of Jerusalem, examining the intense famine, social collapse, and the profound spiritual consequences stemming from the sins of the priests and prophets. This powerful biblical commentary reveals the reality of divine judgment while also offering ultimate comfort and the promise of redemption for the people of Zion."
+description: "Matthew Henry's exposition of Lamentations 4 laments Jerusalem's siege famine, the sins of its leaders, and Edom's coming judgment."
 weight: 4
 ---
 

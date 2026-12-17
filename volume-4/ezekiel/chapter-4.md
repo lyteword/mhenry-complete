@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 4"
 linkTitle: "4"
-description: "Uncover the profound biblical prophecy of Ezekiel Chapter 4, detailing the terrifying siege of Jerusalem by the Chaldean army and the devastating famine that followed. Explore the powerful symbolism of divine judgment, the weight of national iniquity, and the prophet's role in conveying God's sobering message through vivid imagery. Discover how this ancient text calls for deep reflection on sin, repentance, and enduring faith."
+description: "In this Ezekiel 4 exposition, Matthew Henry shows how God humbled false hopes among Babylon's captives through signs of Jerusalem's siege and famine."
 weight: 4
 ---
 

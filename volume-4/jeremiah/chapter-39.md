@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 39"
 linkTitle: "39"
-description: "Explore the dramatic biblical narrative of Jeremiah Chapter 39, detailing the siege and fall of Jerusalem by the Babylonians and the fate of King Zedekiah. This in-depth commentary delves into profound themes of divine judgment, the validation of prophetic word, and the remarkable providence shown to Jeremiah amidst the destruction. Discover powerful lessons on faith, endurance, and God's unwavering faithfulness in times of crisis."
+description: "Jeremiah 39 exposition by Matthew Henry records Jerusalem's fall after an eighteen-month siege, fulfilling prophecy and silencing false voices."
 weight: 39
 ---
 

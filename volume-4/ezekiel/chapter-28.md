@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 28"
 linkTitle: "28"
-description: "Explore Ezekiel 28 for a profound study on the themes of pride, worldly wisdom, and divine judgment as seen in the dramatic downfall of the King of Tyre. This powerful prophecy contrasts human arrogance with God's absolute sovereignty, culminating in the promise of ultimate restoration and sanctification for His people."
+description: "An exposition of Ezekiel 28 by Matthew Henry, addressing the fall of Tyre's proud prince, judgment on Zidon, and Israel's promised restoration."
 weight: 28
 ---
 

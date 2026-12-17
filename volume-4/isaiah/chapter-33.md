@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 33"
 linkTitle: "33"
-description: "Dive into the profound message of Isaiah Chapter 33, exploring the harrowing distress of Judah under the threat of Sennacherib's Assyrian invasion. Discover how God's irresistible power leads to ultimate deliverance, providing security, wisdom, and the glorious future of Jerusalem for those who trust in Him. Uncover the powerful lessons on faith, divine judgment, and true strength in times of crisis."
+description: "Through this Isaiah 33 exposition, Matthew Henry contrasts the terror of Zion's sinners with the prayers and security of saints facing Assyria."
 weight: 33
 ---
 

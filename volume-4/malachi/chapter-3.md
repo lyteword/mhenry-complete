@@ -1,7 +1,7 @@
 ---
 title: "Malachi 3"
 linkTitle: "3"
-description: "Discover the profound promises of the Messiah's coming in Malachi Chapter 3, exploring how Christ acts as a refiner's fire to purify the church and bring ultimate righteousness. This essential commentary urges believers to repent, maintain their covenants, and embrace the blessing of God's unwavering faithfulness through obedience and tithing."
+description: "Matthew Henry's exposition of Malachi 3 heralds the Messiah and his forerunner while rebuking sacrilege and commending those who fear the Lord."
 weight: 3
 ---
 

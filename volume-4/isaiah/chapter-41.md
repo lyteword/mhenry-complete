@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 41"
 linkTitle: "41"
-description: "Dive deep into the Isaiah 41 commentary to understand the core themes of faith, divine sovereignty, and deliverance. This analysis powerfully confronts the dangers of idolatry while offering believers unwavering hope, promising strength and comfort from God in the midst of any wilderness."
+description: "Matthew Henry's Isaiah 41 commentary shows how God exposes the folly of idolatry while comforting faithful believers with assurances of His support."
 weight: 41
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 27"
 linkTitle: "27"
-description: "Explore Ezekiel Chapter 27, a powerful biblical commentary on the magnificent city of Tyre. Discover the profound lesson that worldly riches, pride, and transient glory are ultimately fleeting, as this prosperous trading hub meets a sudden and devastating ruin in the sea. Learn how the prophet uses Tyre's downfall to teach us about the vanity of earthly pursuits and the ultimate sovereignty of God."
+description: "Matthew Henry's commentary on Ezekiel 27 surveys Tyre's vast wealth and trade before lamenting its sudden ruin and the vanity of worldly glory."
 weight: 27
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Daniel 9"
 linkTitle: "9"
-description: "Uncover the profound meaning of Daniel Chapter 9 with this detailed Bible commentary, focusing on Daniel's passionate prayer for the restoration of the Jewish people and his confession of sin. Explore the crucial prophecy concerning the Messiah's redemption, the significance of the seventy weeks, and the future destiny of Jerusalem. This deep dive into Old Testament prophecy reveals the foundational truths of Christ's plan and eternal hope."
+description: "Matthew Henry's exposition of Daniel 9 explores Daniel's penitent prayer for Israel's captives and the angel's bright prophecy of Messiah's redemption."
 weight: 9
 ---
 

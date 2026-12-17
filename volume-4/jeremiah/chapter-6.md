@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 6"
 linkTitle: "6"
-description: "Uncover the terrifying prophecy in Jeremiah Chapter 6 detailing the Chaldean invasion and the severe divine judgment impending upon Jerusalem and Judah due to their widespread sin and rejection of God's word. This deep commentary analyzes the causes of their downfall, the futility of their attempts at reform, and the profound equity of God's righteous punishment. Discover the ultimate warning against covetousness and stubbornness in this essential biblical study."
+description: "Matthew Henry's exposition of Jeremiah 6 depicts Jerusalem's coming siege by Chaldea, caused by oppression, worldliness, and scorn for truth."
 weight: 6
 ---
 

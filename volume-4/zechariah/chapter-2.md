@@ -1,7 +1,7 @@
 ---
 title: "Zechariah 2"
 linkTitle: "2"
-description: "Explore the profound prophecy of Zechariah chapter 2, detailing the vision of a measuring line that assures the replenishment, safety, and glory of Jerusalem. Discover the powerful call for the people of Zion to return from Babylon, coupled with the promise of God's divine presence and the ultimate victory through the advent of Christ. This commentary unpacks the themes of restoration, liberty, and the enduring hope for a glorious future."
+description: "Zechariah 2 commentary by Matthew Henry explains the measuring line vision, urging Jews in Babylon to flee and comforting those rebuilding Zion."
 weight: 2
 ---
 

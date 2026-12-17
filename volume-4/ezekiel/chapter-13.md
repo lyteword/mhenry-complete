@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 13"
 linkTitle: "13"
-description: "Explore Ezekiel 13 to understand the severe warnings against false prophets and prophetesses. This commentary details how spiritual deception leads to divine judgment, using powerful imagery of a crumbling wall and overwhelming storms to illustrate the consequences of lying and vanity. Learn why accountability to God is essential and how false visions are exposed by true prophecy."
+description: "In Ezekiel 13, Matthew Henry's exposition addresses God's sharp condemnation of false prophets and prophetesses who soothed Israel with vain visions."
 weight: 13
 ---
 

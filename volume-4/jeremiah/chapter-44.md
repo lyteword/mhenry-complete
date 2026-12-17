@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 44"
 linkTitle: "44"
-description: "Dive deep into Jeremiah Chapter 44 to uncover the intense prophetic warning against idolatry and rebellion. This commentary analyzes the severe judgments God decreed for the Israelites in Egypt, detailing the consequences of persistent sin and the certainty of divine word. Essential reading for understanding biblical prophecy and the power of God's judgment."
+description: "Jeremiah 44 commentary by Matthew Henry covers the prophet's rebuke of idolatry in Egypt, the Jews' defiant reply, and their foretold ruin."
 weight: 44
 ---
 

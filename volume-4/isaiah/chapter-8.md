@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 8"
 linkTitle: "8"
-description: "Discover the powerful prophecy of destruction in Isaiah Chapter 8, detailing the coming judgment upon Israel and Judah by the King of Assyria. This commentary offers deep insight into the warnings against sin and the vital comfort found in relying on God's word and cultivating a genuine fear of the Lord amidst times of turmoil. Learn how Scripture serves as a sanctuary and guide for navigating life's greatest challenges."
+description: "Isaiah 8 commentary by Matthew Henry covers Assyria's invasion of Syria and Israel, comfort for godly Judah, and devotion to the Scriptures."
 weight: 8
 ---
 

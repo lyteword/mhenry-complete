@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 50"
 linkTitle: "50"
-description: "Explore Jeremiah Chapter 50 to understand the profound judgment against Babylon and the glorious redemption promised to God's people. This powerful prophecy typifies the evangelical triumph over darkness, revealing God's ultimate mercy, faithfulness, and the certainty of restoration for believers."
+description: "In this Jeremiah 50 commentary, Matthew Henry examines Babylon's destined overthrow by Cyrus after serving as God's rod against other nations."
 weight: 50
 ---
 

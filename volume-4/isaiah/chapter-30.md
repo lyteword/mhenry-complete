@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 30"
 linkTitle: "30"
-description: "Unlock the profound messages of Isaiah 30, exploring the dangers of trusting in worldly powers and the powerful promise of divine grace. Discover how true faith leads to restoration, increased light, and the glorious downfall of oppressors like Assyria. Find comfort and hope for your journey through times of distress with this essential biblical commentary summary."
+description: "Matthew Henry presents a clear exposition of Isaiah 30, reproving Judah's reliance on Egypt and assuring patient believers of God's deliverance."
 weight: 30
 ---
 

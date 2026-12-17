@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 13"
 linkTitle: "13"
-description: "Explore Isaiah Chapter 13 to uncover the dramatic prophecy detailing the inevitable downfall and utter ruin of Babylon. This deep biblical commentary analyzes God's righteous wrath, the mighty forces of judgment, and the severe consequences of pride, offering profound insight into divine providence and history."
+description: "Isaiah 13 commentary by Matthew Henry examines the doom of Babylon, revealing God as King of nations governing kingdoms for Israel's sake."
 weight: 13
 ---
 

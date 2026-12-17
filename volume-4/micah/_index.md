@@ -1,7 +1,7 @@
 ---
 title: "Micah"
 linkTitle: "Micah"
-description: "Read Matthew Henry's Complete Commentary on Micah."
+description: "Matthew Henry's commentary on Micah studies Isaiah's contemporary who lamented Samaria and Jerusalem's ruin while foretelling the gospel church's rise."
 group: "Old Testament"
 weight: 33
 listStyle: "chapters"

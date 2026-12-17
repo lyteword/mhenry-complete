@@ -1,7 +1,7 @@
 ---
 title: "Amos 2"
 linkTitle: "2"
-description: "Dive deep into Amos Chapter 2 with this comprehensive biblical commentary, exploring the severe divine judgment against Israel for injustice, oppression, and idolatry. Discover the critical tension between God's unwavering mercy and the consequences of ungrateful sin, examining the role of prophets and the ultimate warnings of inescapable ruin. Perfect for in-depth Bible study and understanding spiritual warfare."
+description: "In this Amos 2 exposition, Matthew Henry traces divine charges against Moab, Judah, and Israel for oppression, ingratitude, and impending ruin."
 weight: 2
 ---
 

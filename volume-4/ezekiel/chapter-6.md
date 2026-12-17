@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 6"
 linkTitle: "6"
-description: "Explore Ezekiel Chapter 6 to understand the profound contrast between God's righteous judgment against Israel's idolatry and the promise of mercy for a faithful remnant. This powerful commentary delves into the devastating consequences of worshipping idols, the sorrowful lamentations of the prophet, and the path to salvation through genuine repentance. Discover how true repentance allows a remnant to escape destruction and acknowledge God's sovereignty."
+description: "Ezekiel 6 commentary by Matthew Henry covers Israel's judgment for idolatry, the promise of a penitent remnant, and the prophet's call to lamentation."
 weight: 6
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 42"
 linkTitle: "42"
-description: "Explore the profound message of Isaiah 42, revealing the Messiah's mission to bring judgment and light to the Gentiles. This commentary explores the themes of divine covenant, Christ's meekness, and the powerful judgment and mercy God extends to both His people and the world. Discover the fulfillment of this prophecy in the New Testament."
+description: "In this Isaiah 42 exposition, Matthew Henry traces prophecies of the Messiah's kingdom, divine mercy and judgment, and Israel's spiritual blindness."
 weight: 42
 ---
 

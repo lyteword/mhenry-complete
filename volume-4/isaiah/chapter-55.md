@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 55"
 linkTitle: "55"
-description: "Discover the profound covenant of grace in Isaiah 55. This biblical commentary explores the universal invitation to Christ, detailing how repentance and faith lead to God's sure mercies and eternal life. Learn how God's powerful word brings joy and transformation to believers through Christ's victory."
+description: "Matthew Henry's Isaiah 55 commentary unfolds the covenant of grace, highlighting the sure mercies of David and God's free gospel invitation to all."
 weight: 55
 ---
 

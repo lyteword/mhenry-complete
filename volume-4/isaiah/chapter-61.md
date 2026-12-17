@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 61"
 linkTitle: "61"
-description: "Discover the profound grace of Christ in Isaiah 61. This commentary explores how the gospel brings spiritual restoration, deliverance from bondage, and prosperity to the church. Learn how believers are called to be a royal priesthood, clothed in righteousness, and experience everlasting joy."
+description: "Matthew Henry's Isaiah 61 exposition highlights the Messiah's gracious gospel ministry and the spiritual restoration of the church as His priesthood."
 weight: 61
 ---
 

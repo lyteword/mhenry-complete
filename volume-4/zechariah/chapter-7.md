@@ -1,7 +1,7 @@
 ---
 title: "Zechariah 7"
 linkTitle: "7"
-description: "Explore Zechariah chapter 7 to understand the profound warnings against religious hypocrisy and the true meaning of spiritual obedience. This commentary delves into the critical issues of fasting, the necessity of listening to God's word, and the serious consequences of willful disobedience, urging readers to embrace justice and mercy. Discover how true faith transforms sorrow into blessing and restores prosperity."
+description: "In Zechariah 7, Matthew Henry's exposition reviews the captives' inquiry about fasting, reproving hypocrisy and Israel's wilful disobedience."
 weight: 7
 ---
 

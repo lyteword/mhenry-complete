@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 23"
 linkTitle: "23"
-description: "Discover the dramatic biblical prophecy of Isaiah Chapter 23, detailing the rise and catastrophic fall of the ancient, wealthy trading city of Tyre. This profound text explores the vanity of earthly pride, showing how immense commercial glory can be utterly destroyed, and promises a powerful restoration where worldly wealth is transformed into holiness for God's service. Explore the deep lessons on pride, commerce, and spiritual devotion within this timeless scripture."
+description: "Matthew Henry offers a thorough exposition of Isaiah 23, foretelling the Chaldean ruin and eventual restoration of the wealthy trading city Tyre."
 weight: 23
 ---
 

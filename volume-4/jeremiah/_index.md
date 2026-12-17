@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah"
 linkTitle: "Jeremiah"
-description: "Read Matthew Henry's Complete Commentary on Jeremiah."
+description: "Matthew Henry's exposition of Jeremiah notes its placement by length after Isaiah and highlights the prophet's early calling to bear God's word in youth."
 group: "Old Testament"
 weight: 24
 listStyle: "chapters"

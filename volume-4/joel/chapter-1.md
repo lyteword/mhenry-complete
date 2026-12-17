@@ -1,7 +1,7 @@
 ---
 title: "Joel 1"
 linkTitle: "1"
-description: "Explore Joel Chapter 1, a profound biblical commentary detailing the devastating judgment of locusts and caterpillars upon Judah. This text serves as a powerful warning about the consequences of sin, calling the people to lament, humble themselves, and prepare for the coming day of the Lord. Discover deep theological lessons on repentance, God's sovereignty, and the distinction between worldly pleasure and true spiritual joy."
+description: "Matthew Henry's commentary on Joel 1 portrays Judah's devastation by locusts and caterpillars, calling all people to solemn fasting and repentance."
 weight: 1
 ---
 

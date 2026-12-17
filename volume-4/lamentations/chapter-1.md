@@ -1,7 +1,7 @@
 ---
 title: "Lamentations 1"
 linkTitle: "1"
-description: "Explore Lamentations 1 to witness the bitter miseries of Jerusalem as it faces captivity and destruction. This commentary delves into the profound sin that caused the city's downfall, offering a powerful appeal to God's righteous judgment and compassionate mercy. Discover the biblical truth behind ancient sorrow and divine deliverance."
+description: "Matthew Henry's commentary on Lamentations 1 examines Jerusalem's bitter miseries, confession of sin, and earnest appeals to God for compassion."
 weight: 1
 ---
 

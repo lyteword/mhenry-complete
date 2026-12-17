@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 27"
 linkTitle: "27"
-description: "Explore Isaiah 27 to discover the powerful balance between God's righteous judgment against oppressors and the profound mercy He extends to His church. This commentary reveals how affliction purifies sin, leading to the ultimate restoration and spiritual growth of believers in the days of the gospel."
+description: "Isaiah 27 commentary by Matthew Henry portrays God's care for his vineyard, the defeat of proud oppressors, and mercy upon Israel's repentance."
 weight: 27
 ---
 

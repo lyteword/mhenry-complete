@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 56"
 linkTitle: "56"
-description: "Explore Isaiah 56 to discover the profound balance between God's great salvation and our solemn duty to live righteously, including observing the Sabbath and pursuing justice. This commentary offers powerful encouragement to strangers and Gentiles joining the covenant, promising them a place and an everlasting name in God's house. Learn how to avoid the pitfalls of negligence and heed the warning against careless watchmen to embrace true faith."
+description: "Matthew Henry's exposition of Isaiah 56 calls believers to faithful duty, welcomes Gentiles into God's covenant, and rebukes careless watchmen."
 weight: 56
 ---
 

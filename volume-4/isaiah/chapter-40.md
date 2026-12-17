@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 40"
 linkTitle: "40"
-description: "Discover the profound message of Isaiah 40 through this comprehensive commentary. This deep dive explores God's limitless power, the call to hope amidst suffering, and how the 'voice in the wilderness' prepares the way for ultimate redemption. Find spiritual strength and comfort by understanding God's sovereignty and the promise of renewal in times of distress."
+description: "Isaiah 40 commentary by Matthew Henry highlights the shift to gospel comfort, contrasting idolatrous vanity with Jehovah's supreme grandeur and mercy."
 weight: 40
 ---
 

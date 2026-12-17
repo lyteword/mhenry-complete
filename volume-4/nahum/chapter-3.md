@@ -1,7 +1,7 @@
 ---
 title: "Nahum 3"
 linkTitle: "3"
-description: "Dive deep into Nahum Chapter 3 to explore the devastating judgment upon the city of Nineveh. This biblical commentary meticulously details the sins of wickedness, the inevitable downfall of tyranny, and the profound lesson that human pride and false security ultimately fail against divine justice. Discover the prophetic warnings about how arrogance leads to ruin and learn from this powerful commentary."
+description: "In Nahum 3, Matthew Henry's exposition concludes Nineveh's burden, detailing its violence, witchcraft, and the overthrow of its false confidences."
 weight: 3
 ---
 

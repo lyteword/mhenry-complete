@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 3"
 linkTitle: "3"
-description: "Explore Jeremiah 3 to discover God's profound mercy and unwavering invitation for repentance. This powerful commentary delves into the dangers of idolatry and apostasy, offering a compelling call for backsliding Israel and Judah to return to the covenant. Discover the promises of restoration, spiritual healing, and the ultimate hope found in the Gospel Church."
+description: "In his exposition of Jeremiah 3, Matthew Henry examines Israel's idolatry, Judah's treachery, and God's gracious calls to sincere repentance."
 weight: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Zechariah"
 linkTitle: "Zechariah"
-description: "Read Matthew Henry's Complete Commentary on Zechariah."
+description: "Matthew Henry's exposition of Zechariah examines Haggai's colleague who urged temple rebuilding through heavenly visions and clear prophecies of Christ."
 group: "Old Testament"
 weight: 38
 listStyle: "chapters"

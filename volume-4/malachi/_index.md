@@ -1,7 +1,7 @@
 ---
 title: "Malachi"
 linkTitle: "Malachi"
-description: "Read Matthew Henry's Complete Commentary on Malachi."
+description: "Matthew Henry's exposition of Malachi examines the seal of Old Testament prophecy, witnessing against sin while shining with promises of the Messiah."
 group: "Old Testament"
 weight: 39
 listStyle: "chapters"

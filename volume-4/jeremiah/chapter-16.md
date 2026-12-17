@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 16"
 linkTitle: "16"
-description: "Explore Jeremiah Chapter 16 to grasp the immense divine judgment coming upon the nation due to their idolatry and sin, while also uncovering the profound promise of God's reserved mercy and ultimate restoration. This detailed commentary reveals how severe punishment is balanced by a glorious deliverance from Babylon and the path to true reformation through acknowledging God's sovereignty. Discover the powerful message of hope and repentance in this essential biblical study."
+description: "Jeremiah 16 commentary by Matthew Henry explains the prophet's solemn personal restrictions, Judah's guilt, and future restoration from Babylon."
 weight: 16
 ---
 

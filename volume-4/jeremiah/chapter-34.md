@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 34"
 linkTitle: "34"
-description: "Explore Jeremiah Chapter 34 to discover the powerful prophecy of King Zedekiah's captivity in Babylon and a stark warning about the consequences of breaking God's covenant. This commentary delves into divine judgment, the dangers of treacherous dealings, and the ultimate accountability for faithfulness in life."
+description: "Jeremiah 34 commentary by Matthew Henry examines Zedekiah's foretold captivity and Judah's judgment for treacherously re-enslaving servants."
 weight: 34
 ---
 

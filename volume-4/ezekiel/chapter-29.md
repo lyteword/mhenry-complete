@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 29"
 linkTitle: "29"
-description: "Dive deep into Ezekiel Chapter 29 to explore the profound prophecies against Pharaoh's arrogance and the ultimate judgment upon Egypt. This commentary analyzes the detailed predictions of destruction, the humbling of a proud kingdom, and the divine promise of restoration for the house of Israel. Discover the powerful theological insights into God's sovereignty, Nebuchadnezzar's conquest, and the enduring hope for the future."
+description: "Matthew Henry's commentary on Ezekiel 29 opens the prophecies against Egypt, foretelling Pharaoh's fall, Egypt's restoration, and Nebuchadnezzar's reward."
 weight: 29
 ---
 

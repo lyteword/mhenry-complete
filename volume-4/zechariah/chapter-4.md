@@ -1,7 +1,7 @@
 ---
 title: "Zechariah 4"
 linkTitle: "4"
-description: "Discover the profound encouragement in Zechariah chapter 4, where the vision of the golden candlestick assures builders that God's Spirit will perfect the temple work despite all opposition. Explore the rich symbolism of the olive trees and the flow of divine grace, learning how faith overcomes every obstacle to ensure the work is brought to its perfect completion. Uncover the powerful message of God's providence and the enduring nature of His grace in your life."
+description: "Matthew Henry's commentary on Zechariah 4 interprets the golden candlestick and olive trees, encouraging God's people in rebuilding the temple."
 weight: 4
 ---
 

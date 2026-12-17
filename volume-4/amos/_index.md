@@ -1,7 +1,7 @@
 ---
 title: "Amos"
 linkTitle: "Amos"
-description: "Read Matthew Henry's Complete Commentary on Amos."
+description: "Matthew Henry's commentary on Amos examines the country-farmer prophet from Judah who preached weighty warnings against Israel at Bethel alongside Hosea."
 group: "Old Testament"
 weight: 30
 listStyle: "chapters"

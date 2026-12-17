@@ -1,7 +1,7 @@
 ---
 title: "Hosea 6"
 linkTitle: "6"
-description: "Explore the profound message of Hosea Chapter 6, where the prophet calls Israel to true repentance and a return to God's mercy. This commentary delves into the critical covenant requirements—mercy over ritual—and the severe consequences of unfaithfulness, offering deep spiritual insight for believers seeking guidance on genuine faith and restoration."
+description: "This Hosea 6 commentary by Matthew Henry explores Israel's penitential resolve to seek God alongside their instability and persistent wickedness."
 weight: 6
 ---
 

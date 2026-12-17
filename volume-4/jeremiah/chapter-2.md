@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 2"
 linkTitle: "2"
-description: "Discover the profound message of Jeremiah Chapter 2, a powerful prophetic sermon that confronts the spiritual dangers of idolatry and covenant betrayal. This deep dive explores God's enduring kindness to Israel and the severe consequences of forsaking Him, urging readers toward urgent repentance before ruin arrives. Learn how spiritual folly leads to broken promises and how to reclaim the true source of life."
+description: "Jeremiah 2 commentary by Matthew Henry presents the prophet's first sermon, contrasting God's past goodness with Israel's grievous apostasy."
 weight: 2
 ---
 

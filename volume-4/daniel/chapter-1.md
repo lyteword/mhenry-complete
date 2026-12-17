@@ -1,7 +1,7 @@
 ---
 title: "Daniel 1"
 linkTitle: "1"
-description: "Uncover the profound beginning of Daniel's life in this detailed Bible commentary, exploring his education in Babylon and his remarkable journey to unparalleled wisdom. Discover how Daniel and his companions maintained unwavering integrity by refusing forbidden food and drink, ultimately achieving a level of intellect that surpassed all Babylonian magicians. Dive deep into the story of divine favor, learning, and spiritual perseverance in this essential study of Daniel chapter 1."
+description: "Matthew Henry's commentary on Daniel 1 follows the young Hebrew captives in Babylon, highlighting Daniel's conscientiousness and God-given wisdom."
 weight: 1
 ---
 
