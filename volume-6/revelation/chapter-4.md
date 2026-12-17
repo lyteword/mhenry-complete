@@ -1,7 +1,7 @@
 ---
 title: "Revelation 4"
 linkTitle: "4"
-description: "Discover the breathtaking vision of Revelation 4, where John witnesses the glorious throne of the Almighty God, surrounded by heavenly beings and symbols of divine glory. This profound biblical commentary explores the majesty of God's sovereignty, the nature of the seven Spirits of God, and the worship due to the eternal Creator. Dive deep into this study to understand the ultimate reality of heaven and the true meaning of Christian theology."
+description: "Matthew Henry's commentary on Revelation 4 unfolds John's vision of God's heavenly throne, the surrounding host, and the ceaseless songs of praise."
 weight: 4
 ---
 

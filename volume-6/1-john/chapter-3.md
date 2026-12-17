@@ -1,7 +1,7 @@
 ---
 title: "1 John 3"
 linkTitle: "3"
-description: "Discover the profound message of 1 John 3, exploring the incredible love of God that makes us the sons of God. Learn how to pursue holiness and cultivate brotherly love to secure assurance of eternal life. This commentary guides you through the path of faith, obedience, and true Christian living."
+description: "Matthew Henry's 1 John 3 commentary celebrates God's adopting love, the call to holiness, brotherly affection, and assurance in obedience."
 weight: 3
 ---
 

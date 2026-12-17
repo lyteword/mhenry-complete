@@ -1,7 +1,7 @@
 ---
 title: "Revelation 19"
 linkTitle: "19"
-description: "Discover the profound themes of Revelation chapter 19, exploring the triumphant song of the saints following the fall of Babylon and the glorious marriage of Christ and the Church. This powerful commentary details the vision of the victorious King of Kings, the defeat of the Beast, and the ultimate, righteous victory of God's judgment. Uncover the prophecy detailing the culmination of divine history and the eternal triumph of the redeemed."
+description: "Matthew Henry offers an exposition of Revelation 19, celebrating the triumph of the saints, the marriage of Christ and his church, and final victory."
 weight: 19
 ---
 

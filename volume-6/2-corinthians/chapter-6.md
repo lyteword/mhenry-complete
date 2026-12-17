@@ -1,7 +1,7 @@
 ---
 title: "2 Corinthians 6"
 linkTitle: "6"
-description: "Discover the profound teachings of 2 Corinthians 6, exploring the apostle Paul's powerful ministry and the essential principles for faithful Christian living. Learn how to maintain spiritual purity, endure trials, and wisely avoid unequally yoked relationships with unbelievers to truly represent the temple of God. This commentary offers vital guidance on ministry, love, and separation for believers today."
+description: "Matthew Henry's exposition of 2 Corinthians 6 highlights Paul's faithful ministry through trials and his warning against yoking with unbelievers."
 weight: 6
 ---
 

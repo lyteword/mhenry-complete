@@ -1,7 +1,7 @@
 ---
 title: "Romans 3"
 linkTitle: "3"
-description: "Discover the profound theological arguments in Romans Chapter 3, where the apostle dismantles objections to Jewish privilege and reveals the universal guilt of mankind. Learn why true justification is found not in the deeds of the law, but in the glorious righteousness of God manifested through faith in Jesus Christ and His propitiation. This commentary explores the core concepts of sin, grace, and salvation for a deep understanding of biblical doctrine."
+description: "Matthew Henry's commentary on Romans 3 answers Jewish objections, proves universal human sinfulness, and proclaims justification by faith in Christ."
 weight: 3
 ---
 

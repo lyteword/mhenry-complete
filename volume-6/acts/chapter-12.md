@@ -1,7 +1,7 @@
 ---
 title: "Acts 12"
 linkTitle: "12"
-description: "Explore Acts 12 to uncover the dramatic story of Peter's imprisonment, martyrdom, and miraculous deliverance by an angel. This powerful account highlights the crucial role of fervent church prayer in securing divine intervention, revealing the ultimate triumph of faith over worldly oppression and pride. Discover how God works miracles to bring believers out of the prison-house and into glorious liberty."
+description: "Acts 12 commentary by Matthew Henry recounts James's martyrdom, Peter's angelic deliverance in answer to prayer, and Herod Agrippa's sudden judgment."
 weight: 12
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Romans 8"
 linkTitle: "8"
-description: "Discover the profound comfort of Romans 8, where the apostle reveals the believer's unshakable privileges: freedom from condemnation and the power of the Spirit. Understand how to walk after the Spirit, embrace eternal hope, and find strength through divine intercession to secure your life and glorious destiny."
+description: "Matthew Henry's exposition of Romans 8 comforts believers with the Spirit's indwelling, eternal security, and triumph through Christ's unfailing love."
 weight: 8
 ---
 

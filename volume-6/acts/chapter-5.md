@@ -1,7 +1,7 @@
 ---
 title: "Acts 5"
 linkTitle: "5"
-description: "Uncover the profound drama of Acts Chapter 5, exploring the shocking sin and deadly judgment of Ananias and Sapphira, a powerful lesson on hypocrisy and covetousness. This commentary delves into the flourishing power of the church through the miracles of the apostles and the divine protection granted during intense persecution. Read this in-depth analysis to grasp the core themes of faith, divine judgment, and the unstoppable power of the Gospel."
+description: "Read Matthew Henry's Acts 5 commentary on Ananias and Sapphira's judgment, the apostles' angelic prison release, church growth, and Gamaliel's counsel."
 weight: 5
 ---
 

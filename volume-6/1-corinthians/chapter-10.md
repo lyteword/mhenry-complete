@@ -1,7 +1,7 @@
 ---
 title: "1 Corinthians 10"
 linkTitle: "10"
-description: "Dive deep into 1 Corinthians Chapter 10 with this expert commentary to explore profound theological themes. This analysis offers critical warnings against idolatry, navigates the complexities of Christian liberty, and explores the crucial role of conscience in discerning what truly edifies the church. Understand how to maintain fellowship with God while navigating cultural pressures and seeking the glory of God in every aspect of life."
+description: "1 Corinthians 10 commentary by Matthew Henry draws warnings from Israel's wilderness sins, forbids idolatry, and guides Christian liberty."
 weight: 10
 ---
 

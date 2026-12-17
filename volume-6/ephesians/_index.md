@@ -1,7 +1,7 @@
 ---
 title: "Ephesians"
 linkTitle: "Ephesians"
-description: "Read Matthew Henry's Complete Commentary on Ephesians."
+description: "Matthew Henry's commentary on Ephesians explores Paul's prison epistle to Ephesus, rich in foundational truths for Gentile and Jewish believers."
 group: "New Testament"
 weight: 49
 listStyle: "chapters"

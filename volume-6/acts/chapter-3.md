@@ -1,7 +1,7 @@
 ---
 title: "Acts 3"
 linkTitle: "3"
-description: "Discover the powerful narrative of Acts Chapter 3, featuring a miraculous healing that paved the way for a profound sermon on Christ. Explore how faith in Jesus Christ unlocks divine power, and find encouragement in the promises of times of refreshing and the ultimate restitution of all things. This passage is a powerful call to repentance and a declaration of eternal hope."
+description: "Acts 3 commentary by Matthew Henry examines the healing of a lifelong cripple and Peter's sermon calling listeners to repentance and faith in Christ."
 weight: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "1 Corinthians 8"
 linkTitle: "8"
-description: "Explore 1 Corinthians Chapter 8 to understand the profound Christian ethics surrounding eating food offered to idols. This commentary explores the crucial balance between personal knowledge and charity, emphasizing that true faith demands protecting the conscience of weak believers and avoiding any action that becomes a stumbling block. Discover how to live with Christian liberty guided by love for God and neighbor."
+description: "1 Corinthians 8 exposition by Matthew Henry discusses food offered to idols, the vanity of false gods, Christ's mediation, and guarding weaker brethren."
 weight: 8
 ---
 

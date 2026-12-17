@@ -1,7 +1,7 @@
 ---
 title: "1 Corinthians 14"
 linkTitle: "14"
-description: "Unlock the profound wisdom of 1 Corinthians 14 with this expert SEO-optimized summary. Discover the biblical guidance on maximizing your spiritual gifts, learning why prophesying is superior to speaking in tongues for true church edification. This essential commentary offers deep insights into maintaining order, discerning divine revelation, and ensuring Christian worship is conducted with grace and purpose."
+description: "Read Matthew Henry's commentary on 1 Corinthians 14 regarding spiritual gifts, the superiority of prophecy over tongues, and edifying public worship."
 weight: 14
 ---
 

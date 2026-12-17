@@ -1,7 +1,7 @@
 ---
 title: "Romans"
 linkTitle: "Romans"
-description: "Read Matthew Henry's Complete Commentary on Romans."
+description: "Matthew Henry's commentary on Romans introduces Paul's foremost epistle, highlighting how Christ transformed the apostle's zeal for the gospel."
 group: "New Testament"
 weight: 45
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "2 Corinthians 1"
 linkTitle: "1"
-description: "Discover the profound comfort found in 2 Corinthians 1 as the Apostle Paul recounts his tribulations and the boundless goodness of God. Learn how to find hope and steadfast faith even in the midst of suffering by exploring the powerful message of Christ's promises. This commentary offers deep insight into the sincerity of faith and enduring divine grace."
+description: "In this commentary on 2 Corinthians 1, Matthew Henry examines Paul's afflictions and comfort in Asia, his integrity, and defense against inconstancy."
 weight: 1
 ---
 

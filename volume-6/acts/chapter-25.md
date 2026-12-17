@@ -1,7 +1,7 @@
 ---
 title: "Acts 25"
 linkTitle: "25"
-description: "Dive into this detailed commentary on Acts Chapter 25, exploring the intense legal drama of Paul's trial before Festus and King Agrippa. Discover the complex interplay between Jewish accusations, Roman law, and Paul's ultimate appeal to Caesar. This deep dive reveals crucial insights into early Christian history and the tension between faith and imperial power."
+description: "In this Acts 25 commentary, Matthew Henry covers Paul's arraignment before Festus, his appeal to Caesar, and his hearing before King Agrippa."
 weight: 25
 ---
 

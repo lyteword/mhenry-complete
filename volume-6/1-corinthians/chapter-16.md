@@ -1,7 +1,7 @@
 ---
 title: "1 Corinthians 16"
 linkTitle: "16"
-description: "Dive deep into 1 Corinthians 16 to unlock powerful insights on Christian stewardship, selfless charity, and maintaining unwavering faith in a challenging world. This commentary offers essential guidance on conduct, ministerial relationships, and the profound nature of love as taught by the Apostle Paul."
+description: "In 1 Corinthians 16, Matthew Henry's commentary covers collections for Judean saints, Paul's travel plans, Timothy, and closing exhortations."
 weight: 16
 ---
 

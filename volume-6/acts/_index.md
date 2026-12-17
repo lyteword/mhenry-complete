@@ -1,7 +1,7 @@
 ---
 title: "Acts"
 linkTitle: "Acts"
-description: "Read Matthew Henry's Complete Commentary on Acts."
+description: "Matthew Henry's commentary on Acts traces the early church's foundation upon Christ, continuing the gospel testimony through apostolic witness."
 group: "New Testament"
 weight: 44
 listStyle: "chapters"

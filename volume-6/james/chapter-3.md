@@ -1,7 +1,7 @@
 ---
 title: "James 3"
 linkTitle: "3"
-description: "Discover the profound lessons of James 3 on the \"Government of the Tongue,\" learning how to bridle your speech from being a fire of iniquity to a source of blessing. This commentary distinguishes between worldly, strife-filled wisdom and true, heavenly wisdom, which is characterized by purity, peace, and gentle conduct. Optimize your communication and life by mastering your tongue to sow the fruits of righteousness."
+description: "James 3 exposition by Matthew Henry warns against an unbridled tongue and contrasts meek, heavenly wisdom with earthly envy and strife."
 weight: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Galatians 5"
 linkTitle: "5"
-description: "Discover the powerful lessons of Galatians 5, exploring the vital spiritual struggle between the flesh and the spirit. Learn how to walk in the Spirit, cultivate the Fruits of the Spirit like love and peace, and stand firm in the liberty of Christ against the snares of sin and false teachings. This guide offers practical guidance for a vibrant and righteous Christian life."
+description: "Matthew Henry's exposition of Galatians 5 urges steadfastness in Christian liberty, practical godliness, and victory over the flesh by the Spirit."
 weight: 5
 ---
 

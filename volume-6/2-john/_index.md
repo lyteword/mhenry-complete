@@ -1,7 +1,7 @@
 ---
 title: "2 John"
 linkTitle: "2 John"
-description: "Read Matthew Henry's Complete Commentary on 2 John."
+description: "Matthew Henry's exposition on 2 John reflects on an epistle written to a Christian lady, affirming women's equal dignity and privilege in Christ."
 group: "New Testament"
 weight: 63
 listStyle: "chapters"

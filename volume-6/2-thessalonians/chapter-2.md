@@ -1,7 +1,7 @@
 ---
 title: "2 Thessalonians 2"
 linkTitle: "2"
-description: "Dive deep into 2 Thessalonians chapter 2 to understand the apostle's crucial warnings about the end times, including the prophecy of the Antichrist and the coming apostasy. Discover how to avoid deception, understand the workings of iniquity, and find encouragement to stand firm in your faith for eternal salvation. This commentary provides essential insight into perseverance and the hope of the saints."
+description: "Matthew Henry's 2 Thessalonians 2 exposition corrects errors on Christ's return, foretells the great apostasy and antichrist, and exhorts steadfastness."
 weight: 2
 ---
 

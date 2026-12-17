@@ -1,7 +1,7 @@
 ---
 title: "Acts 9"
 linkTitle: "9"
-description: "Discover the powerful story of St. Paul's dramatic conversion on the road to Damascus, detailing his transformation from a fierce persecutor of Christianity to its most passionate apostle. This chapter explores the miracle of divine grace, the experience of radical repentance, and how God uses the greatest sinners for His glorious purpose. Explore the profound impact of salvation and the unwavering power of God's mercy."
+description: "Matthew Henry's exposition of Acts 9 recounts Saul's conversion near Damascus, Ananias's ministry, and Peter's miracles healing Aeneas and Tabitha."
 weight: 9
 ---
 

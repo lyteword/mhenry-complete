@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 10"
 linkTitle: "10"
-description: "Discover the profound shift in Christian theology in Hebrews Chapter 10, as the apostle contrasts the temporary Levitical sacrifices with the eternal, perfect Priesthood of Jesus Christ. This commentary powerfully outlines the New Covenant, urging believers to embrace the living way of grace, maintain unwavering faith, and persevere through trials for eternal salvation."
+description: "Hebrews 10 commentary by Matthew Henry contrasts Levitical sacrifices with Christ's atoning offering, calling believers to draw near and persevere."
 weight: 10
 ---
 

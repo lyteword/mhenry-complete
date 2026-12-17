@@ -1,7 +1,7 @@
 ---
 title: "2 Corinthians 12"
 linkTitle: "12"
-description: "Explore 2 Corinthians 12 to discover the profound lessons on maintaining humility and strength through suffering. This powerful biblical commentary delves into the apostle Paul's struggle with his 'thorn in the flesh,' revealing how God's grace is made perfect in our weaknesses. Learn practical insights on selfless ministry, divine sufficiency, and how to glorify God even in affliction."
+description: "In this commentary on 2 Corinthians 12, Matthew Henry explores Paul's heavenly rapture, his humbling thorn, and his loving rebukes to the Corinthians."
 weight: 12
 ---
 

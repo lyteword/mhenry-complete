@@ -1,7 +1,7 @@
 ---
 title: "1 Peter 2"
 linkTitle: "2"
-description: "Deep dive into 1 Peter 2 to unlock profound truths about Christian living, emphasizing the necessity of purity, the nourishment of God's Word, and the preciousness of Jesus Christ as the living foundation. Discover how to live as a holy priesthood, embrace submission, and find strength through Christ's sacrificial example in overcoming sin and enduring hardship."
+description: "Matthew Henry's commentary on 1 Peter 2 examines Christ the living stone, spiritual privileges, submission to magistrates, and patience in suffering."
 weight: 2
 ---
 

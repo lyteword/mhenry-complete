@@ -1,7 +1,7 @@
 ---
 title: "Hebrews"
 linkTitle: "Hebrews"
-description: "Read Matthew Henry's Complete Commentary on Hebrews."
+description: "Matthew Henry's commentary on Hebrews upholds the epistle's divine authority, sublime style, and witness to Christ's deity and atonement."
 group: "New Testament"
 weight: 58
 listStyle: "chapters"

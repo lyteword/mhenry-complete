@@ -1,7 +1,7 @@
 ---
 title: "Acts 26"
 linkTitle: "26"
-description: "Explore the profound defense of the Apostle Paul in Acts 26 as he addresses the Jews before King Agrippa, detailing his journey from Pharisee to missionary. This commentary delves into his divine commission, the resurrection of the dead, and the universal message of the Gospel that turns darkness into light for all people."
+description: "Acts 26 commentary by Matthew Henry examines Paul's fifth defense before Agrippa and Festus, testifying to his Pharisaic past and resurrection hope."
 weight: 26
 ---
 

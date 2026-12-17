@@ -1,7 +1,7 @@
 ---
 title: "1 Corinthians"
 linkTitle: "1 Corinthians"
-description: "Read Matthew Henry's Complete Commentary on 1 Corinthians."
+description: "Matthew Henry's exposition on 1 Corinthians introduces Paul's epistle to a wealthy yet morally troubled church, calling believers to holiness."
 group: "New Testament"
 weight: 46
 listStyle: "chapters"

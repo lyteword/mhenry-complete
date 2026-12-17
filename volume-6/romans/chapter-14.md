@@ -1,7 +1,7 @@
 ---
 title: "Romans 14"
 linkTitle: "14"
-description: "Navigate the complexities of Christian unity in Romans 14. This chapter offers profound guidance on managing differing views concerning conscience, dietary practices, and religious observance to foster true Christian love. Learn how to avoid judging and dividing fellow believers by focusing on Christ's sovereignty, prioritizing righteousness and peace, and ensuring your actions do not destroy the work of God. Discover the scriptural wisdom for harmonious fellowship in the church today."
+description: "Matthew Henry's exposition of Romans 14 teaches mutual forbearance in matters of conscience, reminding believers of Christ's lordship over every soul."
 weight: 14
 ---
 

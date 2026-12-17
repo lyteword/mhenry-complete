@@ -1,7 +1,7 @@
 ---
 title: "1 Thessalonians"
 linkTitle: "1 Thessalonians"
-description: "Read Matthew Henry's Complete Commentary on 1 Thessalonians."
+description: "Matthew Henry's commentary on 1 Thessalonians traces Paul's Macedonian mission and his pastoral care for Jewish and Gentile converts at Thessalonica."
 group: "New Testament"
 weight: 52
 listStyle: "chapters"

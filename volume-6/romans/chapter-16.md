@@ -1,7 +1,7 @@
 ---
 title: "Romans 16"
 linkTitle: "16"
-description: "Discover the profound closing of Romans Chapter 16, where Paul offers heartfelt commendations and a vital warning to guard against divisions within the church. This deep commentary explores the ultimate theme of Christian unity and the glorious victory promised by the God of Peace over Satan. Understand the true nature of the Gospel mystery and find encouragement for your faith in this essential biblical study."
+description: "In his exposition of Romans 16, Matthew Henry reflects on Paul's affectionate greetings to fellow laborers, warnings of division, and final doxology."
 weight: 16
 ---
 

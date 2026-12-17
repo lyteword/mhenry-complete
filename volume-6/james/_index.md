@@ -1,7 +1,7 @@
 ---
 title: "James"
 linkTitle: "James"
-description: "Read Matthew Henry's Complete Commentary on James."
+description: "Matthew Henry's exposition on James introduces the general epistle of James the apostle, a pillar of the church writing to scattered believers."
 group: "New Testament"
 weight: 59
 listStyle: "chapters"

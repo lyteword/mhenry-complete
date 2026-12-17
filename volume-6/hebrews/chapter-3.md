@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 3"
 linkTitle: "3"
-description: "Discover the profound theological insights of Hebrews Chapter 3, exploring the vital call to consider Jesus Christ as the High Priest and the builder of the church. This commentary offers a serious exhortation on maintaining steadfast faith and perseverance, providing crucial warnings against unbelief and the hardening of the heart. Read now to strengthen your conviction and hold fast to the hope of eternal salvation."
+description: "In this Hebrews 3 commentary, Matthew Henry calls believers to consider Christ their faithful high priest while issuing cautions against apostasy."
 weight: 3
 ---
 

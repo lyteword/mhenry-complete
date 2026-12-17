@@ -1,7 +1,7 @@
 ---
 title: "Romans 11"
 linkTitle: "11"
-description: "Explore Romans 11 to understand the complex reconciliation of God's rejection of the Jewish people with His enduring promise. Discover the profound theology of election, the role of the remnant, and how the Gentiles are grafted into the covenant, all under the unwavering sovereignty of God."
+description: "Matthew Henry's commentary on Romans 11 affirms God's mercy toward Israel, warns Gentile believers against pride, and adores divine wisdom."
 weight: 11
 ---
 

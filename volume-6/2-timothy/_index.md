@@ -1,7 +1,7 @@
 ---
 title: "2 Timothy"
 linkTitle: "2 Timothy"
-description: "Read Matthew Henry's Complete Commentary on 2 Timothy."
+description: "Matthew Henry's commentary on 2 Timothy presents Paul's final letter from Roman imprisonment, charging Timothy to persevere in godly conduct."
 group: "New Testament"
 weight: 55
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "1 Corinthians 9"
 linkTitle: "9"
-description: "Discover the profound theology of 1 Corinthians 9, exploring the Apostle Paul's rights as a minister and the ultimate necessity of self-denial for the sake of the gospel. This commentary delves into the justification for a minister's service, balancing personal rights with the spiritual duty to prioritize the salvation of souls and pursue an incorruptible crown. Understand how Paul's example of diligent, temperate service equips believers to run the Christian race toward eternal glory."
+description: "Matthew Henry's commentary on 1 Corinthians 9 examines Paul's apostolic authority, a minister's right to support, and his self-denial to win souls."
 weight: 9
 ---
 

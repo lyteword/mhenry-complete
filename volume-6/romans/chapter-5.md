@@ -1,7 +1,7 @@
 ---
 title: "Romans 5"
 linkTitle: "5"
-description: "Discover the profound theology of Romans Chapter 5, exploring the path to salvation through justification by faith. This commentary reveals how the death of Jesus Christ provides peace with God, access to grace, and an unshakeable hope in God's glory. Learn how the contrast between Adam's sin and Christ's righteousness unlocks true reconciliation and eternal life."
+description: "Romans 5 commentary by Matthew Henry explores the blessed fruits of justification, Christ's atoning death, and grace reigning through the second Adam."
 weight: 5
 ---
 

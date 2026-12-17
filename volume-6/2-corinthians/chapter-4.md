@@ -1,7 +1,7 @@
 ---
 title: "2 Corinthians 4"
 linkTitle: "4"
-description: "Discover the profound themes of perseverance and unwavering faith in 2 Corinthians Chapter 4. This deep dive explores the constancy and sincerity of the apostles amidst persecution, revealing how they transformed earthly suffering into eternal glory. Learn how to draw strength from hope in the resurrection and the eternal weight of God's glory to navigate life's trials."
+description: "In 2 Corinthians 4, Matthew Henry provides an exposition of apostolic constancy, sincere preaching, and courageous endurance amid severe sufferings."
 weight: 4
 ---
 

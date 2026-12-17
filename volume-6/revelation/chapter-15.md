@@ -1,7 +1,7 @@
 ---
 title: "Revelation 15"
 linkTitle: "15"
-description: "Unveil the profound apocalyptic vision of Revelation 15, detailing the execution of the seven last plagues by angels to destroy the Antichrist. Explore the powerful symbolism of the seven vials, representing the wrath of God, and discover the ultimate vindication and triumph of the true church. This chapter offers an awe-inspiring look into God's ultimate judgment and the fulfillment of biblical prophecy."
+description: "Revelation 15 commentary by Matthew Henry introduces the seven vials of divine wrath, preparing to show the downfall of antichristian power."
 weight: 15
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "1 Corinthians 2"
 linkTitle: "2"
-description: "Unlock the profound difference between worldly wisdom and the divine wisdom revealed in 1 Corinthians 2. Learn how the apostles preached the gospel with the power of the Holy Spirit, revealing the hidden truths of God that only the Spirit can unlock. Discover the mystery of Christ crucified and how spiritual truths lead to true salvation and everlasting glory."
+description: "1 Corinthians 2 commentary by Matthew Henry examines Paul's plain preaching and the Spirit-revealed wisdom of the gospel hidden from worldly learning."
 weight: 2
 ---
 

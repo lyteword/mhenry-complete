@@ -1,7 +1,7 @@
 ---
 title: "1 John 4"
 linkTitle: "4"
-description: "Dive deep into 1 John Chapter 4 to uncover the profound truth that God is love. This essential commentary guides readers through discerning the true spirit of God from false teachings and passionately exhorts believers to cultivate authentic, Christ-centered love for one another. Discover how divine love perfects our faith and establishes a deep, abiding communion with God."
+description: "In 1 John 4, Matthew Henry's commentary teaches how to test spirits, distinguishes truth from error, and grounds Christian love in God's own love."
 weight: 4
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "1 John"
 linkTitle: "1 John"
-description: "Read Matthew Henry's Complete Commentary on 1 John."
+description: "Matthew Henry's commentary on 1 John highlights the apostle's eyewitness assurance of Christ's true humanity, resurrection, and incarnate Word of life."
 group: "New Testament"
 weight: 62
 listStyle: "chapters"

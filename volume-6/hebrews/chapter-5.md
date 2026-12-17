@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 5"
 linkTitle: "5"
-description: "Explore the profound nature of the Priesthood of Christ in Hebrews Chapter 5. This detailed commentary explores the unique, eternal order of Christ's priesthood, His sacrificial obedience, and the crucial journey for believers to move from spiritual 'milk' to the 'strong meat' of deep understanding. Discover how to cultivate the necessary spiritual discernment to grasp the great mysteries of God's will."
+description: "Matthew Henry's exposition of Hebrews 5 details Christ's priesthood after Melchisedec's order and reproves believers for slow spiritual growth."
 weight: 5
 ---
 

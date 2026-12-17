@@ -1,7 +1,7 @@
 ---
 title: "1 Peter 1"
 linkTitle: "1"
-description: "Discover the profound truths of 1 Peter, exploring how regeneration leads to a lively hope of eternal salvation rooted in the resurrection of Jesus Christ. This detailed commentary guides you through the call to holiness, sober living, and the incomparable joy found in a tried faith. Uncover the promise of an incorruptible inheritance reserved in heaven, ensuring your hope is secure for the glorious revelation of Jesus Christ."
+description: "1 Peter 1 commentary by Matthew Henry explores believers' lively hope through regeneration, joy amid trials, and holiness bought by Christ's blood."
 weight: 1
 ---
 

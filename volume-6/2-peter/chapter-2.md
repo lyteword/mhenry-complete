@@ -1,7 +1,7 @@
 ---
 title: "2 Peter 2"
 linkTitle: "2"
-description: "Explore the profound warning in 2 Peter Chapter 2 as the Apostle Peter details the dangers of false teachers, corrupt leaders, and destructive heresies. This deep biblical commentary highlights the severe divine judgments awaiting those who reject the truth, urging believers to maintain vigilance and perseverance in the path of righteousness. Discover how to guard your faith against spiritual deception and embrace the everlasting truth of Christ."
+description: "In this 2 Peter 2 commentary, Matthew Henry examines warnings against false teachers, certain divine judgment, and God's deliverance of the righteous."
 weight: 2
 ---
 

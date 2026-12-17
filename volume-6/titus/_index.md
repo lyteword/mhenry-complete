@@ -1,7 +1,7 @@
 ---
 title: "Titus"
 linkTitle: "Titus"
-description: "Read Matthew Henry's Complete Commentary on Titus."
+description: "Matthew Henry's exposition on Titus examines Paul's instructions to Titus, his trusted Greek fellow-laborer tasked with ordering local churches."
 group: "New Testament"
 weight: 56
 listStyle: "chapters"

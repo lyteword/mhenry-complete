@@ -1,7 +1,7 @@
 ---
 title: "James 2"
 linkTitle: "2"
-description: "Explore James Chapter 2 to understand the serious sin of respecting persons and judging based on wealth. Discover why true Christian faith must be evidenced by righteous works, not just a mere profession. Learn how the law of Christ calls us to show mercy to the poor and live a life of true, active devotion."
+description: "James 2 exposition by Matthew Henry condemns partiality against the poor, upholds the royal law of love, and contrasts living faith with dead works."
 weight: 2
 ---
 

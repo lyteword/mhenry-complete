@@ -1,7 +1,7 @@
 ---
 title: "Acts 11"
 linkTitle: "11"
-description: "Explore Acts 11 to discover Peter's powerful vindication for welcoming Gentiles, the divine confirmation through the Holy Spirit, and the subsequent flourishing of the gospel at Antioch. Learn how the ministry of Barnabas and Saul established a thriving church and exemplified primitive charity by organizing relief for the poor during times of famine. This chapter is essential reading for understanding early Christian missionary work and the expansion of faith across the world."
+description: "In Acts 11, Matthew Henry's exposition covers Peter's defense for welcoming Gentiles, the church's growth at Antioch, and charity for Judea's famine."
 weight: 11
 ---
 
