@@ -1,7 +1,7 @@
 ---
 title: "Ezra 2"
 linkTitle: "2"
-description: "Discover the detailed account of the return of the Jewish exiles from Babylon in Ezra Chapter 2. This text provides a comprehensive catalogue of returning families, detailing the return of leaders, priests, and the massive population that rebuilt the temple. Explore the profound theological lessons about faith, destiny, and God's promise for Israel's future."
+description: "In his Ezra 2 exposition, Matthew Henry reviews the register of returning exiles, temple servants, and freewill offerings for Jerusalem."
 weight: 2
 ---
 

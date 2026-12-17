@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 14"
 linkTitle: "14"
-description: "Uncover the intricate political maneuvering in 2 Samuel 14 as this commentary details Joab's ingenious stratagem to bring the exiled Absalom back to King David. Explore profound themes of divine mercy, the complexities of justice, and the deep emotional reconciliation between father and son. This in-depth analysis offers crucial biblical insight into sin, repentance, and the power of compassion in ancient history."
+description: "Matthew Henry's commentary on 2 Samuel 14 details Joab's stratagem using the widow of Tekoa and David's unwise indulgence in recalling Absalom."
 weight: 14
 ---
 

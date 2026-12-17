@@ -1,7 +1,7 @@
 ---
 title: "1 Kings 11"
 linkTitle: "11"
-description: "Explore the dramatic downfall of King Solomon in 1 Kings Chapter 11 through this in-depth biblical commentary. This analysis dissects the consequences of his idolatry, moral decline, and spiritual apostasy, revealing God's judgment and the divine plan for restoration through David's lineage. Discover vital lessons on temptation, faith, and the true price of sin."
+description: "In 1 Kings 11, Matthew Henry's commentary mourns Solomon's idolatry in old age, God's displeasure, rising adversaries, and the king's final years."
 weight: 11
 ---
 

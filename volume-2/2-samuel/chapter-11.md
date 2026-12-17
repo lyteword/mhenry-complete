@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 11"
 linkTitle: "11"
-description: "Explore the profound moral failure of King David in 2 Samuel 11, a detailed biblical commentary on the sin of adultery, murder plotting, and the devastating consequences of deceit. This in-depth analysis reveals the deep psychological turmoil of lust and the severe spiritual judgment that follows transgression. Discover powerful lessons on conscience, honor, and divine accountability from this essential study of biblical sin."
+description: "Matthew Henry's exposition of 2 Samuel 11 examines David's adultery with Bathsheba, his deceitful cover-up, and the murder of Uriah."
 weight: 11
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Judges 19"
 linkTitle: "19"
-description: "Explore Judges Chapter 19, a pivotal biblical narrative detailing the moral decay of the men of Gibeah and the devastating abuse of a Levite's concubine. This gripping account serves as a stark warning about social corruption, unchecked lust, and the severe consequences of sin in ancient Israel. Uncover profound themes of justice, communal responsibility, and the ultimate reckoning for wickedness."
+description: "An exposition of Judges 19 by Matthew Henry recounts the Levite's concubine, the wickedness of Gibeah, and Israel's outcry for justice."
 weight: 19
 ---
 

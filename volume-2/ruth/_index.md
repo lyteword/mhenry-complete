@@ -1,7 +1,7 @@
 ---
 title: "Ruth"
 linkTitle: "Ruth"
-description: "Read Matthew Henry's Complete Commentary on Ruth."
+description: "Matthew Henry's exposition of Ruth reflects on Naomi's comfort and Ruth's conversion, tracing God's providence in ordinary family life."
 group: "Old Testament"
 weight: 8
 listStyle: "chapters"

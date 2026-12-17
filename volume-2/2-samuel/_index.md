@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel"
 linkTitle: "2 Samuel"
-description: "Read Matthew Henry's Complete Commentary on 2 Samuel."
+description: "Matthew Henry's exposition of 2 Samuel recounts King David's forty-year reign, detailing both his military triumphs and personal trials."
 group: "Old Testament"
 weight: 10
 listStyle: "chapters"

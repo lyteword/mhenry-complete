@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 11"
 linkTitle: "11"
-description: "Explore 1 Samuel Chapter 11, a profound commentary on the glorious rescue of Jabesh-Gilead from the Ammonites and the rise of King Saul. This deep dive explores themes of divine providence, courageous leadership, Saul's humility, and the confirmation of his reign at Gilgal. Discover how faith and God's guidance shaped this pivotal moment in Israel's history."
+description: "Matthew Henry's exposition of 1 Samuel 11 recounts Jabesh-Gilead's distress, Saul's courageous rescue from the Ammonites, and Israel's thanksgiving."
 weight: 11
 ---
 

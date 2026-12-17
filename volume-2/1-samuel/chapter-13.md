@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 13"
 linkTitle: "13"
-description: "Dive deep into the theological and historical analysis of 1 Samuel Chapter 13. This commentary meticulously explores the dramatic downfall of King Saul, examining his failures in leadership, disobedience to God, and the devastating impact of the Philistines' invasion on the Israelites. Discover the profound spiritual and political consequences of Saul's errors and the lesson in waiting on God."
+description: "This 1 Samuel 13 exposition by Matthew Henry examines the Philistine invasion, Saul's foolish sacrifice, and Samuel's sentence against his kingdom."
 weight: 13
 ---
 

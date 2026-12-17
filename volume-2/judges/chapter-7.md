@@ -1,7 +1,7 @@
 ---
 title: "Judges 7"
 linkTitle: "7"
-description: "Discover the powerful biblical story of Gideon's victory over the Midianites in Judges Chapter 7. This commentary delves into how God used faith and a small army of 300 men, employing strategic terror and divine providence to achieve an overwhelming rout. Explore profound lessons on courage, divine encouragement, and how faith can conquer even the greatest odds."
+description: "Matthew Henry's exposition of Judges 7 recounts how God reduced Gideon's army to three hundred men and routed the Midianite camp by night."
 weight: 7
 ---
 

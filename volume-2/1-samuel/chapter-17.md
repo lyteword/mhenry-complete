@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 17"
 linkTitle: "17"
-description: "Discover the epic biblical story of 1 Samuel 17, where the young shepherd David faces the giant Goliath. This powerful commentary explores timeless themes of faith, courage, and how divine providence enables the weak to conquer overwhelming odds. Learn essential lessons on overcoming fear and achieving victory through unwavering trust in God."
+description: "Matthew Henry's exposition of 1 Samuel 17 portrays Goliath's defiant challenge, David's faith in God's strength, and his victory over the giant."
 weight: 17
 ---
 

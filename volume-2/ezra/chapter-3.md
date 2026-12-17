@@ -1,7 +1,7 @@
 ---
 title: "Ezra 3"
 linkTitle: "3"
-description: "Discover the powerful story of Ezra Chapter 3, detailing how the returned Israelites began the crucial work of rebuilding the Temple in Jerusalem after the Babylonian captivity. This detailed commentary explores the zeal, sacrifices, and the mixture of joy and sorrow that marked this pivotal moment of religious restoration. Dive deep into the biblical narrative to understand the themes of perseverance and faith in the face of rebuilding."
+description: "Matthew Henry offers a commentary on Ezra 3, examining the restored altar sacrifices and the mixed joy and weeping at the temple foundation."
 weight: 3
 ---
 

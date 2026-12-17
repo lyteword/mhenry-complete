@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 5"
 linkTitle: "5"
-description: "Explore 1 Samuel 5 to understand the dramatic confrontation between the Ark of God and the Philistines. This commentary delves into the fall of Dagon, God's severe judgment, and the ultimate triumph of faith over idolatry, highlighting the power of divine sovereignty. Discover why human efforts to defy God's will ultimately lead to ruin."
+description: "Matthew Henry's commentary on 1 Samuel 5 traces the ark among the Philistines, the fall of Dagon, and the divine judgments troubling their cities."
 weight: 5
 ---
 

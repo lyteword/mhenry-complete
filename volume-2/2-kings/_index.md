@@ -1,7 +1,7 @@
 ---
 title: "2 Kings"
 linkTitle: "2 Kings"
-description: "Read Matthew Henry's Complete Commentary on 2 Kings."
+description: "Matthew Henry's commentary on 2 Kings follows Elijah and Elisha's prophetic ministry through the division and fall of Israel and Judah."
 group: "Old Testament"
 weight: 12
 listStyle: "chapters"

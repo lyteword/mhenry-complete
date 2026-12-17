@@ -1,7 +1,7 @@
 ---
 title: "Judges 4"
 linkTitle: "4"
-description: "Explore the powerful biblical narrative of Judges 4, detailing how God uses the prophetess Deborah and the general Barak to deliver Israel from oppression by Jabin. This commentary explores themes of divine providence, the necessity of courageous partnership, and ultimate victory through faith. Learn how seeking God in trouble leads to salvation and complete deliverance."
+description: "Matthew Henry's commentary on Judges 4 narrates Israel's deliverance from Jabin through Deborah and Barak, ending in Sisera's defeat by Jael."
 weight: 4
 ---
 

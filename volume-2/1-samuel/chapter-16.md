@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 16"
 linkTitle: "16"
-description: "Uncover the epic story of David's anointing in 1 Samuel 16. This in-depth biblical commentary explores the profound theological themes of God's sovereign plan, the contrast between Saul's failure and David's destiny, and the powerful role of the Holy Spirit in shaping a king. Discover why David, the overlooked shepherd, was chosen by God."
+description: "1 Samuel 16 commentary by Matthew Henry marks Samuel's mission to Bethlehem, David's anointing as king, and David soothing Saul with sacred music."
 weight: 16
 ---
 

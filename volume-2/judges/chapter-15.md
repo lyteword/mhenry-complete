@@ -1,7 +1,7 @@
 ---
 title: "Judges 15"
 linkTitle: "15"
-description: "Explore Judges Chapter 15 through this in-depth Bible commentary on Samson's dramatic life, analyzing his acts of vengeance, betrayal, and ultimate reliance on God. Discover powerful spiritual lessons on divine intervention, the paradox of strength and vulnerability, and trusting God during moments of intense distress. This commentary offers profound insights into justice, forgiveness, and the triumph of the Spirit over all earthly bonds."
+description: "Matthew Henry's exposition of Judges 15 traces Samson's firebrands against the Philistines, his binding by Judah, and God relieving his thirst."
 weight: 15
 ---
 

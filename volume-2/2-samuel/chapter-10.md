@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 10"
 linkTitle: "10"
-description: "Uncover the intense military drama of 2 Samuel 10 as David leads his forces to a decisive victory against the Ammonites and their Syrian allies. This detailed commentary explores the strategic leadership of Joab, the challenges of diplomacy, and the profound biblical lessons on divine providence and righteous warfare. Perfect for studying ancient history and biblical strategy."
+description: "2 Samuel 10 commentary by Matthew Henry recounts Hanun's mistreatment of David's envoys and Joab and Abishai's decisive victory over Ammon and Syria."
 weight: 10
 ---
 

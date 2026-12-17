@@ -1,7 +1,7 @@
 ---
 title: "Joshua 13"
 linkTitle: "13"
-description: "Explore the profound history of Israel's inheritance in Joshua Chapter 13, detailing the divinely guided division of the land of Canaan among the tribes by lot. This detailed biblical geography reveals the specific ancestral territories for Reuben, Gad, and Manasseh, offering deep insights into God's providence and the covenant promises made to the nation of Israel. Perfect for deep Bible study and understanding the foundation of Israel's land ownership."
+description: "In this Joshua 13 exposition, Matthew Henry begins the division of Canaan by lot, showing God's faithfulness to his promise to Jacob's seed."
 weight: 13
 ---
 

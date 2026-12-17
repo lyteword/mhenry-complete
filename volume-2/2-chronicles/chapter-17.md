@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 17"
 linkTitle: "17"
-description: "Discover the inspiring reign of King Jehoshaphat of Judah in 2 Chronicles 17. Learn how his deep piety, commitment to religious reform, and walking in God's ways led to immense prosperity and the fear of neighboring nations. This commentary explores the balance between spiritual strength and military might in ancient Israel, revealing how faith established his kingdom's lasting success."
+description: "2 Chronicles 17 exposition by Matthew Henry celebrates Jehoshaphat's godly accession, his devotion to the Lord, and Judah's resulting peace."
 weight: 17
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 36"
 linkTitle: "36"
-description: "We have here, I. A short but sad account of the utter ruin of Judah and Jerusalem within a few years after Josiah's death. 1. The history of it in the unhappy reigns of Jehoahaz fo..."
+description: "2 Chronicles 36 commentary by Matthew Henry recounts Judah's final kings, the burning of Jerusalem and the temple, and the Babylonian captivity."
 weight: 36
 ---
 

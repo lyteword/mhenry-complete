@@ -1,7 +1,7 @@
 ---
 title: "Joshua 1"
 linkTitle: "1"
-description: "Discover the powerful message of Joshua Chapter 1, a profound guide on leadership, faith, and divine mandate. Learn how Joshua was commissioned to conquer the Promised Land by embracing courage, unwavering obedience to God's law, and trusting in the promise of God's constant presence. This commentary explores the biblical principles of strength, diligence, and how to achieve success in your calling."
+description: "In this Joshua 1 exposition, Matthew Henry examines God's charge to Joshua, the call to courage, and the pledge of obedience from Israel."
 weight: 1
 ---
 

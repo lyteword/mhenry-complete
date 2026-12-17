@@ -1,7 +1,7 @@
 ---
 title: "Judges 10"
 linkTitle: "10"
-description: "Explore Judges Chapter 10 to discover the dramatic cycle of Israel's sin, the devastating oppression by the Ammonites, and the profound call for repentance. This biblical commentary delves into God's tender mercy, showing how Israel's genuine reformation and unity ultimately led to their deliverance from their enemies. Uncover the powerful lessons on faith, forgiveness, and God's unwavering grace in this essential historical narrative."
+description: "In this Judges 10 exposition, Matthew Henry contrasts the quiet rule of Tola and Jair with Ammonite oppression and Israel's sincere repentance."
 weight: 10
 ---
 

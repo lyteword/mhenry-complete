@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 16"
 linkTitle: "16"
-description: "This detailed Bible commentary on 2 Samuel 16 delves deep into the political turmoil surrounding David and Absalom. Uncover the complex themes of false accusations, treacherous counsel from Ahithophel, and the role of divine providence amidst human malice. Essential reading for understanding biblical interpretation and ancient Israelite drama."
+description: "2 Samuel 16 commentary by Matthew Henry contrasts David's patient endurance under Ziba's deceit and Shimei's curses with Ahithophel's wicked counsel."
 weight: 16
 ---
 

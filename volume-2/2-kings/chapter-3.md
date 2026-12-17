@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 3"
 linkTitle: "3"
-description: "Explore the dramatic account of 2 Kings Chapter 3, detailing King Jehoram's reign and the perilous expedition against the Moabites. Discover how the prophet Elisha intervened with a stunning miracle of water and divine prophecy to ensure victory, highlighting themes of faith, human folly, and God's incredible providence."
+description: "Matthew Henry offers commentary on 2 Kings 3, covering Jehoram's war against Moab, Elisha's counsel to the three kings, and Israel's victory."
 weight: 3
 ---
 

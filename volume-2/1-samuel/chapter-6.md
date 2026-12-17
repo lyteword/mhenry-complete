@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 6"
 linkTitle: "6"
-description: "Uncover the dramatic return of the Ark of the Lord in 1 Samuel Chapter 6, detailing the Philistines' handling of this sacred object and the miraculous journey to Beth-shemesh. This chapter offers profound lessons on divine providence, the critical importance of reverence for holy things, and the powerful judgment against disrespect. Explore how God uses even the actions of animals to demonstrate His sovereignty and the lasting significance of sacred memorials."
+description: "Matthew Henry's exposition of 1 Samuel 6 covers the Philistines' return of the ark, Israel's joyful sacrifices, and the judgment at Beth-shemesh."
 weight: 6
 ---
 

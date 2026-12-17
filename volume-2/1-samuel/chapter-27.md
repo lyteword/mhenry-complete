@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 27"
 linkTitle: "27"
-description: "Explore the dramatic chapter of 1 Samuel 27, detailing King David's perilous flight from Saul and his strategic move to the land of the Philistines. This biblical commentary dives deep into David's struggle with doubt, his decision to seek refuge, and his decisive military actions against the Amalekites. Discover the profound themes of faith, betrayal, and survival in this essential account of David's journey."
+description: "1 Samuel 27 commentary by Matthew Henry reflects on David's flight to Gath, his victories over Israel's foes, and his deception of King Achish."
 weight: 27
 ---
 

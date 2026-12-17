@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 22"
 linkTitle: "22"
-description: "Dive deep into 1 Chronicles 22 to understand the profound spiritual journey of David and Solomon as they prepare to build the Temple. Discover the lessons on diligence, divine guidance, and the true meaning of service when undertaking monumental works for God. This commentary explores the significance of preparation, wisdom, and seeking God's will in great endeavors."
+description: "Matthew Henry's exposition of 1 Chronicles 22 highlights David's temple preparations and his solemn charge to Solomon and Israel's princes."
 weight: 22
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 10"
 linkTitle: "10"
-description: "Discover the pivotal chapter 1 Samuel 10 detailing the divine anointing of Saul and his election as the first king of Israel. Explore how God transformed Saul's heart through prophetic signs and how the monarchy was established. This commentary unpacks the spiritual journey and political destiny of Saul."
+description: "Matthew Henry's commentary on 1 Samuel 10 describes Samuel's anointing of Saul, his prophesying among the prophets, and his public election as king."
 weight: 10
 ---
 

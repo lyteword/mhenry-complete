@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 12"
 linkTitle: "12"
-description: "Discover the incredible story of how David ascended to the throne by examining the diverse military and political support he received in 1 Chronicles chapter 12. This chapter reveals the power of loyalty, divine providence, and the crucial roles of skilled tribes—from the swift Gadites to the strategically wise Issacharites—in establishing the kingdom of Israel. Explore how God orchestrated the support of the mighty men who helped secure David's reign."
+description: "Matthew Henry's commentary on 1 Chronicles 12 traces the faithful forces joining David at Ziklag and Hebron to establish his united kingdom."
 weight: 12
 ---
 

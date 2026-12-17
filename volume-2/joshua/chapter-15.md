@@ -1,7 +1,7 @@
 ---
 title: "Joshua 15"
 linkTitle: "15"
-description: "Explore the detailed geographical boundaries and tribal inheritance of Judah in Joshua Chapter 15. This comprehensive commentary delves into the land division process, the historical significance of key cities like Jerusalem and Hebron, and the accounts of figures such as Caleb, offering a deep, authoritative understanding of Israel's ancient land distribution. Perfect for biblical scholars and history enthusiasts seeking in-depth insights into the geography of Canaan."
+description: "In this Joshua 15 commentary, Matthew Henry outlines the borders and cities of Judah's lot alongside Caleb's special inheritance around Hebron."
 weight: 15
 ---
 

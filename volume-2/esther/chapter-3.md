@@ -1,7 +1,7 @@
 ---
 title: "Esther 3"
 linkTitle: "3"
-description: "Uncover the dark plot hatched by Haman in Esther Chapter 3 as this detailed biblical commentary explores the perils of malice and persecution. Dive into the moral conflict between Mordecai's defiance and the tragic consequences of mass slaughter orchestrated by King Ahasuerus. Discover how pride, injustice, and divine providence shape the destiny of the Jewish people in this pivotal ancient narrative."
+description: "Esther 3 commentary by Matthew Henry examines Haman's rise to power, Mordecai's refusal to bow, and the cruel royal decree to destroy all the Jews."
 weight: 3
 ---
 

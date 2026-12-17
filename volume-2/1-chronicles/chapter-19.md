@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 19"
 linkTitle: "19"
-description: "Explore the rich narrative of 1 Chronicles Chapter 19 through this in-depth biblical commentary. Discover lessons on diplomacy, the consequences of arrogance, and the courage of leaders like Joab during the decisive battles against the Ammonites and the Syrians. Perfect for deep scripture study and understanding ancient warfare and moral principles."
+description: "Matthew Henry's commentary on 1 Chronicles 19 recounts the insult to David's envoys, Joab's valor, and Israel's victories over Ammon and Syria."
 weight: 19
 ---
 

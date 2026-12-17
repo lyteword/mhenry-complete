@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 8"
 linkTitle: "8"
-description: "Explore the detailed genealogy of the Benjamin tribe in 1 Chronicles 8, tracing the lineage of Saul and highlighting the historical journey of this tribe through the ages. Discover the stories of valor, the preservation of righteous names, and how God raises up the weakest, making this essential reading for biblical history enthusiasts and genealogy research."
+description: "Matthew Henry's exposition of 1 Chronicles 8 records Benjamin's chief men and King Saul's family, highlighting the tribe's loyalty to Judah."
 weight: 8
 ---
 

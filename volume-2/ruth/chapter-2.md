@@ -1,7 +1,7 @@
 ---
 title: "Ruth 2"
 linkTitle: "2"
-description: "Discover the inspiring biblical story of Ruth, a poor widow who exemplifies profound humility and diligence while gleaning in the fields. This narrative showcases how divine providence and the genuine kindness of Boaz transform hardship into grace, offering a powerful lesson on faith, industry, and trusting in God's provision."
+description: "Matthew Henry's exposition of Ruth 2 highlights Ruth's humble gleaning, Boaz's gracious kindness, and the Gentile church's inclusion in Christ."
 weight: 2
 ---
 

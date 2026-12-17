@@ -1,7 +1,7 @@
 ---
 title: "1 Kings 22"
 linkTitle: "22"
-description: "Dive deep into 1 Kings 22 with this expert biblical commentary on the dramatic clash between true prophecy and false prophets. Discover the tragic fate of King Ahab and the powerful warning delivered by Micaiah about the dangers of deceit and political alliances. Understand the ultimate sovereignty of God in the history of Israel through this profound narrative."
+description: "Matthew Henry's exposition of 1 Kings 22 examines Jehoshaphat's league with Ahab, Micaiah's true prophecy, and Ahab's fatal battle at Ramoth-Gilead."
 weight: 22
 ---
 

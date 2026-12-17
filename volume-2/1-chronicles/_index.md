@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles"
 linkTitle: "1 Chronicles"
-description: "Read Matthew Henry's Complete Commentary on 1 Chronicles."
+description: "Matthew Henry's commentary on 1 Chronicles shows how sacred repetition safeguards faith, offering vital historical truths found nowhere else."
 group: "Old Testament"
 weight: 13
 listStyle: "chapters"

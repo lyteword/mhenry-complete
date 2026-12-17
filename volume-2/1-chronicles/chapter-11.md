@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 11"
 linkTitle: "11"
-description: "Discover the profound history and deep theological insights of 1 Chronicles Chapter 11. This comprehensive commentary explores David's ascension, the compilation of his mighty men, and the powerful lessons on leadership, covenant, and God's sovereign providence. Uncover how true greatness is defined by service and devotion to the Lord of hosts."
+description: "In 1 Chronicles 11, Matthew Henry's exposition describes David's anointing as king, the capture of Zion from the Jebusites, and his mighty men."
 weight: 11
 ---
 

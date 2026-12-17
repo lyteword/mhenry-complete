@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 14"
 linkTitle: "14"
-description: "Explore the dramatic succession crisis in 2 Kings 14, examining the reigns of King Amaziah of Judah and King Jeroboam of Israel. This commentary delves into profound themes of pride, divine justice, and the role of prophecy, offering deep insights into God's providence over human history and the moral lessons embedded in ancient scripture."
+description: "Read Matthew Henry's commentary on 2 Kings 14 regarding Amaziah's reign in Judah, his defeat by Joash, and Jeroboam II's rule over Israel."
 weight: 14
 ---
 

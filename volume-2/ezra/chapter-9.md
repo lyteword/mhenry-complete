@@ -1,7 +1,7 @@
 ---
 title: "Ezra 9"
 linkTitle: "9"
-description: "Dive deep into Ezra Chapter 9 with this expert commentary, exploring the spiritual crisis of ancient Israel. This analysis uncovers the serious issues of intermarriage and the profound repentance Ezra offers to God, highlighting timeless biblical lessons on sin, mercy, and accountability. Understand how God's grace shines amidst human failure and what these historical warnings teach us today."
+description: "Matthew Henry's exposition of Ezra 9 reflects on Judah's outward peace, freedom from idolatry, and the need for spiritual reformation."
 weight: 9
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 26"
 linkTitle: "26"
-description: "Explore 1 Chronicles 26 to understand the vital roles of the Levites in ancient Israel. This chapter details their crucial duties as porters, treasurers, and judges, highlighting their essential function in temple service, financial stewardship, and maintaining both religious and civil order. Discover the biblical principles of administration, justice, and divine service as outlined in this historical account."
+description: "Matthew Henry's exposition of 1 Chronicles 26 details how David appointed capable Levites as temple porters, treasurers, and public judges."
 weight: 26
 ---
 

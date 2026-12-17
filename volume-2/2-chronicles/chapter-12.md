@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 12"
 linkTitle: "12"
-description: "Explore the profound and melancholy reign of Rehoboam in 2 Chronicles Chapter 12, a deep biblical commentary on the consequences of forsaking God's law. This analysis details divine judgment, the people's repentance, and the complex outcomes for Judah following their disobedience. Dive into this essential commentary to understand the power of divine providence and the enduring lessons of obedience and mercy."
+description: "In this 2 Chronicles 12 commentary, Matthew Henry chronicles Judah's sin, Shishak's invasion, the people's repentance, and God's tempered mercy."
 weight: 12
 ---
 

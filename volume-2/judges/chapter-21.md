@@ -1,7 +1,7 @@
 ---
 title: "Judges 21"
 linkTitle: "21"
-description: "Dive deep into Judges chapter 21 with this comprehensive Matthew Henry Bible Commentary, exploring the powerful lamentation over the tribe of Benjamin and the subsequent provisions made for its survival. Discover profound insights into Israel's zeal, the nature of repentance, and the complex historical arrangements for tribal restoration. Perfect for in-depth biblical study and understanding ancient Israelite society."
+description: "Judges 21 commentary from Matthew Henry reflects on Israel's lament for Benjamin and the provision of wives from Jabesh-Gilead and Shiloh."
 weight: 21
 ---
 

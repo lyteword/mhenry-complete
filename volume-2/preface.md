@@ -1,7 +1,7 @@
 ---
 title: "Preface to Volume II"
 linkTitle: "Preface"
-description: "This second volume of methodized and practical expositions of the inspired writings ventures abroad with fear and trembling in the same plain and homely dress with the former on the Pentateuch."
+description: "In the Preface to Volume II, Matthew Henry introduces his exposition of Israel's history, aiming to reform hearts and deepen love for God's law."
 weight: 1
 toc: true
 ---

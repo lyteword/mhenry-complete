@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 14"
 linkTitle: "14"
-description: "Uncover the profound lessons of 1 Samuel 14 through this expert biblical commentary, detailing Jonathan's courageous, faith-driven attack on the Philistines and the role of divine providence in their victory. Explore the complex interplay between human folly, rash leadership decisions, and God's unwavering grace, offering deep theological insights into courage, justice, and the true meaning of faithful service."
+description: "Matthew Henry's commentary on 1 Samuel 14 highlights Jonathan's faith against the Philistines, Saul's rash oath, and Jonathan's rescue by the people."
 weight: 14
 ---
 

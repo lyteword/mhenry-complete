@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 11"
 linkTitle: "11"
-description: "Discover the dramatic events in 2 Kings Chapter 11 as Athaliah attempts to destroy the Davidic line. Learn how the pious action of Jehoiada the priest and the covenant made between the king and the people secured the future of Joash, restoring religious order in ancient Israel. This passage highlights divine providence and the importance of faith during times of crisis."
+description: "2 Kings 11 commentary by Matthew Henry recounts Athaliah's usurpation, young Joash's preservation, Jehoiada's coup, and the tyrant's death."
 weight: 11
 ---
 

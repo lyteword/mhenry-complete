@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 23"
 linkTitle: "23"
-description: "Discover the dramatic religious reformation of King Josiah, a pivotal moment in ancient history where he radically destroyed idolatry in Jerusalem by meticulously reading and implementing the Law of the Covenant. This account details Josiah's intense zeal, the demolition of pagan altars, and his dedication to purifying Judah, offering profound insights into the power of genuine spiritual zeal. Explore the consequences of this monumental effort on the fate of the kingdom."
+description: "Matthew Henry provides an exposition of 2 Kings 23 on Josiah's covenant renewal, sweeping idolatry purge, solemn Passover, and tragic death."
 weight: 23
 ---
 

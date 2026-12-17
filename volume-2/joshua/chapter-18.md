@@ -1,7 +1,7 @@
 ---
 title: "Joshua 18"
 linkTitle: "18"
-description: "Explore Joshua Chapter 18 to understand the profound process of land division and the establishment of the Tabernacle at Shiloh. Discover how divine providence guided the settlement of Israel's tribes, including the detailed inheritance boundaries of the tribe of Benjamin. This in-depth commentary offers powerful theological and historical insight into God's plan for the promised land."
+description: "In Joshua 18, Matthew Henry's commentary traces the tabernacle's setup at Shiloh, the reproof of unsettled tribes, and the lot of Benjamin."
 weight: 18
 ---
 

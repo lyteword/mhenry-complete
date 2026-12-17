@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 2"
 linkTitle: "2"
-description: "Dive deep into the profound theological truths of 1 Samuel Chapter 2 with this expert commentary. Explore Hannah's powerful song of thanksgiving, the sobering consequences of Eli's sons' wickedness, and the overarching prophecy of God's sovereignty and the exaltation of the Messiah. Perfect for in-depth Bible study and understanding divine providence."
+description: "Matthew Henry's exposition of 1 Samuel 2 examines Hannah's song of praise, young Samuel's growth, the sin of Eli's sons, and God's warning to Eli."
 weight: 2
 ---
 

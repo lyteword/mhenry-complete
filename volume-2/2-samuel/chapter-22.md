@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 22"
 linkTitle: "22"
-description: "Explore 2 Samuel 22, a powerful psalm of praise by David, detailing his profound trust in God as his rock and deliverer from all enemies. This commentary explores themes of divine mercy, righteous living, and God's eternal faithfulness, offering deep spiritual insight into victory and hope."
+description: "Matthew Henry's exposition of 2 Samuel 22 explores David's psalm of praise, celebrating God's deliverances as a public song of thanksgiving for Zion."
 weight: 22
 ---
 

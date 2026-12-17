@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 30"
 linkTitle: "30"
-description: "In this chapter we have an account of the solemn passover which Hezekiah kept in the first year of his reign. I. The consultation about it, and the resolution he and his people cam..."
+description: "In 2 Chronicles 30, Matthew Henry's exposition depicts Hezekiah's invitation to Israel and Judah, and the joyful observance of the Passover."
 weight: 30
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 23"
 linkTitle: "23"
-description: "Dive into 2 Chronicles 23 to uncover the dramatic restoration of the Kingdom of Judah following the tyranny of Athaliah. This pivotal narrative details the strategic actions of Jehoiada, leading to the enthronement of King Joash and a profound religious and civil reform that re-established the covenant with God. Explore the powerful themes of political renewal, divine favor, and the revival of the Temple worship."
+description: "Read Matthew Henry's exposition of 2 Chronicles 23 on Jehoiada's loyal preparations, the crowning of young Joash, Athaliah's fall, and Judah's renewal."
 weight: 23
 ---
 

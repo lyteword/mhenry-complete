@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 28"
 linkTitle: "28"
-description: "Uncover the dramatic climax of 1 Samuel 28 as King Saul spirals into despair and consults a witch in a desperate quest for answers. This in-depth commentary explores the terrifying prophecy delivered by the apparition of Samuel, revealing the true cost of spiritual disobedience, divine judgment, and the inevitable downfall of a king forsaken by God. Essential reading for understanding themes of fate, prophecy, and the consequences of seeking counsel outside of God's will."
+description: "In 1 Samuel 28, Matthew Henry's exposition traces Saul's despair before battle, his sin in consulting the witch of Endor, and his foretold doom."
 weight: 28
 ---
 

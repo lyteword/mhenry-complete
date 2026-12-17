@@ -1,7 +1,7 @@
 ---
 title: "Esther 8"
 linkTitle: "8"
-description: "Discover the profound lessons of Esther 8 in this biblical commentary as Esther's powerful intercession and the king's decree lead to the deliverance of the Jewish people from Haman's plot. Explore themes of divine providence, courage, and how faith inspires widespread joy and spiritual conversion. This passage offers compelling insights into the power of petition and the reward for righteousness."
+description: "In Esther 8, Matthew Henry's commentary details Haman's estate passing to Esther and Mordecai, the royal edict of self-defense, and the Jews' joy."
 weight: 8
 ---
 

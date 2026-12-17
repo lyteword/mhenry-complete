@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 13"
 linkTitle: "13"
-description: "Explore the profound biblical commentary on 2 Kings Chapter 13, tracing the turbulent reigns of Kings Jehoahaz and Joash through themes of idolatry, divine judgment, and Syrian oppression. This analysis highlights the crucial role of God's mercy, the power of prayer, and the enduring legacy of the prophet Elisha, offering deep insights into themes of deliverance and hope."
+description: "Matthew Henry offers a faithful exposition of 2 Kings 13, detailing the reigns of Jehoahaz and Joash in Israel alongside Elisha's final days."
 weight: 13
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Nehemiah 1"
 linkTitle: "1"
-description: "Discover Nehemiah's powerful response to the destruction of Jerusalem. This commentary explores his profound sorrow, fervent prayer, and repentance, revealing how faith and covenant promises lead to restoration amidst national distress. Learn how to apply Nehemiah's example of seeking God's mercy and divine guidance during times of crisis."
+description: "In Nehemiah 1, Matthew Henry offers commentary on Nehemiah's grief over Jerusalem's ruins and his earnest fasting and prayer at the Persian court."
 weight: 1
 ---
 

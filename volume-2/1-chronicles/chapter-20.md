@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 20"
 linkTitle: "20"
-description: "Explore the powerful military campaigns of David, detailing the destruction of the Ammonites and the defeat of the mighty giants of Gath. Discover the biblical commentary on these crucial victories, revealing how God's power triumphs over human pride and enduring enemies. This chapter offers deep insight into warfare, faith, and the gradual path to ultimate victory."
+description: "In 1 Chronicles 20, Matthew Henry's exposition summarizes Joab's capture of Rabbah from the Ammonites and the defeat of the Philistine giants."
 weight: 20
 ---
 

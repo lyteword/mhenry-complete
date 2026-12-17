@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 9"
 linkTitle: "9"
-description: "Discover the profound act of mercy in 2 Samuel Chapter 9 as we explore David's incredible kindness toward Jonathan's son, Mephibosheth. This deep biblical commentary dives into the themes of covenant faithfulness, divine kindness, and the powerful lessons of forgiveness and compassion. Learn how David's actions illustrate God's boundless love for humanity, encouraging us to seek opportunities to do good."
+description: "In 2 Samuel 9, Matthew Henry's commentary traces David's covenant kindness to Jonathan's son Mephibosheth, welcoming him and restoring Saul's estate."
 weight: 9
 ---
 

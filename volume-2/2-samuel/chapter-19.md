@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 19"
 linkTitle: "19"
-description: "Dive deep into 2 Samuel 19 with this expert commentary, exploring the emotional depth of David's return after Absalom's death, the intricate political maneuvering between Israel and Judah, and the powerful lessons in forgiveness and righteous kingship. Discover how figures like Shimei and Mephibosheth illustrate the critical themes of mercy, reconciliation, and the dynamics of power in ancient Israel. Essential reading for deep biblical study and understanding the narrative of restoration."
+description: "2 Samuel 19 commentary by Matthew Henry follows Joab's reproof of David, the king's return across Jordan, mercy to Shimei, and Barzillai's reward."
 weight: 19
 ---
 

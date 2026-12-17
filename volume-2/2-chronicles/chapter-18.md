@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 18"
 linkTitle: "18"
-description: "Dive into 2 Chronicles Chapter 18 to explore the complex political alliance between King Ahab and Jehoshaphat, examining the critical role of seeking God's word over false prophets. This commentary delves into profound themes of wisdom, the dangers of flattery, and how divine providence guides events, offering timeless lessons on leadership, faith, and navigating treacherous alliances."
+description: "In this 2 Chronicles 18 commentary, Matthew Henry examines Jehoshaphat's alliance with Ahab, Micaiah's true prophecy, and Ahab's battle death."
 weight: 18
 ---
 

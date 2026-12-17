@@ -1,7 +1,7 @@
 ---
 title: "Ezra 7"
 linkTitle: "7"
-description: "Discover the pivotal chapter of Ezra 7, detailing the journey of Ezra the scribe and his crucial mission to Jerusalem. This deep dive explores how divine guidance and the decree of King Artaxerxes led to the restoration of the Law of Moses and the revival of ancient religious practices. Uncover the story of faithful leadership, scripture study, and God's providence in rebuilding the heart of Israel."
+description: "Matthew Henry provides an Ezra 7 commentary covering Ezra's arrival in Jerusalem, the royal decree of Artaxerxes, and his grateful praise."
 weight: 7
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 27"
 linkTitle: "27"
-description: "Discover the reign of King Jotham in 2 Chronicles 27, a study of a pious and prosperous prince whose success stemmed from preparing his ways before the Lord. This commentary explores how Jotham built up his kingdom through righteous governance and military might, offering valuable lessons on consistency, integrity, and the critical difference between a good king and a corrupt people."
+description: "Matthew Henry's exposition of 2 Chronicles 27 reflects on Jotham's pious character, his steady prosperity, and the brevity of his faithful reign."
 weight: 27
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 1"
 linkTitle: "1"
-description: "Explore the profound grief and righteous action of David in 2 Samuel Chapter 1 as this detailed commentary unveils the emotional depth behind the death of King Saul and his beloved son, Jonathan. Dive into David's powerful lamentation, examining themes of divine providence, honour, and public welfare in this essential biblical history. Discover a rich, in-depth analysis of this pivotal moment in Israel's history."
+description: "Matthew Henry's 2 Samuel 1 commentary examines David's grief over Saul and Jonathan, the Amalekite's execution, and David's moving elegy."
 weight: 1
 ---
 

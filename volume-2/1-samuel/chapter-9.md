@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 9"
 linkTitle: "9"
-description: "Dive deep into 1 Samuel Chapter 9, a crucial biblical narrative detailing the selection and anointing of King Saul. This commentary analyzes the divine providence behind Saul's journey, showing how seemingly small events lead to monumental destiny. Explore themes of humility, leadership, and God's plan as He raises up the chosen one to rule Israel."
+description: "1 Samuel 9 commentary by Matthew Henry follows Saul's search for his father's asses, his providential meeting with Samuel, and his hospitable welcome."
 weight: 9
 ---
 

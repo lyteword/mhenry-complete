@@ -1,7 +1,7 @@
 ---
 title: "Joshua 14"
 linkTitle: "14"
-description: "Dive into Joshua chapter 14 to understand the biblical process of land distribution and the profound significance of covenant faithfulness. This commentary explores Caleb's powerful petition for Hebron, revealing how unwavering trust in God's promise secured his inheritance through obedience, not just by chance. Discover deep insights into divine providence, the power of faith, and the enduring lessons of following God's will."
+description: "Matthew Henry's exposition of Joshua 14 details the division of Canaan at Gilgal and Caleb's faithful request for Hebron by divine promise."
 weight: 14
 ---
 

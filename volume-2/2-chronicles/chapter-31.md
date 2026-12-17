@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 31"
 linkTitle: "31"
-description: "We have here a further account of that blessed reformation of which Hezekiah was a glorious instrument, and of the happy advances he made in it. I. All the remnants of idolatry wer..."
+description: "Matthew Henry's commentary on 2 Chronicles 31 details Hezekiah's destruction of idols, the ordering of the Levites, and generous temple tithes."
 weight: 31
 ---
 

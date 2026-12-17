@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 26"
 linkTitle: "26"
-description: "Dive deep into 1 Samuel 26 to explore the intense conflict between David and Saul. This detailed biblical commentary analyzes themes of loyalty, divine providence, and Saul's eventual repentance, offering profound insights into biblical leadership and the power of faith."
+description: "Matthew Henry's exposition of 1 Samuel 26 explores Saul's renewed pursuit, David's night visit to the camp, and his mercy in sparing Saul's life."
 weight: 26
 ---
 

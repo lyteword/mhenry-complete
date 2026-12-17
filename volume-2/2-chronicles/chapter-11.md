@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 11"
 linkTitle: "11"
-description: "Explore the deep themes of 2 Chronicles Chapter 11 with this comprehensive commentary. Discover how King Rehoboam navigated political conflict by obeying God's command, and how the return of the priests and Levites spiritually strengthened the kingdom of Judah. Dive into the biblical history of obedience, national defense, and the role of piety in sustaining a nation."
+description: "2 Chronicles 11 exposition by Matthew Henry traces Rehoboam's obedience in halting war, his fortifying Judah, and the Levites rallying to him."
 weight: 11
 ---
 

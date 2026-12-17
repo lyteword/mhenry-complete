@@ -1,7 +1,7 @@
 ---
 title: "Judges 6"
 linkTitle: "6"
-description: "Discover the dramatic story in Judges Chapter 6 as Israel faces devastation from the Midianites due to their sin. Follow the powerful journey of Gideon, from his doubt to his divine commissioning, as he overcomes idolatry by overturning the Altar of Baal and leading his people to a miraculous deliverance. Explore how God's presence and unwavering faithfulness ensure victory over oppression and guide His people toward repentance."
+description: "In Judges 6, Matthew Henry's commentary details Midian's oppression, the prophet's rebuke, Gideon's angelic call, and the sign of the fleece."
 weight: 6
 ---
 

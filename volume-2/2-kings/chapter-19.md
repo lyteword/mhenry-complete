@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 19"
 linkTitle: "19"
-description: "Discover the powerful story of 2 Kings 19, where King Hezekiah faces an overwhelming siege by the Assyrian army. Through fervent prayer and divine prophecy, God sends an angel to utterly destroy the enemy, showcasing the ultimate power of faith and God's unwavering protection for Jerusalem. Learn how divine intervention ensured the deliverance of Judah."
+description: "In 2 Kings 19, Matthew Henry's commentary traces Hezekiah's prayer, Isaiah's reassuring prophecy, and the angel's defeat of Assyria's army."
 weight: 19
 ---
 
