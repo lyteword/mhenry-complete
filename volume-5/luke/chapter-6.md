@@ -1,7 +1,7 @@
 ---
 title: "Luke 6"
 linkTitle: "6"
-description: "Explore Luke Chapter 6 to discover Christ's profound exposition of the moral law, offering practical guidance on works of mercy, radical forgiveness, and true justice. This essential commentary reveals how to live a life of blessing by embracing humility, loving your enemies, and building a foundation of faith that withstands worldly trials."
+description: "In this Luke 6 commentary, Matthew Henry explores Christ's Sabbath healings, the choosing of the twelve apostles, and his sermon on mercy and justice."
 weight: 6
 ---
 

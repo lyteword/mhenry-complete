@@ -1,7 +1,7 @@
 ---
 title: "Matthew 27"
 linkTitle: "27"
-description: "Dive into the profound theological meaning of Matthew 27 with this in-depth commentary on the sufferings and death of Jesus. This analysis meticulously examines the trial before Pilate, the tragedy of Judas's betrayal, and the symbolic significance of the blood of Christ and the 'field of blood.' Uncover the gospel truth and understand the justice revealed through the cross."
+description: "Matthew 27 commentary by Matthew Henry reverently traces Judas's despair, Christ's trial before Pilate, his crucifixion, atoning death, and burial."
 weight: 27
 ---
 

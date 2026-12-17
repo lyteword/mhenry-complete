@@ -1,7 +1,7 @@
 ---
 title: "John 17"
 linkTitle: "17"
-description: "Unlock the secrets of the Lord's Prayer in this comprehensive commentary on John 17. Discover Christ's powerful intercession for believers, exploring the petitions for sanctification, unity, and eternal glory, offering profound instruction for your personal prayer life and understanding of God's sovereign will."
+description: "Matthew Henry's exposition of John 17 meditates on Christ's high priestly intercessory prayer for himself and his followers as our Mediator."
 weight: 17
 ---
 

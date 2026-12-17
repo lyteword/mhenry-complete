@@ -1,7 +1,7 @@
 ---
 title: "Mark 4"
 linkTitle: "4"
-description: "Dive deep into Mark chapter 4 to master the profound Parable of the Sower and learn how the Word of God takes root in the heart through various spiritual conditions. This detailed commentary explores themes of gradual spiritual growth, the necessity of active faith, and the undeniable authority of Christ demonstrated when He calms the fiercest storms. Gain actionable insights to apply these timeless biblical truths for lasting transformation and a deeper understanding of the Kingdom of God."
+description: "In this Mark 4 exposition, Matthew Henry studies the parable of the sower, the mustard-seed, the growing gospel, and Christ stilling the storm."
 weight: 4
 ---
 

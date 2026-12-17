@@ -1,7 +1,7 @@
 ---
 title: "John 16"
 linkTitle: "16"
-description: "Explore John chapter 16 with this complete Matthew Henry Bible Commentary to understand Christ's powerful farewell discourse. Discover the profound comfort promised by the Holy Spirit, learning about the prophecies of persecution and the assurance of peace amidst worldly troubles. This commentary offers deep theological insight into suffering, the necessity of Christ's departure, and the ultimate victory of God's truth."
+description: "In this John 16 commentary, Matthew Henry outlines Christ's closing farewell sermon on coming trials, the Spirit's mission, and answered prayer."
 weight: 16
 ---
 

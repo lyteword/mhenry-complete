@@ -1,7 +1,7 @@
 ---
 title: "Matthew 5"
 linkTitle: "5"
-description: "Discover the profound Sermon on the Mount, where Jesus reveals the true path to blessedness through eight paradoxical beatitudes. Learn practical principles on becoming the salt of the earth and the light of the world to live a life of righteousness, peace, and enduring spiritual joy. This essential guide transforms your practice and sets the standard for authentic Christian discipleship."
+description: "In this Matthew 5 commentary, Matthew Henry opens Christ's Sermon on the Mount, emphasizing practical Christian obedience over mere speculation."
 weight: 5
 ---
 

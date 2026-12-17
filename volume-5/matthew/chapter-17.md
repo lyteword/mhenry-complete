@@ -1,7 +1,7 @@
 ---
 title: "Matthew 17"
 linkTitle: "17"
-description: "Discover the profound theology of Matthew 17, exploring the dazzling Transfiguration of Christ where he revealed his divine glory alongside Moses and Elias. Learn how to conquer spiritual battles through the power of faith, prayer, and fasting, and understand the ultimate victory of Christ through his suffering and resurrection. This commentary offers deep insights into Christian doctrine and spiritual warfare."
+description: "In Matthew 17, Matthew Henry's commentary explores Christ's glorious transfiguration, the healing of a demon-possessed boy, and the temple tribute."
 weight: 17
 ---
 

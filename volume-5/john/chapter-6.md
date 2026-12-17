@@ -1,7 +1,7 @@
 ---
 title: "John 6"
 linkTitle: "6"
-description: "Discover the profound theological depth of John Chapter 6 with this complete commentary, exploring the miracle of the loaves and fishes, Christ's walking on the water, and the ultimate lesson of the 'Bread of Life.' This insightful summary unpacks how Jesus teaches us to seek eternal life by trading fleeting worldly sustenance for the spiritual nourishment He offers. Dive deep into this essential scripture to understand the power of Christ's word and the promise of everlasting life."
+description: "In this John 6 exposition, Matthew Henry reflects on feeding the five thousand, walking on water, Christ as the true bread from heaven, and Judas."
 weight: 6
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Mark 7"
 linkTitle: "7"
-description: "Dive deep into Mark 7 to understand Christ's profound teaching on internal purification versus external tradition. This chapter explores the true source of defilement and showcases Christ's boundless mercy through compelling stories like the Syrophenician woman and the miraculous cure of the deaf and dumb. Discover how to discern genuine faith from mere ritual and embrace God's universal compassion."
+description: "In this Mark 7 exposition, Matthew Henry examines Christ's rebuke of Pharisaic traditions, inward defilement, and the Syrophenician woman's faith."
 weight: 7
 ---
 

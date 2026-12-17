@@ -1,7 +1,7 @@
 ---
 title: "Luke 21"
 linkTitle: "21"
-description: "Uncover the deep truths of Luke 21 with this expert commentary, revealing profound prophecies concerning the end times, the destruction of Jerusalem, and the glorious Second Coming of Christ. Learn vital spiritual guidance on cultivating true charity, navigating trials, and finding unwavering hope for your redemption in these crucial prophetic times."
+description: "Read Matthew Henry's exposition of Luke 21 on the poor widow's offering, prophecies of Jerusalem's fall, and Christ's return to judge the world."
 weight: 21
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "John 9"
 linkTitle: "9"
-description: "Dive deep into John Chapter 9 to uncover the powerful miracle of sight given to a man born blind, and explore the profound theological discourse on God's works and Christ's role as the light of the world. Learn how this pivotal story teaches us about faith, obedience, and how to manifest God's glory in our lives."
+description: "In this John 9 commentary, Matthew Henry studies Christ healing a man born blind, refuting the Pharisees, and addressing spiritual blindness."
 weight: 9
 ---
 

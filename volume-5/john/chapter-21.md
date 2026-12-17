@@ -1,7 +1,7 @@
 ---
 title: "John 21"
 linkTitle: "21"
-description: "Uncover the profound theological depth of John chapter 21 in this Matthew Henry Bible Commentary, exploring Christ's miraculous appearance to his disciples and the intimate discourse with Peter. This chapter powerfully illuminates themes of divine providence, the necessity of diligent labor, and the sacred mandate of discipleship—feeding the flock with love and service. Discover how Christ demonstrates His unwavering care and commissions His followers for their ongoing mission in the world."
+description: "Matthew Henry's exposition of John 21 traces Christ appearing to his disciples by the Sea of Tiberias, dining with them, and restoring Peter."
 weight: 21
 ---
 

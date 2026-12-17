@@ -1,7 +1,7 @@
 ---
 title: "Matthew 21"
 linkTitle: "21"
-description: "Dive deep into Matthew Chapter 21 with this expert commentary, exploring the dramatic events of the Passion Week, from Christ's triumphant entry into Jerusalem to his powerful cleansing of the Temple. Discover profound lessons on the nature of spiritual authority, the judgment against hypocrisy exemplified by the cursed fig-tree, and how unwavering faith leads to receiving 'all things whatsoever' from God. Perfect for serious Bible study, this summary reveals how Christ's actions fulfill scripture and challenge your understanding of true kingship."
+description: "Matthew 21 commentary by Matthew Henry traces Christ's triumphal entry into Jerusalem, cleansing the temple, the cursed fig tree, and two parables."
 weight: 21
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "John 11"
 linkTitle: "11"
-description: "Uncover the powerful message of John 11 with this in-depth Bible commentary on the raising of Lazarus. Discover how Christ's miracle serves as the crowning proof of his mission, exploring profound themes of death, resurrection, and the assurance of eternal life."
+description: "Matthew Henry's exposition of John 11 meditates on Lazarus's death and resurrection at Bethany, Caiaphas's prophecy, and the Pharisees' plot."
 weight: 11
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Matthew 12"
 linkTitle: "12"
-description: "Dive deep into Matthew 12 with this expert biblical commentary. This analysis explores Christ's interpretation of the Sabbath law, His miracles, and His powerful rebuttal to the Pharisees, illuminating the profound themes of spiritual warfare, divine grace, and the victory of the Kingdom of God."
+description: "Matthew Henry's exposition of Matthew 12 covers Sabbath mercy, the Pharisees' blasphemy against the Spirit, their demand for a sign, and true kin."
 weight: 12
 ---
 

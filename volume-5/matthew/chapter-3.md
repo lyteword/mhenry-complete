@@ -1,7 +1,7 @@
 ---
 title: "Matthew 3"
 linkTitle: "3"
-description: "Dive deep into Matthew 3 with this expert commentary on the pivotal baptism of John the Baptist and the inauguration of the Gospel. Explore the powerful message of repentance, the call to flee from wrath, and the profound humility of Christ's own baptism, revealing the true path to the Kingdom of Heaven."
+description: "Matthew Henry's exposition of Matthew 3 explores John the Baptist's preaching, his ministry to the Pharisees, and the baptism of Jesus Christ."
 weight: 3
 ---
 

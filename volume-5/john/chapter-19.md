@@ -1,7 +1,7 @@
 ---
 title: "John 19"
 linkTitle: "19"
-description: "Explore the complete Matthew Henry Bible Commentary on John Chapter 19, detailing the intense suffering, unjust trial before Pilate, and the ultimate crucifixion of Jesus Christ. This in-depth analysis explores the profound theological meaning of His sacrifice, the conflict between power and conscience, and the true significance of the inscription \"Jesus of Nazareth, the King of the Jews.\" Dive deep into the biblical narrative of the Passion for a comprehensive understanding of salvation and suffering."
+description: "In this exposition of John 19, Matthew Henry reflects on Christ's trial before Pilate, his condemnation, the crucifixion, and his burial."
 weight: 19
 ---
 

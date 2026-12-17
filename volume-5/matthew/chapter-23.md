@@ -1,7 +1,7 @@
 ---
 title: "Matthew 23"
 linkTitle: "23"
-description: "Dive deep into Matthew 23 as Jesus delivers a powerful, searing critique against the hypocrisy, pride, and legalistic formalism of the scribes and Pharisees. Discover why outward show is worthless and learn the crucial lessons on true humility, genuine faith, and avoiding the pitfalls of religious pretense to secure your salvation."
+description: "In Matthew 23, Matthew Henry's commentary examines Christ's woes against the scribes and Pharisees, warnings against pride, and Jerusalem's coming doom."
 weight: 23
 ---
 

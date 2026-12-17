@@ -1,7 +1,7 @@
 ---
 title: "Luke 2"
 linkTitle: "2"
-description: "Uncover the profound theological meaning behind the birth of Jesus in Luke Chapter 2. This detailed commentary explores the humble circumstances of Christ's birth in Bethlehem, the fulfillment of prophecy, and the significance of the angelic visit and the presentation in the Temple. Gain deep insight into the Incarnation, understanding how this event established Jesus as the promised Messiah and the Saviour for all people."
+description: "Matthew Henry's exposition of Luke 2 unfolds Christ's birth, the angels' message to the shepherds, Simeon and Anna in the temple, and young Jesus."
 weight: 2
 ---
 

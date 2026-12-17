@@ -1,7 +1,7 @@
 ---
 title: "Mark 10"
 linkTitle: "10"
-description: "Discover profound theological truths in Mark Chapter 10, exploring Christ's teachings on the sanctity of marriage, the true path to the Kingdom of God for the rich, and the necessity of following Him through suffering. This commentary delves into themes of humility, divine mercy shown through healing, and the powerful message that with God, all things are possible. Read this essential guide to understand eternal life and the true meaning of discipleship."
+description: "Matthew Henry's commentary on Mark 10 treats Christ's teaching on divorce, love for little children, the rich youth, and Bartimeus healed."
 weight: 10
 ---
 

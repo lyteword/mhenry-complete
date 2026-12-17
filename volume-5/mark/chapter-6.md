@@ -1,7 +1,7 @@
 ---
 title: "Mark 6"
 linkTitle: "6"
-description: "Dive deep into Mark Chapter 6 to explore pivotal moments of Jesus' ministry: from facing local contempt and the commissioning of the apostles to the miraculous feeding of the multitudes. This chapter offers profound insights into divine provision, the power of faith in the face of adversity, and Christ's compassionate presence during life's greatest struggles."
+description: "Matthew Henry's exposition of Mark 6 examines Christ's rejection, the apostles' mission, John the Baptist's martyrdom, and walking on the sea."
 weight: 6
 ---
 

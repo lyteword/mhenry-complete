@@ -1,7 +1,7 @@
 ---
 title: "Luke 23"
 linkTitle: "23"
-description: "Uncover the profound theological narrative of Luke 23, tracing the journey from Jesus' unjust trial to his ultimate sacrifice on the cross. This expert commentary explores themes of political malice, the power of forgiveness, and the transformative grace found even in the moments of deepest suffering. Essential reading for in-depth Bible study and understanding the core of Christian faith."
+description: "Matthew Henry's exposition of Luke 23 follows Christ's trials before Pilate and Herod, the preference for Barabbas, his crucifixion, and his burial."
 weight: 23
 ---
 
