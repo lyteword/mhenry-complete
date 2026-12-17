@@ -1,7 +1,7 @@
 ---
 title: "Exodus 30"
 linkTitle: "30"
-description: "Unlock the profound spiritual depth of Exodus 30 with this commentary, exploring the sacred instructions for the Tabernacle. Dive into the symbolism of the altar of incense, the holy anointing oil, and the ransom money to understand the core themes of holiness, atonement, and Christ's mediation. Discover how these ancient rituals reveal eternal truths about worship, purity, and our relationship with God."
+description: "Exodus 30 commentary by Matthew Henry examines the golden altar of incense, Israel's ransom money, the brazen laver, anointing oil, and perfume."
 weight: 30
 ---
 

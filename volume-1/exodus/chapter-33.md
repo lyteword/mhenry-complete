@@ -1,7 +1,7 @@
 ---
 title: "Exodus 33"
 linkTitle: "33"
-description: "Explore Exodus 33 to uncover the profound mediation of Moses between God and Israel, revealing how repentance and earnest intercession bridge the gap caused by sin. This powerful commentary explores God's response to the \"stiff-necked people\" and offers deep insights into seeking divine glory and the assurance of God's grace. Discover the theological depth of Moses as a type of Christ and how to find reconciliation in God's presence."
+description: "In Exodus 33, Matthew Henry provides exposition on God's rebuke of Israel, the cloudy pillar, and Moses's earnest prayer to behold God's glory."
 weight: 33
 ---
 

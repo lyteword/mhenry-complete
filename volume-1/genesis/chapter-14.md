@@ -1,7 +1,7 @@
 ---
 title: "Genesis 14"
 linkTitle: "14"
-description: "Uncover the epic tale of Genesis Chapter 14, detailing Abram’s courageous military expedition to rescue his friend Lot from the kings of Sodom. This powerful biblical narrative showcases supreme leadership, strategic brilliance, and selfless charity, illustrating how faith triumphs over conflict. Discover profound lessons on true courage and divine providence in this essential story of Abram's victory and generosity."
+description: "In Genesis 14, Matthew Henry's commentary recounts Lot's captivity and rescue, Abram's victory over kings, and his meeting with Melchizedek."
 weight: 14
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Genesis 37"
 linkTitle: "37"
-description: "Uncover the dramatic story of Joseph in Genesis 37, exploring the malice of his brothers and his journey from deep humiliation to eventual exaltation. This in-depth commentary reveals profound spiritual parallels, showing how Joseph's trials mirror the path of Christ through tribulation and perseverance. Discover powerful lessons of divine providence and godly character in this compelling biblical study."
+description: "Genesis 37 commentary by Matthew Henry introduces Joseph's life, his brothers' bitter malice, and how his trials foreshadow Christ's humiliation."
 weight: 37
 ---
 

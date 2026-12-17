@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 15"
 linkTitle: "15"
-description: "Discover the profound lessons in Leviticus Chapter 15 as we explore the ancient laws of ceremonial uncleanness and purification. This chapter explores how physical defilement was used to illustrate the deeper spiritual truth: that true cleansing comes not from ritual, but from repentance and the atonement found in the blood of Christ. Learn how to separate yourself from sin and embrace the path to genuine holiness."
+description: "Matthew Henry offers a Leviticus 15 commentary on bodily uncleannesses in men and women, urging spiritual purity and reverence before God's altar."
 weight: 15
 ---
 

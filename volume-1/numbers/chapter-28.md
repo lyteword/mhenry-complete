@@ -1,7 +1,7 @@
 ---
 title: "Numbers 28"
 linkTitle: "28"
-description: "Discover the profound biblical ordinances of worship in Numbers Chapter 28, exploring the detailed laws concerning daily, monthly, and annual sacrifices. This commentary delves into the theological significance of the Passover and Pentecost feasts, connecting ancient worship rituals to modern Christian devotion and the enduring call to offer our lives as a continual sacrifice to God. Understand how these ancient statutes shape our understanding of faith, obedience, and eternal purpose."
+description: "Matthew Henry's exposition of Numbers 28 details the daily, weekly, monthly, and yearly sacrifice laws anchoring Israel's worship before Canaan."
 weight: 28
 ---
 

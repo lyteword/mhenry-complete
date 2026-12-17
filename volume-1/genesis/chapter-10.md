@@ -1,7 +1,7 @@
 ---
 title: "Genesis 10"
 linkTitle: "10"
-description: "Explore the profound genealogy of Noah's sons in Genesis 10, tracing the origins of nations through the lineages of Japheth, Ham, and Shem. This biblical commentary delves into the story of Nimrod, illustrating the destructive nature of pride and the division of the world, revealing the divine blessing and curse inherent in the ancestry of these great civilizations."
+description: "Matthew Henry's exposition of Genesis 10 examines the table of nations descending from Noah's three sons and how they overspread the earth."
 weight: 10
 ---
 

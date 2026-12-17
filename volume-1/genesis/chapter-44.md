@@ -1,7 +1,7 @@
 ---
 title: "Genesis 44"
 linkTitle: "44"
-description: "Discover the intense drama of Genesis Chapter 44, where Joseph tests the sincerity of his brothers through a clever trial involving Benjamin and a silver cup. Follow Judah's powerful, tender appeal to Joseph, showcasing the depth of family bonds and the art of biblical intercession. This commentary reveals profound lessons on repentance, forgiveness, and the strength of familial love."
+description: "Matthew Henry's exposition of Genesis 44 explores Joseph's silver-cup test of his brothers' repentance and Judah's moving plea for Benjamin."
 weight: 44
 ---
 

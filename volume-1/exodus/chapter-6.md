@@ -1,7 +1,7 @@
 ---
 title: "Exodus 6"
 linkTitle: "6"
-description: "Uncover the profound theological foundation of the Exodus with this detailed commentary on Exodus Chapter 6. Explore God's powerful promise of deliverance from Egyptian bondage, as He assures Moses and Aaron of His sovereign power to bring the Israelites out of their captivity. This chapter delves into the covenant, the challenges of leadership, and the significant genealogies of the tribes, providing deep insight into the divine plan for Israel's redemption. Read now to understand the core promises and the spiritual significance of God's intervention!"
+description: "Matthew Henry's exposition of Exodus 6 details God's renewed promise of deliverance to discouraged Israel, His charge to Moses, and Levitical lineages."
 weight: 6
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Preface to Volume I"
 linkTitle: "Preface"
-description: "Though it is most my concern, that I be able to give a good account to God and my own conscience, yet, perhaps, it will be expected that I give the world also some account of this..."
+description: "In the Preface to Volume I, Matthew Henry explains his reverent purpose and outlines the six sacred principles guiding his scriptural exposition."
 weight: 1
 toc: true
 ---

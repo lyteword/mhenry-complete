@@ -1,7 +1,7 @@
 ---
 title: "Exodus 7"
 linkTitle: "7"
-description: "Witness the dramatic climax in Exodus Chapter 7 as Moses confronts Pharaoh, leading to the first of the Ten Plagues: the Nile River turning into blood. This powerful biblical commentary explores the contest between divine authority and human pride, highlighting God's sovereign judgment and His method of humbling the proud. Discover the profound theological lessons on divine sovereignty and the terrifying power of God's wrath as He acts to deliver His people."
+description: "Exodus 7 commentary by Matthew Henry recounts Moses' renewed commission, Aaron's rod overcoming Pharaoh's magicians, and the first plague of blood."
 weight: 7
 ---
 

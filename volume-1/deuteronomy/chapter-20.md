@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 20"
 linkTitle: "20"
-description: "Uncover the complete laws and ordinances of war in Deuteronomy Chapter 20 with this expert commentary. This in-depth guide explores the biblical directives for encouraging soldiers, negotiating peace treaties, and the ethical rules governing military campaigns, providing essential insights into ancient Israel's approach to conflict and strategy. Essential reading for understanding biblical military ethics and warfare principles."
+description: "In Deuteronomy 20, Matthew Henry's exposition outlines Israel's laws of war, from exemptions and peace treaties to sparing fruit trees in sieges."
 weight: 20
 ---
 

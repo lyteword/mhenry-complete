@@ -1,7 +1,7 @@
 ---
 title: "Genesis 50"
 linkTitle: "50"
-description: "Discover the profound themes of Genesis Chapter 50 as this detailed commentary explores Jacob's funeral, Joseph's reconciliation with his brothers, and the powerful promise of the land of Canaan. This deep dive into Joseph's life and death reveals profound lessons on forgiveness, divine providence, and the enduring hope found in God's promises for believers."
+description: "Genesis 50 exposition by Matthew Henry records Jacob's solemn burial, Joseph's forgiving comfort to his brothers, and Joseph's own faithful death."
 weight: 50
 ---
 

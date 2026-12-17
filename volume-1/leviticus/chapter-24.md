@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 24"
 linkTitle: "24"
-description: "Explore Leviticus Chapter 24, which details the ancient laws regarding the continuous lighting of lamps and the sacred show-bread. This chapter also powerfully illustrates the strict divine judgment against blasphemy, outlining the severe consequences for profaning the name of the Lord. Understand the intersection of ritual purity, societal order, and uncompromising divine justice as revealed in this foundational biblical text."
+description: "Leviticus 24 commentary by Matthew Henry covers laws for the lamps and show-bread alongside the trial and punishment of Shelomith's blaspheming son."
 weight: 24
 ---
 

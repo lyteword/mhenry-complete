@@ -1,7 +1,7 @@
 ---
 title: "Genesis"
 linkTitle: "Genesis"
-description: "Read Matthew Henry's Complete Commentary on Genesis."
+description: "Matthew Henry's exposition of Genesis opens the Holy Bible, celebrating Scripture's divine inspiration, purity, and enduring call to holiness."
 group: "Old Testament"
 weight: 1
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 34"
 linkTitle: "34"
-description: "Dive deep into Deuteronomy 34 with this comprehensive biblical analysis of Moses' death, burial, and enduring legacy. Uncover profound theological insights on faith, divine providence, and the transition of leadership, connecting Moses' life to the ultimate promise of Christ. Explore the significance of his final journey and the meaning of his servant status in the Old Testament."
+description: "In Deuteronomy 34, Matthew Henry's commentary reflects on Moses viewing Canaan from Mount Pisgah, his death and burial, and Israel's mourning."
 weight: 34
 ---
 

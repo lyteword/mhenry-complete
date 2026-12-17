@@ -1,7 +1,7 @@
 ---
 title: "Exodus 22"
 linkTitle: "22"
-description: "Explore Exodus 22, a profound chapter detailing the ancient Israelite laws on justice, property, and morality. This commentary delves into critical themes such as theft, trusts, the sanctity of oaths, social justice for the poor, and capital laws against witchcraft and idolatry. Discover the enduring principles of moral law and accountability found in this essential biblical text."
+description: "Matthew Henry's Exodus 22 commentary outlines statutes on theft, restitution, idolatry, witchcraft, firstfruits, civil rulers, and care for the poor."
 weight: 22
 ---
 

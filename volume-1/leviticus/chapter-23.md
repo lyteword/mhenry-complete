@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 23"
 linkTitle: "23"
-description: "Discover the profound meaning behind the holy feasts of Leviticus 23, including the Sabbath, Passover, Pentecost, and the Feast of Tabernacles. This chapter reveals how God sanctifies time through His appointed celebrations, offering deep spiritual insights on remembrance, joy, and our relationship with Him. Learn the biblical significance of these holy times to deepen your faith and worship."
+description: "Matthew Henry's exposition of Leviticus 23 surveys Israel's feasts, from the weekly sabbath to Passover, firstfruits, and Pentecost."
 weight: 23
 ---
 

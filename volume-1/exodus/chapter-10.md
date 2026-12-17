@@ -1,7 +1,7 @@
 ---
 title: "Exodus 10"
 linkTitle: "10"
-description: "Uncover the profound theological depth of Exodus 10 with this detailed commentary on the plagues of Egypt, focusing on the devastating forces of locusts and darkness. Explore God's overwhelming sovereignty, Pharaoh's hardened heart, and the powerful contrast between divine light and spiritual darkness. Gain deep insight into biblical prophecy and divine providence through this essential study."
+description: "In Exodus 10, Matthew Henry's commentary traces the eighth and ninth plagues of locusts and darkness, exposing Pharaoh's deceitful repentance."
 weight: 10
 ---
 

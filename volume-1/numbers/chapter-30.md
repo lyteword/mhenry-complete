@@ -1,7 +1,7 @@
 ---
 title: "Numbers 30"
 linkTitle: "30"
-description: "Explore Numbers 30 to understand the profound biblical law concerning vows and oaths. This chapter details the rules for making promises to God and the specific exceptions related to vows made by daughters and wives, emphasizing the importance of keeping one's word. Discover how this divine law maintains the structure of family relationships and moral obligations."
+description: "Matthew Henry offers a commentary on Numbers 30, explaining the binding duty of sacred vows and the exceptions granted for daughters and wives."
 weight: 30
 ---
 

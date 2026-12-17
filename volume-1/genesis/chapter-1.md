@@ -1,7 +1,7 @@
 ---
 title: "Genesis 1"
 linkTitle: "1"
-description: "Discover the profound truth of Genesis 1 as we explore the creation of the world by God the Creator. This biblical commentary details the ordered process—from formless void to the creation of light, firmament, earth, and humanity in His image. Gain a deep understanding of divine wisdom, divine order, and human dominion."
+description: "Matthew Henry's exposition of Genesis 1 affirms God as Creator of the world, establishing the foundation of true religion against pagan errors."
 weight: 1
 ---
 

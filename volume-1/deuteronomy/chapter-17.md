@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 17"
 linkTitle: "17"
-description: "Explore Deuteronomy Chapter 17 to understand the strict biblical laws regarding the purity of sacrifices and the severe punishment for idolatry. Discover the criteria for choosing a righteous king and the crucial judicial authority structure of ancient Israel. This commentary offers deep insights into covenant, worship, and righteous governance."
+description: "In this Deuteronomy 17 commentary, Matthew Henry examines unblemished sacrifices, punishing idolaters, judicial appeals, and the duties of a king."
 weight: 17
 ---
 

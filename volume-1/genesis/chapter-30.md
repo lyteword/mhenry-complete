@@ -1,7 +1,7 @@
 ---
 title: "Genesis 30"
 linkTitle: "30"
-description: "Discover the profound lessons in Genesis 30 as Jacob's family grows and he navigates a shrewd bargain with Laban. This chapter offers deep biblical commentary on themes of divine providence, human envy, and the power of diligent planning to secure blessing. Explore how honesty and ingenuity lead to extraordinary growth and provision."
+description: "Matthew Henry's exposition of Genesis 30 details the birth of Jacob's children, his new bargain with Laban, and God's blessing upon his growing flocks."
 weight: 30
 ---
 

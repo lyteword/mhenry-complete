@@ -1,7 +1,7 @@
 ---
 title: "Numbers"
 linkTitle: "Numbers"
-description: "Read Matthew Henry's Complete Commentary on Numbers."
+description: "Matthew Henry's exposition of Numbers explores the census of Israel's tribes, revealing God's faithful fulfillment of His promise to Abraham."
 group: "Old Testament"
 weight: 4
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "Genesis 34"
 linkTitle: "34"
-description: "Explore Genesis Chapter 34, a pivotal biblical narrative detailing the dishonor of Dinah and the subsequent bloody revenge orchestrated by Simeon and Levi. This commentary delves into the themes of folly in Israel, the dangers of malicious alliances, and the terrible consequences of sin and violent retribution. Discover the profound lessons on honor, covenant, and the true cost of deceit in ancient history."
+description: "Matthew Henry's Genesis 34 commentary reflects on Dinah's dishonor, her brothers' treacherous revenge against Shechem, and Jacob's family grief."
 weight: 34
 ---
 

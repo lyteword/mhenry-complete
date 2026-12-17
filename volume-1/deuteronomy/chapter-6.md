@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 6"
 linkTitle: "6"
-description: "Unlock the profound wisdom of Deuteronomy 6 with this expert SEO description. Discover the foundational principles of faith, from the oneness of God to the essential duty of loving Him with all your heart. Learn practical, biblical strategies for religious education, maintaining obedience, and securing your spiritual life against temptation to achieve true righteousness and God's blessing."
+description: "In this Deuteronomy 6 exposition, Matthew Henry unfolds the Shema's call to love God, warnings against forgetting him in plenty, and teaching children."
 weight: 6
 ---
 

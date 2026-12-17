@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 33"
 linkTitle: "33"
-description: "Discover the powerful final blessing from Moses in Deuteronomy 33. This chapter offers profound prophecies about the inheritance, divine law, and God's incredible providence over the tribes of Israel. Explore the covenant promises and understand the enduring message of hope and blessing."
+description: "Matthew Henry's exposition of Deuteronomy 33 explores Moses' final prophetic blessings upon the twelve tribes of Israel before his departure."
 weight: 33
 ---
 

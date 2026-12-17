@@ -1,7 +1,7 @@
 ---
 title: "Exodus 39"
 linkTitle: "39"
-description: "Explore Exodus 39 to witness the magnificent completion of the Tabernacle, focusing on the intricate design of the holy garments for Aaron. Discover the deeper meaning of these sacred vestments as a powerful foreshadowing of Christ's ministry and the ultimate grace of redemption. This biblical commentary illuminates how meticulous obedience transforms physical work into eternal spiritual purpose."
+description: "In Exodus 39, Matthew Henry's exposition details the crafting of the priestly garments, breastplate, and crown, completing the tabernacle work."
 weight: 39
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 3"
 linkTitle: "3"
-description: "Discover the detailed account of the conquest of Bashan and the equitable distribution of land in Deuteronomy Chapter 3. This passage highlights how God empowered Israel through Joshua, ensuring the fulfillment of divine promises and the rightful inheritance of the Promised Land. Explore the powerful themes of divine encouragement, tribal allotments, and the steadfast faith required for victory."
+description: "Deuteronomy 3 exposition by Matthew Henry covers the defeat of Og of Bashan, land allotment to the tribes, and Joshua's commissioning as Moses's successor."
 weight: 3
 ---
 

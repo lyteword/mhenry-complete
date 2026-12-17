@@ -1,7 +1,7 @@
 ---
 title: "Genesis 2"
 linkTitle: "2"
-description: "Explore the profound narrative of Genesis Chapter 2, detailing the divine creation, the perfect Garden of Eden, and the establishment of humanity. This essential commentary delves into the significance of the Tree of Life, the institution of marriage, and Adam's dominion, providing deep insight into the foundation of human existence and divine law. Discover the origins of paradise and the covenant that defines human fellowship."
+description: "Matthew Henry's exposition of Genesis 2 details the Sabbath's sanctification, Adam's placement in Eden, the forbidden tree, and Eve's marriage."
 weight: 2
 ---
 

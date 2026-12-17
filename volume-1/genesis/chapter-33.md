@@ -1,7 +1,7 @@
 ---
 title: "Genesis 33"
 linkTitle: "33"
-description: "Discover the powerful story of Genesis 33, where Jacob and Esau achieve profound reconciliation through humility and faith. Explore timeless biblical wisdom on leadership, managing family affairs, and how recognizing God's grace brings peace and true contentment in life. This commentary illuminates the path to spiritual peace and prudent living."
+description: "Genesis 33 exposition by Matthew Henry highlights God's softening of Esau's heart, the brothers' peaceful reunion, and Jacob's settlement in Canaan."
 weight: 33
 ---
 

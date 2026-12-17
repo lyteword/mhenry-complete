@@ -1,7 +1,7 @@
 ---
 title: "Numbers 32"
 linkTitle: "32"
-description: "Explore Numbers 32 to understand the pivotal request and subsequent grant of land inheritance to the tribes of Reuben and Gad. This deep commentary analyzes Moses's decision, highlighting crucial biblical themes such as covetousness, pride, and the profound moral lessons woven into Israel's journey. Discover the spiritual and historical depth of this moment in the distribution of the Promised Land."
+description: "In Numbers 32, Matthew Henry's commentary traces Reuben and Gad's request for land east of Jordan, Moses's concern, and their conditional grant."
 weight: 32
 ---
 

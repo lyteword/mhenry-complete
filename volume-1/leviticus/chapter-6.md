@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 6"
 linkTitle: "6"
-description: "Explore the profound sacrificial laws in Leviticus Chapter 6, detailing the trespass, burnt, meat, and sin offerings. Discover the deep theological lessons on atonement, repentance, and how these ancient rituals foreshadow the ultimate sacrifice of Christ. Learn how these biblical laws teach us about holiness and true devotion in Christian theology."
+description: "In Leviticus 6, Matthew Henry's exposition covers further trespass-offering laws and rites for the burnt-offering, meat-offering, and sin-offering."
 weight: 6
 ---
 

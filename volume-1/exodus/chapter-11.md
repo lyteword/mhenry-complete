@@ -1,7 +1,7 @@
 ---
 title: "Exodus 11"
 linkTitle: "11"
-description: "Discover the dramatic climax of the Exodus story in this deep dive into Exodus Chapter 11, exploring the terrifying final plague—the death of the firstborn in Egypt. This biblical commentary analyzes the divine instructions given to Moses, the immense favor shown to Israel, and Pharaoh's stubborn refusal, offering profound insights into God's power and the ultimate deliverance of His people. Uncover the significance of the Plagues of Egypt and the hardening of Pharaoh's heart."
+description: "Matthew Henry's exposition of Exodus 11 details Moses' final warning to Pharaoh regarding the death of Egypt's firstborn and Israel's favor."
 weight: 11
 ---
 

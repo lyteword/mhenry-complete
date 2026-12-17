@@ -1,7 +1,7 @@
 ---
 title: "Numbers 26"
 linkTitle: "26"
-description: "Explore Numbers 26, a deep dive into the biblical account of the numbering of the Children of Israel at Mount Sinai and the subsequent division of the land. This commentary reveals the divine principles behind tribe distribution, the significance of family lineage, and God's faithfulness in fulfilling His promises to His people. Discover how numbers and inheritance shaped the destiny of Israel."
+description: "In Numbers 26, Matthew Henry provides a commentary on the second census in Moab, the tribal and Levite registers, and preparations to divide Canaan."
 weight: 26
 ---
 

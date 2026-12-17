@@ -1,7 +1,7 @@
 ---
 title: "Numbers 25"
 linkTitle: "25"
-description: "Dive deep into Numbers Chapter 25 to explore the devastating consequences of Israel's sin, including idolatry and whoredom. Discover the dramatic story of Phinehas's zealous act that turned God's wrath away from the people. This commentary reveals profound biblical truths about divine justice and the power of righteous zeal against temptation."
+description: "Matthew Henry's exposition of Numbers 25 examines Israel's sin with Moab through Balaam's counsel, divine judgment, and the righteous zeal of Phinehas."
 weight: 25
 ---
 
