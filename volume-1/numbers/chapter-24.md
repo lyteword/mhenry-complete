@@ -1,7 +1,7 @@
 ---
 title: "Numbers 24"
 linkTitle: "24"
-description: "Uncover the powerful conclusion of Numbers 24 with this deep biblical commentary. Explore how the defeat of Balak and Balaam was achieved through the Spirit of the Lord, highlighting God's overwhelming power and His favor upon Israel. Discover Balaam's profound prophecies regarding Israel's future glory, the coming of the Messiah, and the eternal downfall of their enemies."
+description: "In his exposition of Numbers 24, Matthew Henry studies Balaam's third blessing on Israel, Balak's anger, and Balaam's final prophecies."
 weight: 24
 ---
 

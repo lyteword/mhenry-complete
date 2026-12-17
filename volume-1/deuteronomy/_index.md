@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy"
 linkTitle: "Deuteronomy"
-description: "Read Matthew Henry's Complete Commentary on Deuteronomy."
+description: "Matthew Henry's exposition of Deuteronomy examines Moses' final addresses to Israel, repeating, explaining, and enforcing God's laws before his death."
 group: "Old Testament"
 weight: 5
 listStyle: "chapters"

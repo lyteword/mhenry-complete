@@ -1,7 +1,7 @@
 ---
 title: "Ezra 8"
 linkTitle: "8"
-description: "Explore the detailed narrative of Ezra's journey to Jerusalem, focusing on the spiritual discipline, diligent stewardship of the temple treasure, and the role of divine providence. Discover how faith, prayer, and faithful service led to the successful rebuilding of God's house. This commentary provides deep insights into biblical leadership and perseverance."
+description: "In his Ezra 8 commentary, Matthew Henry recounts Ezra's solemn fast, his faithful care of the temple treasure, and God's protection en route."
 weight: 8
 ---
 

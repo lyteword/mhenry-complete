@@ -1,7 +1,7 @@
 ---
 title: "1 Kings 9"
 linkTitle: "9"
-description: "Explore 1 Kings Chapter 9 to discover God's profound answer to Solomon's prayer and the covenant that established his kingdom. This commentary delves into the wisdom behind Solomon's monumental building projects, the strategic alliances with Hiram of Tyre, and the ultimate lesson that true prosperity lies in wisdom rather than mere gold."
+description: "Matthew Henry provides commentary on 1 Kings 9, covering God's covenant warning to Solomon, his exchanges with Hiram, and his buildings and navy."
 weight: 9
 ---
 

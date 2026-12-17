@@ -1,7 +1,7 @@
 ---
 title: "Psalm 73"
 linkTitle: "73"
-description: "Explore Psalm 73, a profound reflection on the internal struggle against the temptation to envy the prosperity of the wicked. Discover how the psalmist found victory by anchoring his faith in God's unwavering goodness and trusting in divine guidance. Learn how to maintain a clean heart and find lasting spiritual strength amidst worldly trials."
+description: "Matthew Henry's exposition of Psalm 73 explores Asaph's struggle with wicked prosperity, their sudden ruin, and devout confidence in God's goodness."
 weight: 73
 ---
 

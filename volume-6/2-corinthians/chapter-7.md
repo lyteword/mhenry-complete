@@ -1,7 +1,7 @@
 ---
 title: "2 Corinthians 7"
 linkTitle: "7"
-description: "Discover the profound teachings of 2 Corinthians 7 on progressive holiness, urging believers to pursue sanctification in the fear of God. Learn how godly sorrow leads to true repentance and the fruits of a transformed life, alongside powerful encouragement for faithful ministers of the gospel. This chapter offers deep insight into spiritual cleansing and the comfort found in genuine faith and lasting commitment."
+description: "In this commentary on 2 Corinthians 7, Matthew Henry examines calls to holiness, Paul's comfort from Titus, and joy over Corinthian repentance."
 weight: 7
 ---
 

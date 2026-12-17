@@ -1,7 +1,7 @@
 ---
 title: "Galatians 6"
 linkTitle: "6"
-description: "Dive into Galatians Chapter 6 to master essential Christian conduct, focusing on compassionate fellowship, bearing one another's burdens, and the power of self-examination. This guide explores the spiritual law of sowing and reaping, urging believers to find true glory in the Cross of Christ and embrace the life of a new creation."
+description: "In his exposition of Galatians 6, Matthew Henry highlights gentle restoration, Christian beneficence, false teachers, and the cross of Christ."
 weight: 6
 ---
 

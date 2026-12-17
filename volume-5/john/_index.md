@@ -1,7 +1,7 @@
 ---
 title: "John"
 linkTitle: "John"
-description: "Read Matthew Henry's Complete Commentary on John."
+description: "Matthew Henry's exposition on John introduces the beloved apostle's Gospel, defending Christ's divinity and bearing witness to his glory and passion."
 group: "New Testament"
 weight: 43
 listStyle: "chapters"

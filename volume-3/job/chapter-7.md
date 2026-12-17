@@ -1,7 +1,7 @@
 ---
 title: "Job 7"
 linkTitle: "7"
-description: "Explore Job Chapter 7 to delve into the profound despair of Job as he confronts his calamities and questions the meaning of life. This commentary analyzes Job's intense desire for death, the swift passage of time, and his urgent plea for God's mercy and forgiveness. Discover deep theological insights into human frailty and the ultimate hope found in divine pardon amidst suffering."
+description: "Matthew Henry's exposition of Job 7 traces Job's restless anguish, his appeal to God over life's brevity, and his plea for pardon and relief."
 weight: 7
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Matthew 25"
 linkTitle: "25"
-description: "Prepare for Christ's second coming with the profound lessons of Matthew 25, featuring the timeless parables of the Ten Virgins and the Talents. Discover the critical importance of spiritual readiness, faithful stewardship of your gifts, and diligent watchfulness required to be found in the joy of the Lord. Learn how to live a life of true faith and accountability in the days leading up to the end of the world."
+description: "Matthew Henry's exposition of Matthew 25 urges readiness for Christ's return through the ten virgins, the talents, and the final judgment of all nations."
 weight: 25
 ---
 

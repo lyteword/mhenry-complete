@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 22"
 linkTitle: "22"
-description: "Explore the dramatic events of 2 Chronicles 22, detailing the downfall of the House of Ahab through the reign of Ahaziah and the usurpation by Athaliah. This in-depth biblical commentary explores themes of divine judgment, wicked counsel, and the ultimate triumph of God's anointed. Read our expert analysis to understand the history and theological significance of this pivotal chapter."
+description: "Matthew Henry offers commentary on 2 Chronicles 22, detailing Ahaziah's alliance with Ahab's house, his death by Jehu, and Athaliah's usurpation."
 weight: 22
 ---
 

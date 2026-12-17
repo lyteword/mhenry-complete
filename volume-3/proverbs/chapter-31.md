@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 31"
 linkTitle: "31"
-description: "Discover the timeless wisdom of Proverbs 31, which unveils the profound characteristics of the virtuous woman. Learn how piety, diligence, and wisdom build a strong family and lead to lasting honor and joy. This essential commentary offers guidance for men and women on achieving true success and a life guided by God's principles."
+description: "In this Proverbs 31 exposition, Matthew Henry examines a mother's counsel to King Lemuel on royal duty and the portrait of a virtuous woman."
 weight: 31
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "1 Peter 3"
 linkTitle: "3"
-description: "Discover the profound guidance of 1 Peter 3, an essential guide for Christians on navigating complex relationships, including the duties within marriage and how to treat enemies with blessing. This powerful commentary explores the importance of a good conscience, unwavering patience, and following the example of Christ to achieve lasting peace and spiritual victory."
+description: "In 1 Peter 3, Matthew Henry's exposition details marital duties, returning blessing for evil, and Christ's sufferings alongside Noah's ark."
 weight: 3
 ---
 

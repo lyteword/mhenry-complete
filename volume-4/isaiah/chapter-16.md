@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 16"
 linkTitle: "16"
-description: "Discover the profound message of Isaiah 16, a detailed biblical commentary on the fate of the nation of Moab. Explore the prophet's urgent call for repentance, the devastating prophecies of destruction, and the sobering lesson about the dangers of pride. Learn how divine judgment and mercy shape history and the ultimate triumph of God's word."
+description: "Matthew Henry provides a reverent exposition of Isaiah 16, where Moab is urged to show mercy to God's people yet faces swift ruin for pride."
 weight: 16
 ---
 

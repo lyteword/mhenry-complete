@@ -1,7 +1,7 @@
 ---
 title: "Revelation 2"
 linkTitle: "2"
-description: "Discover the profound teachings of Revelation Chapter 2, offering essential guidance on Christian perseverance and spiritual warfare. This commentary explores how to overcome temptation, embrace repentance, and claim the promised rewards of eternal life through unwavering faith. Learn how Christ's authority empowers believers to triumph over spiritual enemies and receive a crown of life."
+description: "Revelation 2 commentary by Matthew Henry examines Christ's messages to the churches of Ephesus, Smyrna, Pergamos, and Thyatira through their angels."
 weight: 2
 ---
 

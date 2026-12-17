@@ -1,7 +1,7 @@
 ---
 title: "Exodus 15"
 linkTitle: "15"
-description: "Discover the triumphant song of the Israelites in Exodus 15, celebrating their miraculous deliverance from Egypt and the mighty power of the LORD. This chapter explores themes of divine strength, God's unfailing mercy through the bitter waters of Marah, and the promise of eternal reign. Read the complete commentary to understand how faith transforms trials into everlasting praise."
+description: "In Exodus 15, Matthew Henry's commentary examines Israel's triumphant song of praise after the Red Sea, the bitter waters of Marah, and rest at Elim."
 weight: 15
 ---
 

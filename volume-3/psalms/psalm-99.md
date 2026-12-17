@@ -1,7 +1,7 @@
 ---
 title: "Psalm 99"
 linkTitle: "99"
-description: "Still we are celebrating the glories of the kingdom of God among men, and are called upon to praise him, as in the foregoing psalms; but those psalms looked forward to the times of..."
+description: "Matthew Henry expounds God's dominion in this Psalm 99 commentary, showing how Old Testament ordinances revealed divine justice, mercy, and majesty."
 weight: 99
 ---
 

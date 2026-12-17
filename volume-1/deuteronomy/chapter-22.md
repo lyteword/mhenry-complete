@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 22"
 linkTitle: "22"
-description: "Explore the profound moral and civil laws of Deuteronomy Chapter 22, detailing ancient precepts for fostering neighborly kindness, maintaining social order, and safeguarding personal chastity. This comprehensive commentary delves into rules concerning animal welfare, appropriate conduct between sexes, and strict penalties for immorality to reveal the deep wisdom behind these foundational texts. Discover how these laws establish a framework for equity, safety, and the preservation of community virtue."
+description: "Matthew Henry's exposition of Deuteronomy 22 treats laws of neighborly kindness, avoiding unnatural mixtures, and preserving chastity and purity."
 weight: 22
 ---
 

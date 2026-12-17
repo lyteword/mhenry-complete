@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 20"
 linkTitle: "20"
-description: "Uncover the profound story of unwavering loyalty and covenant in 1 Samuel 20, where David faces deadly peril and relies entirely on the steadfast friendship of Jonathan. This biblical commentary explores the deep bond between David and Jonathan, revealing the nature of true friendship, divine promises, and the enduring power of a sacred covenant against the backdrop of political strife. Dive into this compelling narrative to explore themes of loyalty, trust, and enduring brotherhood."
+description: "This 1 Samuel 20 exposition by Matthew Henry reflects on David's distress, Jonathan's renewed covenant, and the painful warning of Saul's hatred."
 weight: 20
 ---
 

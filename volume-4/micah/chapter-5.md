@@ -1,7 +1,7 @@
 ---
 title: "Micah 5"
 linkTitle: "5"
-description: "Discover a deep dive into Micah chapter 5, exploring the prophecy of the Messiah's birth in Bethlehem and his ultimate reign over Israel. This commentary reveals the divine plan for the remnant of Jacob, detailing God's protection against enemies and the destruction of idolatry. Uncover the profound theological meaning behind these ancient promises to understand Christ's triumph."
+description: "Micah 5 commentary by Matthew Henry examines Israel's coming distress, the predicted birth of the Messiah, and his victory over the church's foes."
 weight: 5
 ---
 

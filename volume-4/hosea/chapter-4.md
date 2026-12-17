@@ -1,7 +1,7 @@
 ---
 title: "Hosea 4"
 linkTitle: "4"
-description: "Explore the profound theological depth of Hosea 4. This commentary analyzes the devastating national sins of Israel—including widespread idolatry, spiritual corruption, and the rejection of God's knowledge—detailing the catastrophic judgments awaiting the people. Essential reading for understanding prophecy, sin, and the urgent call to repentance."
+description: "In Hosea 4, Matthew Henry's commentary outlines God's indictment of Israel's profaneness, corrupt priests, and ignorance, with a warning to Judah."
 weight: 4
 ---
 

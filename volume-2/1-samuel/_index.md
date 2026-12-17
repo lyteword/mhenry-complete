@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel"
 linkTitle: "1 Samuel"
-description: "Read Matthew Henry's Complete Commentary on 1 Samuel."
+description: "Matthew Henry's commentary on 1 Samuel chronicles Samuel's birth, life, and ministry alongside the anointing and reigns of Saul and David."
 group: "Old Testament"
 weight: 9
 listStyle: "chapters"

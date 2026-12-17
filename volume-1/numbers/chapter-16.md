@@ -1,7 +1,7 @@
 ---
 title: "Numbers 16"
 linkTitle: "16"
-description: "Dive deep into Numbers Chapter 16 to explore the dramatic rebellion led by Korah, Dathan, and Abiram against Moses and Aaron over the priesthood. This commentary analyzes the intense conflict, Moses's humble response, and the profound divine judgment that serves as a powerful lesson on the dangers of pride and challenging God's established authority. Discover the biblical narrative detailing how God's power intervenes, offering enduring insights into obedience and divine justice."
+description: "Matthew Henry's commentary on Numbers 16 examines the rebellion of Korah, Dathan, and Abiram against Moses and Aaron's divinely ordained roles."
 weight: 16
 ---
 

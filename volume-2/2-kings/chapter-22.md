@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 22"
 linkTitle: "22"
-description: "Explore 2 Kings Chapter 22 to understand the epic biblical narrative of King Josiah's reign and the transformative religious reformation sparked by finding the Book of the Law. This passage powerfully illustrates the intersection of divine judgment, profound repentance, and the ultimate assurance of God's mercy through scripture. Discover the enduring power of the Bible in guiding faith and action."
+description: "2 Kings 22 commentary by Matthew Henry follows young Josiah's temple repairs, the rediscovered Book of the Law, and Huldah's solemn prophecy."
 weight: 22
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Revelation 16"
 linkTitle: "16"
-description: "Explore Revelation Chapter 16, which details the terrifying pouring of the seven vials filled with the wrath of God upon the antichristian empire. Discover the sequence of divine judgments, from the sea turning to blood to the final destruction of Babylon. Understand the prophecy regarding God's ultimate victory and the downfall of the wicked world."
+description: "In Revelation 16, Matthew Henry's commentary traces the pouring out of the seven vials upon earth, sea, rivers, and the seat of the beast."
 weight: 16
 ---
 

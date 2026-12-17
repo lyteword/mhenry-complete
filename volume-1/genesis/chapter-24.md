@@ -1,7 +1,7 @@
 ---
 title: "Genesis 24"
 linkTitle: "24"
-description: "Discover the powerful biblical narrative of Genesis 24, detailing how divine providence guided Abraham's servant to secure a blessed marriage between Isaac and Rebekah. This chapter highlights the importance of faithful service, prayer, and trusting in God's plan for success in life's greatest unions. Explore the timeless lessons on faith, humility, and the power of God's guidance in navigating life's journey."
+description: "This Genesis 24 commentary by Matthew Henry follows Abraham's servant's errand, Rebekah's departure, and Isaac's marriage preserving the covenant."
 weight: 24
 ---
 

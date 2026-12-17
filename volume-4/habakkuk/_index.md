@@ -1,7 +1,7 @@
 ---
 title: "Habakkuk"
 linkTitle: "Habakkuk"
-description: "Read Matthew Henry's Complete Commentary on Habakkuk."
+description: "Matthew Henry's exposition of Habakkuk examines the prophet's ministry amid Judah's wickedness, foretelling impending judgment by the Chaldean invaders."
 group: "Old Testament"
 weight: 35
 listStyle: "chapters"

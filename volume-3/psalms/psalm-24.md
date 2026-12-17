@@ -1,7 +1,7 @@
 ---
 title: "Psalm 24"
 linkTitle: "24"
-description: "Explore Psalm 24, a profound meditation on God's absolute sovereignty over creation and the path to His Kingdom. Discover the biblical call to purity—clean hands and a pure heart—and learn how to seek the face of God to receive His blessing. This commentary reveals how Christ, the King of Glory, offers the ultimate entrance into His eternal reign."
+description: "Matthew Henry examines Psalm 24 in this commentary, presenting Christ as King of Glory, the ark's ascent, and the marks of true believers."
 weight: 24
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Ruth 4"
 linkTitle: "4"
-description: "Dive into the detailed Bible commentary on Ruth chapter 4, uncovering the profound themes of redemption, justice, and lineage. Learn how Boaz's act of kindness and Ruth's virtue established the crucial connection to King David and the Messiah. Essential reading for understanding biblical history and grace."
+description: "Matthew Henry's commentary on Ruth 4 traces Boaz's redemption and marriage to Ruth, Naomi's joy in Obed, and the royal lineage of David."
 weight: 4
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "1 Kings"
 linkTitle: "1 Kings"
-description: "Read Matthew Henry's Complete Commentary on 1 Kings."
+description: "Matthew Henry's exposition of 1 Kings surveys the reigns of Judah and Israel, highlighting God's sovereign kingdom above all earthly rulers."
 group: "Old Testament"
 weight: 11
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "Jonah 4"
 linkTitle: "4"
-description: "Dive deep into the rich theological meaning of Jonah Chapter 4. This expert commentary dissects Jonah's struggle with anger and his questioning of God's mercy, offering powerful insights into divine compassion, repentance, and the true value of eternal souls. Discover how God justifies His grace and teach readers to replace human discontent with humble awe."
+description: "An exposition of Jonah 4 by Matthew Henry addressing the prophet's sinful anger over Nineveh's sparing, the withered gourd, and God's gentle rebuke."
 weight: 4
 ---
 

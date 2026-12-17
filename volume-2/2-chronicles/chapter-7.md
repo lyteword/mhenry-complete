@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 7"
 linkTitle: "7"
-description: "Discover the profound answer to Solomon's prayer in 2 Chronicles Chapter 7, exploring God's gracious acceptance through the fire from heaven and the resulting national blessing. This commentary delves into the critical themes of divine acceptance, the power of sincere repentance, and the covenant promises God makes regarding national healing and lasting reign. Learn how obedience and turning from wicked ways lead to profound spiritual and earthly prosperity."
+description: "Matthew Henry's exposition of 2 Chronicles 7 details fire consuming the sacrifices, the joyful feast, and God's covenant promises to Solomon."
 weight: 7
 ---
 

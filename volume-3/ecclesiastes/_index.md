@@ -1,7 +1,7 @@
 ---
 title: "Ecclesiastes"
 linkTitle: "Ecclesiastes"
-description: "Read Matthew Henry's Complete Commentary on Ecclesiastes."
+description: "Matthew Henry's exposition of Ecclesiastes explores Solomon's inspired wisdom, spoken in his old age after returning to God in true repentance."
 group: "Old Testament"
 weight: 21
 listStyle: "chapters"

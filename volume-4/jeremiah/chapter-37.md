@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 37"
 linkTitle: "37"
-description: "Explore Jeremiah Chapter 37 to understand the dire warnings about the destruction of Jerusalem by the Chaldeans under King Zedekiah. This detailed commentary delves into the themes of divine judgment, prophetic faithfulness, and the surprising favor God showed Jeremiah even in prison. Discover the full biblical context of this pivotal moment in Israel's history."
+description: "Matthew Henry's exposition of Jeremiah 37 traces Zedekiah's request for prayer, false hopes of relief, and Jeremiah's unjust imprisonment."
 weight: 37
 ---
 

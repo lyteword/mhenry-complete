@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 14"
 linkTitle: "14"
-description: "Explore Ezekiel 14 to understand the severe consequences of spiritual idolatry and hypocrisy in ancient Israel. This detailed commentary delves into God's just judgments, the peril of sin, and the powerful message of hope found in the preservation of a faithful remnant. Discover deep insights into repentance and God's unwavering mercy in this profound biblical study."
+description: "Ezekiel 14 commentary by Matthew Henry examines God's rebuke of idolatrous elders and why even Noah, Daniel, and Job could not avert judgment."
 weight: 14
 ---
 

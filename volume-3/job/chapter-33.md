@@ -1,7 +1,7 @@
 ---
 title: "Job 33"
 linkTitle: "33"
-description: "Explore the profound teachings of Elihu in Job chapter 33, revealing the deep mysteries of God's sovereign providence. This commentary explores how divine affliction serves as a means to humble pride, guide repentance, and ultimately bring the soul back from the pit to everlasting righteousness. Discover the wisdom behind suffering and the path to true spiritual restoration."
+description: "In this Job 33 exposition, Matthew Henry follows Elihu as he addresses Job directly, inviting a fair hearing and pleading on God's behalf."
 weight: 33
 ---
 

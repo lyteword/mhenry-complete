@@ -1,7 +1,7 @@
 ---
 title: "Ezra"
 linkTitle: "Ezra"
-description: "Read Matthew Henry's Complete Commentary on Ezra."
+description: "Matthew Henry's exposition of Ezra traces the Jews' return from Babylon, fulfilling Jeremiah's prophecy and foreshadowing gospel deliverance."
 group: "Old Testament"
 weight: 15
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 8"
 linkTitle: "8"
-description: "Unlock the profound truths of Proverbs 8 with this detailed commentary, exploring how Divine Wisdom—embodied in Christ—is the ultimate guide to a righteous life. Discover why wisdom surpasses all earthly treasures and learn how to heed God's counsel to find lasting happiness and eternal favor. Dive deep into the scriptures to gain invaluable spiritual understanding and navigate life's path with clarity and purpose."
+description: "Matthew Henry's exposition of Proverbs 8 presents Wisdom's gracious call both as divine revelation in Scripture and as Christ, the eternal Word."
 weight: 8
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "2 Peter"
 linkTitle: "2 Peter"
-description: "Read Matthew Henry's Complete Commentary on 2 Peter."
+description: "Matthew Henry's commentary on 2 Peter affirms Simon Peter's authorship and his earnest reminder to keep God's essential truths in remembrance."
 group: "New Testament"
 weight: 61
 listStyle: "chapters"

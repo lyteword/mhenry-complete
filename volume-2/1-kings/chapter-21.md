@@ -1,7 +1,7 @@
 ---
 title: "1 Kings 21"
 linkTitle: "21"
-description: "Uncover the deep theological lessons of 1 Kings 21. This commentary examines King Ahab's sinful greed, the tragic fate of Naboth, and the devastating consequences of injustice and idolatry. Learn profound warnings about covetousness, divine judgment, and the path to true repentance in this detailed biblical study."
+description: "Matthew Henry's 1 Kings 21 commentary examines Ahab's coveting Naboth's vineyard, Jezebel's murderous plot, Elijah's rebuke, and Ahab's reprieve."
 weight: 21
 ---
 

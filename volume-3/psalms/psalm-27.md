@@ -1,7 +1,7 @@
 ---
 title: "Psalm 27"
 linkTitle: "27"
-description: "Discover the profound message of Psalm 27, an anthem of steadfast faith and unwavering courage. This scripture inspires believers to find strength in God's light, trust in His protection during times of trouble, and eagerly anticipate the glory of His presence. Learn how to cultivate deep confidence and hope by dwelling in God's house and waiting upon the Lord."
+description: "Psalm 27 commentary by Matthew Henry portrays steadfast courage in distress, fervent prayer, and unwavering confidence in divine goodness."
 weight: 27
 ---
 

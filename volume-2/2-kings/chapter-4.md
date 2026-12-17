@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 4"
 linkTitle: "4"
-description: "Discover the powerful miracles of Elisha in 2 Kings 4, featuring acts of profound charity like multiplying oil for a widow and the miraculous raising of a dead son. This chapter illuminates the incredible power of divine providence, teaching believers how to use their resources wisely and trust in God's goodness during times of need. Explore deep theological lessons on faith, hospitality, and abundant provision."
+description: "Read Matthew Henry's exposition of 2 Kings 4 on Elisha's miracles, from multiplying the widow's oil to raising the Shunammite woman's son."
 weight: 4
 ---
 

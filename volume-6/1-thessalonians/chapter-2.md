@@ -1,7 +1,7 @@
 ---
 title: "1 Thessalonians 2"
 linkTitle: "2"
-description: "Discover the profound lessons from 1 Thessalonians Chapter 2 detailing the apostle Paul's sincere and effective Christian ministry. Explore how true spiritual leadership is characterized by unwavering faithfulness, gentle conduct, and preaching the pure, truthful word of God. Learn the principles of ministry that prioritize pleasing God over men, ensuring your service is impactful and worthy of glory."
+description: "1 Thessalonians 2 commentary by Matthew Henry examines Paul's sincere preaching, his blameless conduct, the ministry's fruit, and his longing to visit."
 weight: 2
 ---
 

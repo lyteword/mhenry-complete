@@ -1,7 +1,7 @@
 ---
 title: "Amos 8"
 linkTitle: "8"
-description: "Dive deep into Amos chapter 8 to understand the prophetic warnings about sin, oppression, and spiritual drought. This commentary reveals God's severe judgment—from the famine of the Word of the Lord to national desolation—offering vital insights into justice and the urgent need for repentance."
+description: "In this Amos 8 commentary, Matthew Henry explores the vision of summer fruit, judgment on greedy oppressors, and a threatened famine of God's word."
 weight: 8
 ---
 

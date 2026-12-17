@@ -1,7 +1,7 @@
 ---
 title: "Romans 4"
 linkTitle: "4"
-description: "Discover the profound gospel truth of justification by faith in Romans 4. This chapter uses the exemplary life of Abraham to prove that salvation is achieved through God's grace, not by human works. Learn how Christian faith, anchored in the resurrection of Christ, secures our righteousness and eternal salvation."
+description: "In his exposition of Romans 4, Matthew Henry traces Paul's appeal to Abraham's example to confirm justification by faith apart from works of the law."
 weight: 4
 ---
 

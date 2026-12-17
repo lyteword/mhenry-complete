@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 25"
 linkTitle: "25"
-description: "Discover the divine organization of temple worship in 1 Chronicles 25. This commentary explores how David structured the Levites as singers and musicians, detailing the methods of selection by lot and the profound spiritual significance of praise and musical service. Uncover the theological principles behind God's order, the role of music in worship, and the importance of training for spiritual edification."
+description: "In 1 Chronicles 25, Matthew Henry's commentary covers the appointment of Asaph, Heman, and Jeduthun's families by lot as temple musicians."
 weight: 25
 ---
 

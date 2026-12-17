@@ -1,7 +1,7 @@
 ---
 title: "Psalm 57"
 linkTitle: "57"
-description: "Discover Psalm 57, a profound guide on finding refuge and strength when facing deep affliction and temptation. This powerful psalm teaches us how to anchor our soul in God's unwavering mercy and truth, transforming our cries of distress into fervent praise and thanksgiving. Find deep encouragement and spiritual assurance in this scripture for hope, deliverance, and unwavering faith."
+description: "Psalm 57 commentary by Matthew Henry follows David from urgent prayer in affliction to triumphant praise, guiding believers in worship and trust."
 weight: 57
 ---
 

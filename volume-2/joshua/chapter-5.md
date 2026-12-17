@@ -1,7 +1,7 @@
 ---
 title: "Joshua 5"
 linkTitle: "5"
-description: "Discover the profound spiritual significance of Joshua Chapter 5, detailing how Israel's miraculous crossing of the Jordan was followed by the renewal of the covenant through circumcision and the celebration of the Passover. Explore the powerful themes of divine encouragement, the appearance of the Captain of the Lord's Host, and how God guided the Israelites into the conquest of Canaan. This commentary reveals the deep theological meaning behind these pivotal moments of faith, covenant, and divine providence."
+description: "Matthew Henry offers an exposition of Joshua 5, covering the renewed circumcision, the Passover, the ceasing of manna, and the heavenly captain."
 weight: 5
 ---
 

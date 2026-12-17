@@ -1,7 +1,7 @@
 ---
 title: "Psalm 9"
 linkTitle: "9"
-description: "Discover the powerful message of Psalm 9, where David praises God for victorious deliverance and assures believers of His unwavering justice. This psalm serves as a profound source of hope, reminding us that God is the refuge for the oppressed and will execute perfect judgment against all wickedness, bringing ultimate triumph and lasting comfort. Read this inspiring text to find assurance in God's eternal sovereignty."
+description: "In this Psalm 9 exposition, Matthew Henry highlights David's thanksgiving for victory, God's righteous judgment, and the sure ruin of the wicked."
 weight: 9
 ---
 

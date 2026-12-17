@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 1"
 linkTitle: "1"
-description: "Explore Deuteronomy Chapter 1, featuring Moses's powerful farewell sermon that recounts the journey from the wilderness to the promised land of Canaan. This in-depth commentary explores the critical lessons of faith, the dangers of unbelief, and the divine call for obedience, offering profound insights into God's covenant promises and the true meaning of spiritual perseverance."
+description: "Matthew Henry's commentary on Deuteronomy 1 examines Moses's farewell sermon, the appointment of judges, and Israel's rebellion at Kadesh."
 weight: 1
 ---
 

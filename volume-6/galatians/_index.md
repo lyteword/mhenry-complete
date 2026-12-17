@@ -1,7 +1,7 @@
 ---
 title: "Galatians"
 linkTitle: "Galatians"
-description: "Read Matthew Henry's Complete Commentary on Galatians."
+description: "Matthew Henry's exposition on Galatians examines Paul's defense of the gospel to Galatian churches against false teachers promoting legalism."
 group: "New Testament"
 weight: 48
 listStyle: "chapters"

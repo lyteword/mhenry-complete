@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 13"
 linkTitle: "13"
-description: "Discover the essential duties of Christian living in Hebrews 13, focusing on cultivating brotherly love, practicing hospitality, and achieving true contentment. Learn how to honor your ministers and understand that Christ is the true altar, empowering you to live a life of faith, charity, and unwavering hope."
+description: "Matthew Henry's commentary on Hebrews 13 commends brotherly love and practical duties as fruits of faith before closing with prayer and benediction."
 weight: 13
 ---
 

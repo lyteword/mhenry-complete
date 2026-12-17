@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 22"
 linkTitle: "22"
-description: "Explore 1 Samuel 22 to witness David's journey from refuge in the cave of Adullam to the tragic persecution of the priests of Nob by Saul. This commentary delves into profound themes of unwavering faith, loyalty, and the devastating consequences of political jealousy and false accusation. Discover how David seeks divine protection amidst turmoil and finds solace in the steadfast companionship of those who stand by him."
+description: "Matthew Henry's exposition of 1 Samuel 22 covers David at the cave of Adullam, Saul's slaughter of the priests at Nob, and Abiathar's escape."
 weight: 22
 ---
 

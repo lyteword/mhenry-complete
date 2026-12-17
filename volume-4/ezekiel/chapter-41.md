@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 41"
 linkTitle: "41"
-description: "Explore the detailed architectural vision of the Temple in Ezekiel Chapter 41 through this in-depth commentary. Discover the profound connection between ancient temple dimensions and the spiritual truths of the New Testament, revealing the symbolism of cherubim and the true meaning of the \"living temple.\" This analysis unlocks deeper theological insights into biblical prophecy and sacred architecture."
+description: "Ezekiel 41 commentary by Matthew Henry surveys the temple's inner dimensions, side-chambers, and the most holy place within the vision."
 weight: 41
 ---
 

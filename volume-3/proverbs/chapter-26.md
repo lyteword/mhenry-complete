@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 26"
 linkTitle: "26"
-description: "Unlock the wisdom of Proverbs 26 and master the art of dealing with fools, recognizing the dangers of slothfulness, and avoiding destructive strife and deceit. Learn how to safeguard your reputation against slander and self-conceit, ensuring your words build up rather than tear down."
+description: "Matthew Henry offers a commentary on Proverbs 26, addressing the folly of honoring fools, the disgrace of sloth, and the dangers of strife."
 weight: 26
 ---
 

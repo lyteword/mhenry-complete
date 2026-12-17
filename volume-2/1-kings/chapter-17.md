@@ -1,7 +1,7 @@
 ---
 title: "1 Kings 17"
 linkTitle: "17"
-description: "Discover the profound story of the prophet Elijah in 1 Kings 17, a testament to God's miraculous power and unwavering faithfulness. Explore how divine provision, through the ravens and the compassion of the widow of Zarephath, sustained Elijah during a devastating famine, culminating in a breathtaking miracle that proves God is present in our darkest times. This powerful biblical narrative is a deep dive into themes of faith, obedience, and trusting in God's provision amidst hardship."
+description: "Matthew Henry's exposition of 1 Kings 17 introduces Elijah's bold ministry, his provision by ravens, and the widow of Zarephath's raised son."
 weight: 17
 ---
 

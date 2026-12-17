@@ -1,7 +1,7 @@
 ---
 title: "2 Thessalonians 3"
 linkTitle: "3"
-description: "Discover the profound teachings of 2 Thessalonians 3, focusing on the vital importance of intercessory prayer for the gospel's success and the safety of ministers. This chapter powerfully encourages believers to anchor their hope in God's unwavering faithfulness while providing practical commands against idleness and disorderly conduct. Learn how to cultivate Christian patience, trust God's grace, and live diligently to honor Christ."
+description: "2 Thessalonians 3 commentary by Matthew Henry covers Paul's request for prayer, counsel against disorderly living, and his closing benediction."
 weight: 3
 ---
 

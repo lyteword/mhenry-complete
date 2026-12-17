@@ -1,7 +1,7 @@
 ---
 title: "Job 14"
 linkTitle: "14"
-description: "Explore the profound themes of Job Chapter 14, delving into the fragility and brevity of human life. This commentary explores the reality of mortality, the struggles of earthly existence, and the ultimate hope found in eternal life and resurrection. A deep dive into biblical wisdom on life, death, and sin for deep spiritual reflection."
+description: "Matthew Henry's exposition of Job 14 examines Job's lament over human frailty, the brevity of mortal life, and his plea to God facing death."
 weight: 14
 ---
 

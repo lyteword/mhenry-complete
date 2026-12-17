@@ -1,7 +1,7 @@
 ---
 title: "Judges 8"
 linkTitle: "8"
-description: "Dive deep into Judges Chapter 8 with this expert commentary on Gideon's victory, his remarkable humility, and the challenging aftermath of war. Explore profound lessons on leadership, the dangers of pride, and the severe consequences of ingratitude as Israel turns away from God. Discover the timeless truths about justice, spiritual discipline, and legacy that shape the narrative of Judges."
+description: "Matthew Henry's commentary on Judges 8 follows Gideon's pursuit of Midian, his refusal of the crown, and the snare of his ephod in Israel."
 weight: 8
 ---
 

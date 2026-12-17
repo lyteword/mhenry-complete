@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 31"
 linkTitle: "31"
-description: "Discover the powerful prophecy in Ezekiel 31, which contrasts the immense pride of Pharaoh with the dramatic downfall of the mighty King of Assyria. This chapter serves as a stark divine warning about the dangers of arrogance and unchecked power, detailing how self-reliance leads to ruin. Read this commentary to gain profound biblical insight on humility, divine justice, and the ultimate fate of the proud."
+description: "In this Ezekiel 31 commentary, Matthew Henry examines how Assyria's rise and fall serve as a solemn warning to proud Pharaoh and Egypt."
 weight: 31
 ---
 

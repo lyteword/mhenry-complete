@@ -1,7 +1,7 @@
 ---
 title: "Jude"
 linkTitle: "Jude"
-description: "Read Matthew Henry's Complete Commentary on Jude."
+description: "Matthew Henry's commentary on Jude examines this general epistle warning against deceivers and urging devotion to truth, holiness, and love."
 group: "New Testament"
 weight: 65
 listStyle: "chapters"

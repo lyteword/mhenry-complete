@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 18"
 linkTitle: "18"
-description: "Explore 2 Kings 18 through this detailed commentary on King Hezekiah's courageous religious reforms against idolatry and his unwavering faith. This essential biblical study highlights how true reliance on the Lord guided Judah through the perilous Assyrian invasion and the challenge of false confidence."
+description: "Matthew Henry's commentary on 2 Kings 18 highlights Hezekiah's godly reforms, Sennacherib's invasion of Judah, and Rabshakeh's blasphemies."
 weight: 18
 ---
 

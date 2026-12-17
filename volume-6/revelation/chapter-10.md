@@ -1,7 +1,7 @@
 ---
 title: "Revelation 10"
 linkTitle: "10"
-description: "Uncover the profound truths of Revelation Chapter 10 with this in-depth analysis. Explore the vision of the mighty angel, the mystery of the seven thunders, and the solemn oath that signals the completion of God's plan. Learn the Apostle's mandate to take the prophetic message, digest it, and deliver this powerful divine message to the world."
+description: "Matthew Henry offers an exposition of Revelation 10, describing the glorious angel with an open little book, the seven thunders, and a solemn oath."
 weight: 10
 ---
 

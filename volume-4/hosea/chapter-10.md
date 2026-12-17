@@ -1,7 +1,7 @@
 ---
 title: "Hosea 10"
 linkTitle: "10"
-description: "Discover the severe warnings in Hosea Chapter 10 about Israel's gross corruption in worship and civil governance. This deep commentary explores the consequences of idolatry, broken covenants, and the inevitable judgment, urging readers to repent and seek God's righteousness before utter destruction."
+description: "Hosea 10 commentary by Matthew Henry covers Israel's corrupt worship and civil government, the ruin of their altars, and urgent calls to reform."
 weight: 10
 ---
 

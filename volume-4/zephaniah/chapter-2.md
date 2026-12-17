@@ -1,7 +1,7 @@
 ---
 title: "Zephaniah 2"
 linkTitle: "2"
-description: "Discover the urgent call for national repentance in Zephaniah 2, as the prophet warns the nation of Israel to seek righteousness and meekness to avert the terrifying judgment of the Day of the Lord. This powerful commentary explores the impending doom predicted for neighboring nations like the Philistines and Assyrians, offering deep theological insights into divine sovereignty and the ultimate hope of being hidden in God's protection. Read the complete commentary to understand the critical message of turning back to God before it is too late."
+description: "Matthew Henry's commentary on Zephaniah 2 urges the Jews to repent before judgment falls and denounces Philistia, Moab, Ammon, and Assyria."
 weight: 2
 ---
 

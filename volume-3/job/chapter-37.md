@@ -1,7 +1,7 @@
 ---
 title: "Job 37"
 linkTitle: "37"
-description: "Dive deep into the Job 37 commentary to understand the terrifying majesty of God revealed in the storms and weather. This study explores divine providence, challenging you to contemplate God's omniscient power and recognize our place as humble servants."
+description: "Matthew Henry's Job 37 exposition traces Elihu's praise of God's power in thunder, snow, and wind, urging Job to bow before divine Providence."
 weight: 37
 ---
 

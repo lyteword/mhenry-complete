@@ -1,7 +1,7 @@
 ---
 title: "Mark"
 linkTitle: "Mark"
-description: "Read Matthew Henry's Complete Commentary on Mark."
+description: "Matthew Henry's exposition on Mark introduces the second evangelist, John Mark, whose Gospel bears faithful witness to Christ's doctrine and miracles."
 group: "New Testament"
 weight: 41
 listStyle: "chapters"

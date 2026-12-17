@@ -1,7 +1,7 @@
 ---
 title: "Psalm 21"
 linkTitle: "21"
-description: "Explore Psalm 21, a powerful reflection on thanksgiving for God's blessings and the king's triumph. This commentary reveals profound themes of trusting in God's strength and finding ultimate hope in the victory of the Messiah over all enemies. Discover deep encouragement and spiritual assurance in this inspiring passage about God's mercy and power."
+description: "In this Psalm 21 exposition, Matthew Henry traces Israel's thanksgiving for royal victories and points to Messiah the Prince's glorious reign."
 weight: 21
 ---
 

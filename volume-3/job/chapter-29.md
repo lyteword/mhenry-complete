@@ -1,7 +1,7 @@
 ---
 title: "Job 29"
 linkTitle: "29"
-description: "Discover the profound lessons of Job Chapter 29 in this in-depth commentary, exploring the stark contrast between earthly prosperity and enduring spiritual comfort. This study reveals how Job found true value not in wealth, but in unwavering integrity, compassionate service to the poor, and deep communion with God's divine favour. Learn powerful truths about faith, justice, and finding hope amidst adversity that can transform your perspective on life's greatest challenges."
+description: "Matthew Henry's commentary on Job 29 recounts Job's poignant reflection on his former honor, peace, and prosperity before adversity struck."
 weight: 29
 ---
 

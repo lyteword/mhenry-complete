@@ -1,7 +1,7 @@
 ---
 title: "Philippians"
 linkTitle: "Philippians"
-description: "Read Matthew Henry's Complete Commentary on Philippians."
+description: "Matthew Henry's commentary on Philippians reflects Paul's tender affection from Roman prison for the Macedonian church he helped establish."
 group: "New Testament"
 weight: 50
 listStyle: "chapters"

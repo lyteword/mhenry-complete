@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 26"
 linkTitle: "26"
-description: "Dive deep into Leviticus 26 to understand the profound dualities of God's covenant: the blessings promised for obedience and the severe judgments threatened for disobedience. Uncover the critical path to divine mercy through confession and repentance, revealing the enduring hope rooted in God's faithfulness to His promises."
+description: "Matthew Henry's exposition of Leviticus 26 concludes the levitical law with solemn promises of blessing for obedience and warnings of judgment for sin."
 weight: 26
 ---
 

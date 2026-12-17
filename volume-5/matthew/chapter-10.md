@@ -1,7 +1,7 @@
 ---
 title: "Matthew 10"
 linkTitle: "10"
-description: "Uncover the powerful mandate of Matthew 10 as you explore the foundation of ministry and discipleship. This chapter provides essential guidance on the apostles' commission, the challenging path of preaching the Kingdom of Heaven, and how to endure persecution with faith and wisdom. Discover profound insights into service, suffering, and the true, transformative power of the Gospel."
+description: "Matthew Henry's Matthew 10 commentary examines Christ's ordination sermon, naming the twelve apostles and giving instructions for their mission."
 weight: 10
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Esther 5"
 linkTitle: "5"
-description: "Explore Esther Chapter 5 in this in-depth Bible commentary. Discover the drama of Queen Esther's bold petition to the king and the bitter rise of Haman's pride and revenge against Mordecai. Learn profound lessons on courage, the power of prayer, and how God works through even the most wicked schemes."
+description: "In Esther 5, Matthew Henry's commentary contrasts Esther's gracious reception at the royal banquet with Haman's bitter pride in erecting a gallows."
 weight: 5
 ---
 

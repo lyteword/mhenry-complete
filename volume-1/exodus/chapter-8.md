@@ -1,7 +1,7 @@
 ---
 title: "Exodus 8"
 linkTitle: "8"
-description: "Explore the powerful biblical commentary on Exodus Chapter 8, detailing the plagues of Egypt—frogs, lice, and flies—as profound demonstrations of God's overwhelming sovereignty. This chapter offers deep theological insights into Pharaoh's hardened heart, the power of divine judgment, and the essential lessons on repentance found through Moses' intercession. Discover how God uses the smallest creatures to reveal His absolute power over all creation."
+description: "Matthew Henry's exposition of Exodus 8 covers the plagues of frogs, lice, and flies, the baffling of Egypt's magicians, and Pharaoh's hardened heart."
 weight: 8
 ---
 

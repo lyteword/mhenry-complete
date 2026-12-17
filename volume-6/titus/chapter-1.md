@@ -1,7 +1,7 @@
 ---
 title: "Titus 1"
 linkTitle: "1"
-description: "Discover the essential blueprint for Christian leadership in Titus Chapter 1. This deep commentary explores the rigorous qualifications for elders and bishops, emphasizing the need for blameless character, temperate living, and an unwavering commitment to the faithful word. Learn how to combat false teachings and cultivate a church rooted in sound doctrine for lasting spiritual growth."
+description: "Matthew Henry's commentary on Titus 1 covers Paul's charge to Titus in Crete, qualifications for godly elders, and the need to rebuke false teachers."
 weight: 1
 ---
 

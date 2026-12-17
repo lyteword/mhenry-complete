@@ -1,7 +1,7 @@
 ---
 title: "Psalm 12"
 linkTitle: "12"
-description: "Explore Psalm 12, a powerful psalm of lament that addresses the decay of honesty, flattery, and societal injustice. Discover how this scripture offers comfort by reminding us of God's ultimate faithfulness, His promise to uplift the oppressed, and the enduring purity of His Word amidst wicked times. Find hope and strength in this timeless prayer for divine intervention."
+description: "Matthew Henry's exposition of Psalm 12 addresses David's lament over widespread deceit in Saul's reign and his trust in God's pure promises."
 weight: 12
 ---
 

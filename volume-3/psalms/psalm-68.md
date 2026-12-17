@@ -1,7 +1,7 @@
 ---
 title: "Psalm 68"
 linkTitle: "68"
-description: "Discover the profound power and sovereign dominion of God in Psalm 68, a powerful celebration of His victory over enemies and boundless provision. This psalm calls believers to praise the Lord whose glory resides in Zion and whose Christ's ascension secures ultimate salvation for all. Experience the strength, mercy, and triumphant grace of God today."
+description: "In Psalm 68, Matthew Henry offers an exposition of David's ark-procession hymn, tracing Zion's glory, Christ's redemption, and God's sovereign dominion."
 weight: 68
 ---
 

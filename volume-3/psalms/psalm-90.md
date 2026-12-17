@@ -1,7 +1,7 @@
 ---
 title: "Psalm 90"
 linkTitle: "90"
-description: "Explore Psalm 90, a profound prayer by Moses that confronts the frailty of human life against the backdrop of God's eternal existence. This powerful reflection encourages believers to acknowledge mortality, confess their sins, and earnestly pray for divine mercy, wisdom, and joy in God's favor throughout their transient days. Discover a timeless meditation on seeking God's enduring grace."
+description: "Matthew Henry's exposition of Psalm 90 examines Moses' wilderness prayer, reflecting on human frailty, divine judgment, and humble pleas for mercy."
 weight: 90
 ---
 

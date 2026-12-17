@@ -1,7 +1,7 @@
 ---
 title: "Nehemiah 5"
 linkTitle: "5"
-description: "Discover the powerful lessons from Nehemiah chapter 5, as this commentary explores how a faithful governor confronted the severe oppression of the poor, including debt and forced servitude. This deep dive into biblical leadership reveals timeless principles of social justice, the dangers of usury, and the true meaning of compassionate governance rooted in the fear of God. Learn how to lead with mercy and restore the oppressed."
+description: "An exposition of Nehemiah 5 by Matthew Henry examines the cries of oppressed poor, the rebuke of usury, and the governor's generous example."
 weight: 5
 ---
 

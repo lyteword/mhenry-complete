@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 24"
 linkTitle: "24"
-description: "Explore 2 Samuel 24: A deep dive into King David's sin, profound repentance, and God's powerful mercy. This commentary examines the consequences of pride, the devastating plague inflicted upon Israel, and how David's act of building an altar leads to divine reconciliation and deliverance. Discover the timeless lessons on sin, judgment, and the necessity of sacrifice for true restoration."
+description: "In 2 Samuel 24, Matthew Henry's exposition traces David's prideful census, his swift repentance, the chastening pestilence, and the altar of mercy."
 weight: 24
 ---
 

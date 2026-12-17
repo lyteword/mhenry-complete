@@ -1,7 +1,7 @@
 ---
 title: "Preface to Volume VI"
 linkTitle: "Preface"
-description: "After much expectation, and many enquiries, the last volume of the late reverend Mr. Henry's Exposition now appears in the world..."
+description: "In the Preface to Volume VI, fellow ministers explain how they completed Matthew Henry's posthumous New Testament commentary from his shorthand notes."
 weight: 1
 toc: true
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 31"
 linkTitle: "31"
-description: "Explore Deuteronomy Chapter 31 to discover Moses' powerful encouragement to Israel and Joshua as they enter Canaan, alongside profound prophecies about their future covenant relationship. This commentary delves into the solemn delivery of the Law, the assurance of God's unwavering presence, and the warnings of inevitable apostasy, providing deep spiritual insight for modern readers. Discover the biblical wisdom on leadership, divine promise, and the eternal consequences of obedience and disobedience."
+description: "In this Deuteronomy 31 commentary, Matthew Henry examines Moses encouraging Joshua, committing the law to the priests, and a song against apostasy."
 weight: 31
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Exodus 1"
 linkTitle: "1"
-description: "Explore the profound themes of Exodus 1 through this in-depth biblical commentary. Discover how God's kindness led to the multiplication of Israel despite Egyptian oppression and slavery. This powerful study explores divine providence, the power of faith during persecution, and the enduring promises of God to His people."
+description: "Matthew Henry's exposition of Exodus 1 contrasts God's blessing in multiplying Israel with Egypt's cruel oppression and the murder of Hebrew infants."
 weight: 1
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Numbers 36"
 linkTitle: "36"
-description: "Discover the profound legal and spiritual resolution found in Numbers chapter 36, detailing the divine determination for the inheritance of the daughters of Zelophehad. This commentary explores the crucial law of tribal inheritance, establishing rules that ensure land stability and prevent inter-tribal disputes for future generations. Learn how divine appointment guides human prudence in settling complex matters of inheritance and marriage in ancient Israel."
+description: "Matthew Henry concludes his Numbers 36 commentary with the inheritance law requiring Zelophehad's daughters to marry within their own tribe."
 weight: 36
 ---
 

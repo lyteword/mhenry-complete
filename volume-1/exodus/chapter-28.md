@@ -1,7 +1,7 @@
 ---
 title: "Exodus 28"
 linkTitle: "28"
-description: "Explore the profound symbolism of Exodus 28, detailing the sacred orders for the priests' garments—the ephod and breastplate of judgment—and their deep theological meaning. This commentary reveals how the ancient attire served as a powerful foreshadowing of Christ, symbolizing ultimate holiness, righteousness, and the mediation of the High Priest. Discover the rich history and enduring spiritual lessons embedded in these foundational biblical descriptions."
+description: "Matthew Henry's Exodus 28 commentary describes the sacred garments of Aaron and the priests, including the ephod, girdle, and breastplate."
 weight: 28
 ---
 

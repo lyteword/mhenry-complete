@@ -1,7 +1,7 @@
 ---
 title: "Matthew 8"
 linkTitle: "8"
-description: "Discover the profound power of Christ in Matthew Chapter 8 through this comprehensive commentary on his miracles. Explore detailed accounts of Jesus' healing acts—from cleansing lepers and curing the palsy to demonstrating boundless divine authority. Learn how true faith, humility, and trust in God's will unlock the miraculous power to conquer disease and achieve spiritual restoration."
+description: "In Matthew 8, Matthew Henry's commentary reviews Christ's miracles: healing a leper, a palsy, and fever, calming a storm, and casting out devils."
 weight: 8
 ---
 

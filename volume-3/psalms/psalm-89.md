@@ -1,7 +1,7 @@
 ---
 title: "Psalm 89"
 linkTitle: "89"
-description: "Discover the profound comfort of Psalm 89, a timeless exploration of God's unwavering faithfulness and eternal covenant with David. This powerful text assures believers that God's boundless mercy is built up forever, finding ultimate hope and exaltation in the reign of Christ. Explore the depth of divine power and the blessedness of His people in this essential commentary."
+description: "Psalm 89 commentary by Matthew Henry contrasts celebratory praise of God's covenant with David against mournful pleas amid the throne's eclipse."
 weight: 89
 ---
 

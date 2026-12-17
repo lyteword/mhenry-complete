@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 17"
 linkTitle: "17"
-description: "Uncover the profound theological message of Ezekiel 17 through this detailed commentary, exploring the stark consequences of covenant-breaking using the powerful Parable of the Eagle and the Vine. Discover God's terrifying yet certain judgment upon treachery, and learn about the ultimate promise: the glorious restoration of the House of David through the Messiah. Dive deep into this pivotal prophecy to understand divine providence and the everlasting reign of Christ."
+description: "Matthew Henry's commentary on Ezekiel 17 unpacks the parable of two eagles, Zedekiah's broken covenant with Babylon, and God's promises of mercy."
 weight: 17
 ---
 

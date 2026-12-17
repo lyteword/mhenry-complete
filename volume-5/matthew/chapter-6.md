@@ -1,7 +1,7 @@
 ---
 title: "Matthew 6"
 linkTitle: "6"
-description: "Unlock the profound wisdom of Matthew Chapter 6 with this comprehensive commentary on the Sermon on the Mount. This guide offers essential spiritual guidance on avoiding hypocrisy in prayer and almsgiving, teaching you how to live with sincerity and seek God's will in every aspect of your Christian life. Discover the true meaning behind the Lord's Prayer and transform your devotion into authentic, heartfelt worship."
+description: "Matthew 6 commentary by Matthew Henry covers the Sermon on the Mount, highlighting Christ's warnings against Pharisaic hypocrisy and worldliness."
 weight: 6
 ---
 

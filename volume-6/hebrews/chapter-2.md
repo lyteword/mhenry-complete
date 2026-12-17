@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 2"
 linkTitle: "2"
-description: "Explore the profound doctrine of Hebrews Chapter 2, exploring the pre-eminence of Christ over angels and the necessity of giving earnest heed to the gospel. This chapter powerfully explains the incarnation of Christ, revealing how His suffering and sacrifice made Him the perfect mediator, securing our salvation and offering hope against the power of death."
+description: "Matthew Henry's exposition of Hebrews 2 warns against neglecting salvation and explains Christ's incarnation, sufferings, and triumph over death."
 weight: 2
 ---
 

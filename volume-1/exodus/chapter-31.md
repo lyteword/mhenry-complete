@@ -1,7 +1,7 @@
 ---
 title: "Exodus 31"
 linkTitle: "31"
-description: "Discover the profound details of Exodus 31, where God appoints skilled artisans like Bezaleel and Aholiab to build the Tabernacle, demonstrating how divine wisdom empowers human skill. This chapter powerfully reinforces the sanctity of the Sabbath and reveals the significance of the Tablets of Testimony, offering deep theological insights into covenant, spiritual gifts, and holy rest. Explore the complete commentary for a detailed understanding of God's plan for worship and service."
+description: "Matthew Henry's exposition of Exodus 31 covers the calling of Bezaleel and Aholiab, the Sabbath law, and God delivering the two stone tables."
 weight: 31
 ---
 

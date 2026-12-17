@@ -1,7 +1,7 @@
 ---
 title: "Luke"
 linkTitle: "Luke"
-description: "Read Matthew Henry's Complete Commentary on Luke."
+description: "Matthew Henry's commentary on Luke examines the beloved physician and companion of Paul, chronicling Christ's earthly ministry with gospel clarity."
 group: "New Testament"
 weight: 42
 listStyle: "chapters"

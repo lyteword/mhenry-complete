@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 8"
 linkTitle: "8"
-description: "Explore Hebrews chapter 8 to discover the incredible superiority of Christ's priesthood as the Mediator of a better covenant. This chapter reveals the shift from the old covenant to the New Covenant of grace, highlighting how Christ's sacrifice secures complete forgiveness and eternal life."
+description: "Matthew Henry's commentary on Hebrews 8 summarizes Christ's priestly ministry and illustrates the superior glory of the new covenant."
 weight: 8
 ---
 

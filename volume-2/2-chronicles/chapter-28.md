@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 28"
 linkTitle: "28"
-description: "Explore 2 Chronicles 28 to understand the tragic reign of King Ahaz, who succumbed to severe idolatry and wickedness. This commentary delves into the devastating consequences of forsaking God, including military defeat, captivity, and divine judgment. Discover profound biblical lessons on the dangers of sin and the necessity of repentance."
+description: "2 Chronicles 28 commentary by Matthew Henry reviews Ahaz's stubborn idolatry, Judah's defeat by Israel, and the prophet's plea for captive brethren."
 weight: 28
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 3"
 linkTitle: "3"
-description: "Explore the detailed account of Solomon's magnificent Temple construction in 2 Chronicles 3, detailing its dimensions, rich golden ornaments, and sacred architecture. This in-depth commentary reveals the profound theological significance of the Temple, from the cherubim and pillars to the veil, offering a deep dive into ancient history and biblical symbolism. Discover the blueprint of the holy house and its lasting spiritual meaning."
+description: "In 2 Chronicles 3, Matthew Henry's exposition describes the temple's site, gold ornaments, cherubim, veil, and two pillars erected by Solomon."
 weight: 3
 ---
 

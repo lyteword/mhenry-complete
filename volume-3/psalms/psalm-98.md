@@ -1,7 +1,7 @@
 ---
 title: "Psalm 98"
 linkTitle: "98"
-description: "Explore Psalm 98, a powerful prophecy detailing the kingdom of the Messiah's triumph and the establishment of salvation in the world. Discover the wonders wrought by Christ's victory and the universal salvation revealed to the Gentiles. Sing a new song of praise and experience the profound joy of God's triumphant reign."
+description: "Psalm 98 exposition by Matthew Henry interprets this prophetic hymn as celebrating the Redeemer's glory, Gentile inclusion, and the joy of the redeemed."
 weight: 98
 ---
 

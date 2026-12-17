@@ -1,7 +1,7 @@
 ---
 title: "Psalm 141"
 linkTitle: "141"
-description: "Discover the profound wisdom of Psalm 141, David's heartfelt prayer for God's mercy, guidance, and deliverance. Explore timeless insights on fervent prayer, guarding your heart against sin, and finding unwavering trust in God when facing distress and persecution. Use this commentary to deepen your faith and learn how to seek divine help in every trial."
+description: "Matthew Henry's exposition of Psalm 141 examines David's fervent prayers for divine acceptance, righteous reproof, and rescue from Saul."
 weight: 141
 ---
 

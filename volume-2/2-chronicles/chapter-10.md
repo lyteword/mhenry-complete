@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 10"
 linkTitle: "10"
-description: "Explore 2 Chronicles Chapter 10 to understand the downfall of Rehoboam and the contrasting reigns of Solomon. This detailed Bible commentary explores themes of political folly, divine sovereignty, and the consequences of human disobedience, revealing profound lessons on wisdom and God's ultimate plan."
+description: "Matthew Henry's 2 Chronicles 10 commentary examines Rehoboam's harsh folly, the ten tribes' revolt, and God's righteous sovereignty in all."
 weight: 10
 ---
 

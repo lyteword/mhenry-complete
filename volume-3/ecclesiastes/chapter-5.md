@@ -1,7 +1,7 @@
 ---
 title: "Ecclesiastes 5"
 linkTitle: "5"
-description: "Discover Solomon's profound wisdom in Chapter 5 of Ecclesiastes, exploring the deep vanity of chasing worldly wealth and superficial religious pursuits. This guide offers practical insights on how to master the business of life—balancing stewardship of earthly resources with sincere devotion and contentment. Learn how to manage your time and treasure to find true joy, purpose, and lasting peace."
+description: "Matthew Henry's exposition of Ecclesiastes 5 warns against vain worship, upholds sacred vows, and teaches grateful enjoyment over fleeting riches."
 weight: 5
 ---
 

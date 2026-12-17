@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 4"
 linkTitle: "4"
-description: "Discover the powerful warning of Jeremiah Chapter 4, where the prophet desperately calls Judah to urgent repentance before catastrophic destruction by the Chaldean army. This profound commentary explores the deadly consequences of sin, urging readers to cleanse their hearts and reform their ways to avert national desolation. Understand the profound theological message about judgment, despair, and the ultimate call for salvation."
+description: "Matthew Henry expounds Jeremiah 4 in this commentary, urging Judah to repent before Nebuchadnezzar's advance brings devastating judgment."
 weight: 4
 ---
 

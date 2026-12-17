@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 12"
 linkTitle: "12"
-description: "Discover the powerful call to Christian perseverance in Hebrews 12. This chapter urges believers to lay aside burdens, look to Jesus as the ultimate example, and run the race of faith with patience through trials. Learn how God uses afflictions as gentle discipline to purify our hearts, contrasting the terrifying old covenant with the peaceful, glorious reality of the heavenly church."
+description: "In his Hebrews 12 exposition, Matthew Henry points to Christ as our supreme example, explains the grace of affliction, and contrasts Sinai with Zion."
 weight: 12
 ---
 

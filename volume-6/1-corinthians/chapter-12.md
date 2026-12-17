@@ -1,7 +1,7 @@
 ---
 title: "1 Corinthians 12"
 linkTitle: "12"
-description: "Explore 1 Corinthians 12 to discover the profound truth of spiritual gifts, revealing how every member is essential to the unity of the Body of Christ. Learn how to identify, use, and value your unique gifts for the edification of the church, promoting mutual love over pride and contention. This commentary provides deep insight into the divine design for Christian community and service."
+description: "1 Corinthians 12 commentary by Matthew Henry explores the Spirit's diverse gifts and the church's unity as many members in one body of Christ."
 weight: 12
 ---
 

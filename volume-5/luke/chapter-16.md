@@ -1,7 +1,7 @@
 ---
 title: "Luke 16"
 linkTitle: "16"
-description: "Uncover the powerful message of Luke 16 on true stewardship. This deep commentary explores how to wisely manage your earthly resources, contrasting the fate of the indulgent rich man with the godly poor man. Learn the critical lesson on avoiding the 'mammon of unrighteousness' to secure eternal life and favor in God's eyes."
+description: "Matthew Henry's exposition of Luke 16 examines the parables of the unjust steward and the rich man and Lazarus, urging faithful use of riches."
 weight: 16
 ---
 

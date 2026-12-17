@@ -1,7 +1,7 @@
 ---
 title: "Job"
 linkTitle: "Job"
-description: "Read Matthew Henry's Complete Commentary on Job."
+description: "Matthew Henry's commentary on Job examines this ancient, divinely inspired doctrinal book that teaches the knowledge of God before Psalms and Proverbs."
 group: "Old Testament"
 weight: 18
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 52"
 linkTitle: "52"
-description: "Explore Psalm 52, where David confronts the destructive nature of lies and wickedness exemplified by Doeg. This powerful psalm serves as a warning against deceit while offering profound comfort through the assurance of God's everlasting mercy and the call for believers to trust and wait upon His name."
+description: "Matthew Henry's exposition of Psalm 52 addresses Doeg's treacherous malice, his prophesied ruin, and the righteous soul's enduring trust in God."
 weight: 52
 ---
 

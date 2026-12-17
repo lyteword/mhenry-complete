@@ -1,7 +1,7 @@
 ---
 title: "Luke 3"
 linkTitle: "3"
-description: "Dive deep into the Luke 3 commentary to explore the powerful ministry of John the Baptist and the profound meaning of his baptism. Discover how this chapter sets the stage for the Messiah's arrival and unveils the divine genealogy of Christ, revealing his unique nature as the Son of God."
+description: "Luke 3 commentary by Matthew Henry examines John the Baptist's ministry and imprisonment, the baptism of Jesus, and Christ's recorded genealogy."
 weight: 3
 ---
 

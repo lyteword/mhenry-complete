@@ -1,7 +1,7 @@
 ---
 title: "Numbers 22"
 linkTitle: "22"
-description: "Uncover the gripping biblical narrative in Numbers 22, detailing Balak's attempt to curse Israel through the prophet Balaam. This deep dive explores the intense temptation, the surprising divine restraint, and the powerful intervention of God, emphasizing the blessing and protection afforded to God's people. Discover profound insights into prophecy, sin, and God's unwavering defense."
+description: "Numbers 22 commentary by Matthew Henry examines King Balak's plot to curse Israel, Balaam's journey, and the angel stopping his ass."
 weight: 22
 ---
 

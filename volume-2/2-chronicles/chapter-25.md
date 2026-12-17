@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 25"
 linkTitle: "25"
-description: "Dive deep into 2 Chronicles 25 to analyze the complex reign of King Amaziah of Judah, covering his military campaigns, his fatal idolatry of the Edomites, and the spiritual repercussions of his choices. This detailed biblical commentary reveals powerful lessons on pride, obedience, and the inevitable consequences of forsaking God."
+description: "Matthew Henry's commentary on 2 Chronicles 25 examines Amaziah's victory over Edom, his turn to idols, his rash war with Israel, and his death."
 weight: 25
 ---
 

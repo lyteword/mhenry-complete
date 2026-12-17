@@ -1,7 +1,7 @@
 ---
 title: "Psalm 3"
 linkTitle: "3"
-description: "Discover the profound comfort of Psalm 3, where David, fleeing from his enemies, shifts from distress to unwavering faith. This powerful passage reveals the security found in divine protection, assuring believers that God is our shield, our glory, and the ultimate source of salvation. Learn how to find peace and courage by trusting in God's unfailing grace, even amidst life's greatest troubles."
+description: "In his Psalm 3 commentary, Matthew Henry reflects on David fleeing Absalom, showing the believer's quiet confidence under divine protection."
 weight: 3
 ---
 

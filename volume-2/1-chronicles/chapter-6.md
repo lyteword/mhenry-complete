@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 6"
 linkTitle: "6"
-description: "Explore 1 Chronicles 6 to discover the intricate genealogy and vital roles of the Levites and Priests in ancient Israel. This chapter details their sacred duties, from singing service in the Tabernacle to their crucial work in making atonement, revealing how God provided for their structure and the distribution of their cities throughout the land."
+description: "1 Chronicles 6 commentary by Matthew Henry outlines the tribe of Levi's priestly lineage from Aaron, their sacred duties, and Levitical cities."
 weight: 6
 ---
 

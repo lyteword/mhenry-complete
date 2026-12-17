@@ -1,7 +1,7 @@
 ---
 title: "1 John 1"
 linkTitle: "1"
-description: "Dive deep into 1 John chapter 1 to explore the profound evidence of Christ's person as the Word of Life and eternal life. Discover how walking in the light leads to true fellowship with God, and learn the vital path to forgiveness through confession. This essential commentary illuminates the core truths of Christian faith and the power of Jesus Christ's redeeming blood."
+description: "1 John 1 commentary by Matthew Henry examines apostolic witness to Christ, walking in God's light, fellowship with believers, and confession of sin."
 weight: 1
 ---
 

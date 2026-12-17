@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 7"
 linkTitle: "7"
-description: "Discover the powerful story in 1 Samuel chapter 7 detailing Israel's dramatic turn from idolatry to fervent repentance. Witness how Samuel's prayer and sacrifice led to divine deliverance from the Philistines, emphasizing the vital link between true faith, national reformation, and God's unwavering protection."
+description: "This 1 Samuel 7 commentary by Matthew Henry details Israel's reformation, Samuel's intercession for the nation, and the defeat of the Philistines."
 weight: 7
 ---
 

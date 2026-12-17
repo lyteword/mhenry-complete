@@ -1,7 +1,7 @@
 ---
 title: "Esther 6"
 linkTitle: "6"
-description: "Uncover the surprising providence of God in Esther Chapter 6, where Haman's ambition meets divine justice. This commentary explores profound themes of honor, humility, and how God orchestrates the downfall of the proud to ensure the ultimate deliverance of the Jewish people. Discover the powerful lessons on the importance of trusting in God's timing and recognizing true dignity."
+description: "Esther 6 commentary by Matthew Henry marvels at divine providence as the sleepless king honors Mordecai through Haman, foreboding Haman's downfall."
 weight: 6
 ---
 

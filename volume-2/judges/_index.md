@@ -1,7 +1,7 @@
 ---
 title: "Judges"
 linkTitle: "Judges"
-description: "Read Matthew Henry's Complete Commentary on Judges."
+description: "Matthew Henry's exposition of Judges surveys Israel's commonwealth from Othniel to Eli, detailing nearly three centuries under the judges."
 group: "Old Testament"
 weight: 7
 listStyle: "chapters"

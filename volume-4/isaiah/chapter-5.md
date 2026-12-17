@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 5"
 linkTitle: "5"
-description: "Explore the powerful parable in Isaiah 5, where the prophet uses the image of an unfruitful vineyard to expose the devastating consequences of greed, sensual indulgence, and defiance of God's justice. This deep commentary reveals the severe judgments God brings upon those who reject righteousness, serving as a crucial warning on the path to true repentance and divine restoration. Discover the critical lessons on worldly temptation and the ultimate price of spiritual barrenness."
+description: "Matthew Henry provides an exposition of Isaiah 5, unpacking the parable of the unfruitful vineyard alongside woes against greed and drunkenness."
 weight: 5
 ---
 

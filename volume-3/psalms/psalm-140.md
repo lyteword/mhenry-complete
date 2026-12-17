@@ -1,7 +1,7 @@
 ---
 title: "Psalm 140"
 linkTitle: "140"
-description: "Discover Psalm 140, a powerful psalm of prayer and divine confidence in the face of intense persecution. This commentary explores David's cry for protection against malicious enemies, revealing the profound comfort found in trusting God as the strength of salvation. Read this inspiring text for assurance, hope, and the promise that the righteous will receive justice and dwell in God's presence."
+description: "Matthew Henry's commentary on Psalm 140 follows David's prayers amid Saul's persecution, contrasting the ruin of foes with God's care for saints."
 weight: 140
 ---
 

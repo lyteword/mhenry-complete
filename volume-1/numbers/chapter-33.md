@@ -1,7 +1,7 @@
 ---
 title: "Numbers 33"
 linkTitle: "33"
-description: "Explore the detailed journey and encampments of the Israelites in Numbers 33, tracing their path from Egypt to the plains of Moab. This chapter highlights God's providence and the strict command to destroy all idols and high places before entering the Promised Land. Discover profound biblical truths about faith, obedience, and the spiritual journey in this essential commentary."
+description: "Numbers 33 exposition by Matthew Henry reviews Israel's forty-two wilderness encampments from Egypt and God's command to expel Canaan's inhabitants."
 weight: 33
 ---
 

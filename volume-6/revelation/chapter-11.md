@@ -1,7 +1,7 @@
 ---
 title: "Revelation 11"
 linkTitle: "11"
-description: "Discover the profound truths of Revelation 11 in this detailed commentary, exploring the prophecy of the temple's measurement, the powerful ministry of the two witnesses, and the climactic sounding of the seventh trumpet. Uncover how God preserves His true worship amidst worldly trials and witness the final triumph of Christ's reign as the world is transformed. This deep dive offers essential insights into end-times prophecy and enduring faith."
+description: "Revelation 11 commentary by Matthew Henry examines the measuring of the temple, the testimony of the two witnesses, and the seventh trumpet."
 weight: 11
 ---
 

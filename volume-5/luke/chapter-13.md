@@ -1,7 +1,7 @@
 ---
 title: "Luke 13"
 linkTitle: "13"
-description: "Explore Luke Chapter 13 through this detailed biblical commentary, delving into profound themes of repentance, the call to strive for salvation, and the miraculous power of Christ's healing. Discover the lessons from the barren fig-tree parable and the mysteries of the Kingdom of God that urge us toward true transformation before it's too late."
+description: "Matthew Henry's commentary on Luke 13 considers the murdered Galileans, the barren fig-tree, Sabbath healing, and Christ's call to true repentance."
 weight: 13
 ---
 

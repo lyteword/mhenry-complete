@@ -1,7 +1,7 @@
 ---
 title: "Hosea 5"
 linkTitle: "5"
-description: "Explore the critical insights of Hosea 5 in this comprehensive commentary. Learn how the people of Israel and Judah fell into sin, the nature of God's wrath, and the warnings against pride and apostasy. This essential reading provides deep theological lessons on judgment, repentance, and the call to seek God."
+description: "Matthew Henry provides an exposition of Hosea 5, detailing charges of pride, apostasy, and tyranny against Israel and Judah, and God's wrath."
 weight: 5
 ---
 

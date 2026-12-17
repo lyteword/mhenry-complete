@@ -1,7 +1,7 @@
 ---
 title: "Joshua 23"
 linkTitle: "23"
-description: "Dive into the profound commentary of Joshua 23 to explore Joshua's powerful farewell sermons to Israel. This chapter offers a critical look at the importance of covenant faithfulness, issuing urgent warnings against idolatry, and emphasizing God's unwavering promise amidst the severe consequences of apostasy. Discover why perseverance in faith is essential for securing blessings and avoiding ultimate ruin."
+description: "Matthew Henry's commentary on Joshua 23 highlights the aged leader's first farewell sermon, urging Israel to persevere in true religion and duty."
 weight: 23
 ---
 

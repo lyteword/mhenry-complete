@@ -1,7 +1,7 @@
 ---
 title: "Matthew 20"
 linkTitle: "20"
-description: "Discover the profound spiritual truths of Matthew 20 through a deep dive into the Parable of the Labourers, exploring the principles of grace, divine reward, and the truth that \"the last shall be first.\" This commentary illuminates Christ's predictions of His sufferings and teaches how to overcome worldly ambition by embracing servant leadership. Gain deep insight into spiritual calling, enduring affliction, and finding eternal glory through humility."
+description: "In Matthew 20, Matthew Henry's exposition covers the vineyard labourers, Christ's foretold sufferings, corrected ambition, and healing two blind men."
 weight: 20
 ---
 

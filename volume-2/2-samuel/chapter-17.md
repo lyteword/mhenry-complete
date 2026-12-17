@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 17"
 linkTitle: "17"
-description: "Dive into 2 Samuel 17 to explore the high-stakes political and military drama as David confronts the rebellion of Absalom. This chapter masterfully dissects the conflict between Ahithophel's aggressive strategy and Hushai's measured counsel, offering profound insights into leadership, pride, and divine providence. Essential reading for understanding ancient Israelite warfare and the crucial strategic decisions that shaped David's destiny."
+description: "Matthew Henry's commentary on 2 Samuel 17 traces Hushai's counsel defeating Ahithophel's plan, Ahithophel's suicide, and David's crossing of Jordan."
 weight: 17
 ---
 

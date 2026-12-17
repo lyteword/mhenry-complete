@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 45"
 linkTitle: "45"
-description: "Discover the profound message of Isaiah 45 in this in-depth Bible commentary, exploring the prophecy of Cyrus as a type of the Messiah and the demonstration of God's absolute sovereignty. This passage offers powerful encouragement for the faithful, assuring them of ultimate deliverance, divine power over all nations, and the everlasting hope found solely in the Lord. Uncover the truth of redemption and trust in God's unwavering plan."
+description: "In Isaiah 45, Matthew Henry's commentary examines Cyrus as a type of Christ, asserting God's universal sovereignty and the call to gospel salvation."
 weight: 45
 ---
 

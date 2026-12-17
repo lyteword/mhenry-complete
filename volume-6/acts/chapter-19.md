@@ -1,7 +1,7 @@
 ---
 title: "Acts 19"
 linkTitle: "19"
-description: "Dive into Acts Chapter 19 to explore the pivotal ministry of Paul in Ephesus, detailing the profound impact of the Holy Spirit, miraculous proofs, and the intense conflict between Christianity and paganism. Uncover how the Gospel spread mightily, leading to powerful conversions and Christ's ultimate victory over Satan."
+description: "Matthew Henry's exposition of Acts 19 recounts Paul's two-year ministry at Ephesus, miracles, the disgraced exorcists, and the city's tumult."
 weight: 19
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Matthew 14"
 linkTitle: "14"
-description: "Discover the profound lessons in Matthew Chapter 14, exploring the tragic martyrdom of John the Baptist and the incredible miracle of Jesus feeding five thousand with five loaves and two fishes. This commentary delves into themes of divine compassion, the power of faith, and Christ's authority over nature, as seen when Jesus walks on the water to comfort his disciples during a tempest. Uncover deep insights into scripture, divine provision, and the enduring power of the Gospel."
+description: "In this Matthew 14 commentary, Matthew Henry recounts John the Baptist's martyrdom, feeding five thousand, walking on the sea, and Gennesaret healings."
 weight: 14
 ---
 

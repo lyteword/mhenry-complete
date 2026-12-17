@@ -1,7 +1,7 @@
 ---
 title: "Judges 16"
 linkTitle: "16"
-description: "Dive deep into Judges 16 with this expert commentary on Samson's fatal downfall, revealing how lust and betrayal led to his ruin. Discover the profound theological lessons about divine judgment, the fragility of human strength, and Christ's ultimate victory over death."
+description: "Judges 16 commentary by Matthew Henry examines Samson's escape from Gaza, Delilah's betrayal, and his triumphant death foreshadowing Christ."
 weight: 16
 ---
 

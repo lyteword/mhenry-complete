@@ -1,7 +1,7 @@
 ---
 title: "2 Corinthians 10"
 linkTitle: "10"
-description: "Discover the profound spiritual power of Paul's ministry in 2 Corinthians Chapter 10. This commentary explores how to use the weapons of the gospel to dismantle spiritual strongholds, counter false teachings, and establish biblical authority in ministry. Learn how humility, measured faith, and glorifying God—not self—are the keys to overcoming opposition and achieving true victory in spiritual warfare."
+description: "2 Corinthians 10 commentary by Matthew Henry examines Paul's defense against false apostles, asserting his spiritual authority and apostolic claims."
 weight: 10
 ---
 

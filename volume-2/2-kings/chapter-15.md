@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 15"
 linkTitle: "15"
-description: "Uncover the dramatic history of the kings of Judah and Israel in 2 Kings Chapter 15. This deep commentary explores the reigns of figures like Azariah, Menahem, and Pekah, revealing how political instability, idolatry, and divine judgment shaped the destiny of the ancient kingdoms. Discover profound insights into ancient political conflicts and God's unwavering promises through this essential biblical study."
+description: "In this exposition of 2 Kings 15, Matthew Henry surveys Azariah and Jotham's reigns in Judah amidst Israel's bloody royal assassinations."
 weight: 15
 ---
 

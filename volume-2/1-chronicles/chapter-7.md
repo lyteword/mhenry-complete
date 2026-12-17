@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 7"
 linkTitle: "7"
-description: "Dive deep into the rich history and detailed genealogies of 1 Chronicles Chapter 7. This expert biblical commentary provides an in-depth analysis of the Israelite tribes—including Issachar, Benjamin, Ephraim, and Asher—highlighting their military might, ancestral lines, and the complex interplay of divine providence in ancient Israel's story. Uncover the foundational heritage and significant historical moments that shaped these powerful tribes."
+description: "In 1 Chronicles 7, Matthew Henry's commentary surveys the genealogies of Issachar, Benjamin, Naphtali, Manasseh, Ephraim, and Asher, noting Dan."
 weight: 7
 ---
 

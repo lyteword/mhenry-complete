@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 12"
 linkTitle: "12"
-description: "Unlock the profound wisdom of Proverbs Chapter 12 with this in-depth commentary on the advantages of a righteous life. Discover how seeking instruction, valuing truth, and cultivating virtue secures favor with God, ensures enduring stability, and leads to a life filled with lasting joy and true prosperity. Learn the biblical secrets to finding wisdom, avoiding deceit, and walking the path of righteousness."
+description: "Matthew Henry's exposition of Proverbs 12 tests grace by love of instruction and reproof, while contrasting truth, falsehood, and righteous living."
 weight: 12
 ---
 

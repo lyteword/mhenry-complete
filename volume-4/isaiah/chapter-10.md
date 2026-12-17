@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 10"
 linkTitle: "10"
-description: "Dive deep into Isaiah Chapter 10 to explore themes of divine sovereignty, the judgment of oppressors, and the powerful confrontation with Assyrian tyranny. This commentary reveals how God uses even formidable enemies to secure the ultimate deliverance and restoration for the faithful remnant of Israel."
+description: "In this commentary on Isaiah 10, Matthew Henry addresses unjust oppressors, Sennacherib's arrogant invasion, his downfall, and hope for Israel."
 weight: 10
 ---
 

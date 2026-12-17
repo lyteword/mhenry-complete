@@ -1,7 +1,7 @@
 ---
 title: "Psalm 77"
 linkTitle: "77"
-description: "Explore Psalm 77, a powerful journey from deep sorrow and despair to renewed hope. Discover how remembering God's past works and trusting in His enduring mercy can transform personal grief into steadfast faith. This commentary offers profound insights into overcoming affliction and finding comfort in God's unwavering providence."
+description: "Matthew Henry's exposition of Psalm 77 traces the psalmist's shift from deep melancholy and sorrowful prayer to comfort in God's wonders for Israel."
 weight: 77
 ---
 

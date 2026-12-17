@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 24"
 linkTitle: "24"
-description: "Unlock the power of divine wisdom with this deep commentary on Proverbs Chapter 24. Discover how knowledge, prudence, and wise counsel build a strong life, lead to true prosperity, and provide safety in all affairs. Learn crucial lessons on avoiding the destructive traps of envy, malice, and sloth, ensuring you cultivate a soul filled with precious riches and guided by righteous judgment. Embrace the path of wisdom for lasting strength and abundant reward."
+description: "In his Proverbs 24 commentary, Matthew Henry cautions against envying evil men, praises the excellence of wisdom, and warns of slothful neglect."
 weight: 24
 ---
 

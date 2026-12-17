@@ -1,7 +1,7 @@
 ---
 title: "Genesis 47"
 linkTitle: "47"
-description: "Discover the profound story of Genesis Chapter 47, exploring Joseph's unparalleled kindness and justice as he navigates a severe famine in Egypt. This chapter highlights God's providence, showing how Joseph provided for his family and managed a complex arrangement between Pharaoh and his people. Dive into this detailed biblical commentary to understand themes of respect, divine provision, and enduring hope."
+description: "Matthew Henry's commentary on Genesis 47 highlights Joseph's care for his family in Goshen, his just famine administration, and Jacob's burial charge."
 weight: 47
 ---
 

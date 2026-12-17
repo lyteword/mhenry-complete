@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 30"
 linkTitle: "30"
-description: "Explore the profound biblical narrative of 1 Samuel 30, detailing King David's ordeal after the destruction of Ziklag. This in-depth commentary explores themes of unwavering faith, divine providence, and wise leadership as David navigates immense loss and recovers his fortunes. Discover timeless lessons on trust, mercy, and stewardship found in this powerful study of David's trials."
+description: "1 Samuel 30 exposition by Matthew Henry details the Amalekite burning of Ziklag, David's inquiry of God, and his recovery of all the captives."
 weight: 30
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 139"
 linkTitle: "139"
-description: "Explore Psalm 139 to discover the breathtaking truth of God's omniscience. Learn how the Lord knows every thought, path, and action, offering profound encouragement for personal reflection and seeking holiness. This powerful meditation reveals the depth of divine love and guides you toward the everlasting way."
+description: "Psalm 139 commentary by Matthew Henry meditates on God's omniscience, omnipresence, and creative power, inspiring reverence and hatred of sin."
 weight: 139
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Acts 23"
 linkTitle: "23"
-description: "Dive into the dramatic events of Acts 23, exploring the intense persecution faced by the Apostle Paul. This commentary meticulously analyzes Paul's defense of his integrity, the deadly conspiracy against him, and the pivotal role of the chief captain in securing his escape. Discover profound lessons on Christian steadfastness, divine providence, and navigating opposition in this powerful biblical narrative."
+description: "In Acts 23, Matthew Henry's commentary details Paul's defense before the Sanhedrin, the plot against his life, and his removal to Felix."
 weight: 23
 ---
 

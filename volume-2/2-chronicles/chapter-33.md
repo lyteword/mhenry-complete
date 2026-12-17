@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 33"
 linkTitle: "33"
-description: "In this chapter we have the history of the reign, I. Of Manasseh, who reigned long. 1. His wretched apostasy from God, and revolt to idolatry and all wickedness, 2Ch 33:1-10. 2. Hi..."
+description: "This 2 Chronicles 33 commentary by Matthew Henry follows Manasseh's deep idolatry, his humbling repentance in affliction, and Amon's brief reign."
 weight: 33
 ---
 

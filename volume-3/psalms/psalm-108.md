@@ -1,7 +1,7 @@
 ---
 title: "Psalm 108"
 linkTitle: "108"
-description: "Discover the profound guidance of Psalm 108, exploring how to praise God with a fixed heart and pray with unwavering faith. This commentary delves into God's boundless mercy, truth, and powerful promises for deliverance and victory over enemies. Gain spiritual insight for fervent devotion and impactful intercession."
+description: "In his Psalm 108 commentary, Matthew Henry shows David uniting earlier psalms in faith, blending personal thanksgiving with prayer for the nation."
 weight: 108
 ---
 

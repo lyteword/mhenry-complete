@@ -1,7 +1,7 @@
 ---
 title: "1 Peter"
 linkTitle: "1 Peter"
-description: "Read Matthew Henry's Complete Commentary on 1 Peter."
+description: "Matthew Henry's exposition on 1 Peter introduces the bold apostle Simon Peter, whose letter strengthens believers with steadfast Christian counsel."
 group: "New Testament"
 weight: 60
 listStyle: "chapters"

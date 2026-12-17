@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 24"
 linkTitle: "24"
-description: "Explore Isaiah Chapter 24 to discover a profound prophetic message about global desolation, the devastating consequences of sin, and the enduring hope found in God's ultimate glory. This commentary dissects the interwoven threats of judgment and the steadfast assurance of a righteous remnant who sing for the majesty of the Lord. Understand how this ancient text speaks to human suffering, the futility of worldly pride, and the triumph of God's sovereignty."
+description: "Commentary on Isaiah 24 by Matthew Henry opens a sweeping prophecy of worldwide desolation, contrasting dread for the wicked with righteous hope."
 weight: 24
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 29"
 linkTitle: "29"
-description: "Explore Jeremiah Chapter 29, a profound commentary on the letter sent to the captives in Babylon. Discover how Jeremiah offers essential comfort, warns against false prophets, and assures readers of God's promise for future restoration after seventy years. This deep dive into biblical hope provides essential guidance through times of struggle and deception."
+description: "Jeremiah 29 exposition by Matthew Henry studies the prophet's letter advising Babylonian captives to live peaceably and reject false prophets."
 weight: 29
 ---
 

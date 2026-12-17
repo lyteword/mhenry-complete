@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 4"
 linkTitle: "4"
-description: "Discover the profound gospel privileges that surpass the Old Testament law, leading you into the spiritual rest found only in Christ. Learn how the power of the Word of God and the mediation of Jesus Christ grant you access to the Throne of Grace for eternal mercy and glory."
+description: "Matthew Henry's commentary on Hebrews 4 compares gospel privileges with ancient Israel, urging faith, obedience, and trust in Christ's priesthood."
 weight: 4
 ---
 

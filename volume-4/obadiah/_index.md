@@ -1,7 +1,7 @@
 ---
 title: "Obadiah"
 linkTitle: "Obadiah"
-description: "Read Matthew Henry's Complete Commentary on Obadiah."
+description: "Matthew Henry's commentary on Obadiah explores the shortest Old Testament book, showing how much divine truth and authority shine in a brief vision."
 group: "Old Testament"
 weight: 31
 listStyle: "chapters"

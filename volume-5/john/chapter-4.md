@@ -1,7 +1,7 @@
 ---
 title: "John 4"
 linkTitle: "4"
-description: "Discover the profound spiritual encounter in John Chapter 4 as Jesus meets the Samaritan woman at the well, exploring the true meaning of \"living water.\" This commentary delves into the nature of genuine worship—in spirit and truth—and reveals how grace transcends religious and ethnic barriers. Uncover the powerful message of God's universal salvation and the enduring promise of a well of water springing up into everlasting life."
+description: "Matthew Henry's exposition of John 4 covers Christ's journey into Galilee, his conversation at Samaria's well, and the healing of the nobleman's son."
 weight: 4
 ---
 

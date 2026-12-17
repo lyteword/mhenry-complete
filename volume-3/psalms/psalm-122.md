@@ -1,7 +1,7 @@
 ---
 title: "Psalm 122"
 linkTitle: "122"
-description: "Discover the profound meaning of Psalm 122, which celebrates the joy of gathering in Jerusalem for worship and the unity of the people. This commentary explores how the psalm calls believers to foster community, seek peace, and pray for the prosperity of both the city and the wider Christian church. Dive deep into the themes of public worship, fellowship, and the love for the \"Jerusalem that is from above.\""
+description: "This Psalm 122 commentary by Matthew Henry highlights Israel's joy in ascending to Jerusalem for public worship and fervent prayer for the church."
 weight: 122
 ---
 

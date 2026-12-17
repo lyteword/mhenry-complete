@@ -1,7 +1,7 @@
 ---
 title: "Psalm 20"
 linkTitle: "20"
-description: "Discover Psalm 20, a profound prayer for kings, leaders, and all in authority. This commentary explores how to intercede for divine protection, spiritual strength, and success in times of trouble. Learn how trusting in God's name, rather than worldly powers, leads to triumph and answers in prayer."
+description: "Matthew Henry's Psalm 20 commentary considers the church's intercession for King David in battle and shared confidence in God's deliverance."
 weight: 20
 ---
 

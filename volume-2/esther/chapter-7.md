@@ -1,7 +1,7 @@
 ---
 title: "Esther 7"
 linkTitle: "7"
-description: "Discover the powerful biblical narrative of Esther Chapter 7, where Queen Esther bravely petitions the King for her people's survival against the wicked Haman. This commentary explores themes of divine justice, the downfall of pride, and how righteous action leads to the ultimate defeat of evil, providing profound lessons in courage and providence. Read the full commentary to understand the triumph of good over wickedness."
+description: "Matthew Henry's exposition of Esther 7 recounts Esther's plea for her people at the second banquet and Haman's execution upon his own gallows."
 weight: 7
 ---
 

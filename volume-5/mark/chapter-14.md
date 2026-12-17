@@ -1,7 +1,7 @@
 ---
 title: "Mark 14"
 linkTitle: "14"
-description: "Dive deep into Mark chapter 14 with this expert commentary on the critical events leading to the Passion of Christ. Explore the profound spiritual meaning of the Last Supper, Jesus's agony in the Garden, and the shocking betrayal by Judas. Understand the covenant, the blood of the New Testament, and how Christ's suffering paved the way for ultimate redemption."
+description: "In this Mark 14 commentary, Matthew Henry traces Christ's anointing at Bethany, the Lord's Supper, the garden's agony, Judas, and Peter's fall."
 weight: 14
 ---
 

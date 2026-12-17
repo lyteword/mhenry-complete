@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 30"
 linkTitle: "30"
-description: "Explore Deuteronomy 30 to understand the covenant of grace: how sincere repentance unlocks God's mercy, leading to restoration and abundant blessings. Uncover the profound truth that the Gospel makes obedience simple, offering you a clear path to life and eternal joy by loving and obeying God's voice."
+description: "Matthew Henry's exposition of Deuteronomy 30 highlights God's mercy to penitent Israel, the clarity of His word, and the choice between life and death."
 weight: 30
 ---
 

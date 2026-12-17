@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 26"
 linkTitle: "26"
-description: "Dive deep into the profound wisdom of Isaiah 26 with this comprehensive Bible commentary. Discover how to find unwavering divine peace, triumph over challenges, and maintain hope through every trial by trusting in the everlasting strength of the Lord. This essential guide illuminates the promise of glorious deliverance and spiritual resurrection for believers in all ages."
+description: "Through this Isaiah 26 exposition, Matthew Henry unfolds a song of holy joy celebrating divine protection and patient trust in the darkest times."
 weight: 26
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Exodus 9"
 linkTitle: "9"
-description: "Explore Exodus Chapter 9, detailing the terrifying sequence of plagues—from murrain among cattle to the devastating hail. This commentary explores how God's sovereign judgment against Pharaoh's hardened heart demonstrates His irresistible power and divine providence over Egypt. Discover Moses' role as an intercessor and the profound lessons in divine justice."
+description: "In this Exodus 9 commentary, Matthew Henry examines the plagues of murrain, boils, and hail upon Egypt, showing Pharaoh's terror and broken promises."
 weight: 9
 ---
 

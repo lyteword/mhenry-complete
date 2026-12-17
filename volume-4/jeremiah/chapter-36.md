@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 36"
 linkTitle: "36"
-description: "Dive deep into Jeremiah Chapter 36, where the dramatic journey of God's prophecy unfolds through a written roll—from Baruch's transcription to the king's destructive act. Explore the profound theological lessons on the power of the written word, the urgency of repentance, and the enduring nature of God's warnings against sin and judgment. This commentary reveals how faith, fear, and divine protection shape the fate of Judah and the lasting truth of scripture."
+description: "Matthew Henry's commentary on Jeremiah 36 details Baruch writing and reading the prophetic roll and Jehoiakim's contemptuous burning of it."
 weight: 36
 ---
 

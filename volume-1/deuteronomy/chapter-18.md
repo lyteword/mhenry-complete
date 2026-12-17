@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 18"
 linkTitle: "18"
-description: "Explore Deuteronomy Chapter 18 to uncover profound truths about the maintenance of the Levites, strict warnings against Canaanite idolatry, and the ultimate promise of the great Prophet in Christ. This detailed commentary examines divine laws concerning worship, spiritual warfare against false prophets, and how to discern truth from deception in biblical scripture. Deepen your understanding of God's covenant and prophecy today."
+description: "Deuteronomy 18 exposition by Matthew Henry outlines Levitical maintenance, condemns heathen occult practices, and points to Christ as the great Prophet."
 weight: 18
 ---
 

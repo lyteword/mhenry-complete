@@ -1,7 +1,7 @@
 ---
 title: "Ephesians 3"
 linkTitle: "3"
-description: "Explore Ephesians chapter 3 through this detailed commentary, uncovering Paul's powerful ministry as the apostle to the Gentiles and his fervent prayer for the Ephesians. Discover the profound biblical mystery of being fellow-heirs in Christ, and learn how to seek the unsearchable riches of Christ and the fullness of God. This commentary illuminates the deep spiritual truths of divine love and God's almighty power."
+description: "Ephesians 3 commentary by Matthew Henry examines Paul's calling as apostle to the Gentiles, his sufferings, and his fervent prayer for believers."
 weight: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 3"
 linkTitle: "3"
-description: "Explore the profound biblical commentary on Isaiah Chapter 3, detailing the devastating prophecies of desolation and divine judgment awaiting Judah and Jerusalem due to their sins and pride. This deep dive reveals why God strips their nation of all supports, leading to national ruin and personal consequences. Understand the warnings of ancient prophecy and the path to repentance."
+description: "Matthew Henry's exposition of Isaiah 3 foretells Judah's coming desolation, the loss of magistrates, and the humbling of Zion's proud daughters."
 weight: 3
 ---
 

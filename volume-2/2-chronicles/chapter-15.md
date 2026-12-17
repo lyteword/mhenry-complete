@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 15"
 linkTitle: "15"
-description: "Discover the compelling story of King Asa's courageous national reformation in 2 Chronicles 15. This in-depth commentary explores the power of sincere repentance, covenant renewal, and dedicated service to God, revealing how seeking Him leads to peace and divine favor. Learn vital lessons on overcoming idolatry and ensuring God's presence in your life through this profound biblical study."
+description: "In 2 Chronicles 15, Matthew Henry's exposition explores the prophet's call to reformation and Asa's zealous removal of idolatry from Judah."
 weight: 15
 ---
 

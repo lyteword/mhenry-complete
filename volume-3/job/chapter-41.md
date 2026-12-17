@@ -1,7 +1,7 @@
 ---
 title: "Job 41"
 linkTitle: "41"
-description: "Explore the profound biblical commentary on Job Chapter 41, delving into the terrifying majesty of the leviathan. This in-depth analysis reveals deep truths about God's sovereign power, humanity's limitations, and the awe-inspiring scope of creation. Discover how this ancient text teaches us about humility and divine omnipotence."
+description: "Job 41 commentary by Matthew Henry explores God's description of the mighty Leviathan to convince Job of human weakness and divine omnipotence."
 weight: 41
 ---
 

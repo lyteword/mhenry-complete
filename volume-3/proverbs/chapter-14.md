@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 14"
 linkTitle: "14"
-description: "Discover the powerful contrast between wisdom and folly in Proverbs 14. Learn how prudence in marriage, integrity in speech, and a fear of God lead to lasting prosperity and true satisfaction, while pride and deceit lead to ruin. Gain practical moral guidance to navigate life's challenges wisely and live a life of enduring wisdom."
+description: "In Proverbs 14, Matthew Henry's exposition highlights a wise woman building her household and contrasts the paths of the righteous and the wicked."
 weight: 14
 ---
 

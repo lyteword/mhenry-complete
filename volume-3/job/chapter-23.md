@@ -1,7 +1,7 @@
 ---
 title: "Job 23"
 linkTitle: "23"
-description: "Explore Job Chapter 23 in this in-depth Bible commentary to understand the profound struggle between suffering and unwavering faith. Discover how Job appeals to God, finds comfort in his integrity, and grasps the mystery of divine providence in the face of calamity. Gain powerful spiritual lessons on enduring trials and trusting God's ultimate, perfect plan."
+description: "In this Job 23 commentary, Matthew Henry explores Job's longing to plead his cause before God, wrestling with Providence while trusting his integrity."
 weight: 23
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Genesis 27"
 linkTitle: "27"
-description: "Uncover the dramatic tension in Genesis Chapter 27 as we explore the intense struggle between Esau and Jacob for the birthright and blessing. This chapter reveals Rebekah's clever plot, Jacob's cunning deception, and Esau's furious resentment, all under the watchful eye of divine providence. Discover profound theological lessons on how God orchestrates events, cautioning readers against profaning spiritual blessings for worldly gain."
+description: "Matthew Henry's exposition of Genesis 27 examines Rebekah's contrivance, Jacob's fraudulent blessing, Esau's loss, and his threat to Jacob's life."
 weight: 27
 ---
 

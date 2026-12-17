@@ -1,7 +1,7 @@
 ---
 title: "Ephesians 5"
 linkTitle: "5"
-description: "Discover the profound wisdom of Ephesians 5, focusing on the essential themes of mutual love, spiritual discipline, and righteous living. This guide explores how Christians can walk in love, overcome sin, and live with wisdom by understanding their roles within marriage. Learn biblical guidance on submission, devotion, and how to walk as children of light in a world full of temptation."
+description: "Matthew Henry's exposition of Ephesians 5 exhorts believers to walk in love, shun impurity, and honor the duties of husbands and wives in Christ."
 weight: 5
 ---
 

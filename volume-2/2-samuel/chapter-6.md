@@ -1,7 +1,7 @@
 ---
 title: "2 Samuel 6"
 linkTitle: "6"
-description: "Explore the powerful biblical account of David bringing the Ark of God to Jerusalem. Discover profound lessons on reverence, divine judgment, and the true nature of faith as David navigates error and devotion. Learn how God blesses humility and rewards those who honor His sacred ordinances."
+description: "In this 2 Samuel 6 commentary, Matthew Henry reflects on bringing up the ark, Uzzah's sudden judgment, Obed-edom's blessing, and Michal's scorn."
 weight: 6
 ---
 

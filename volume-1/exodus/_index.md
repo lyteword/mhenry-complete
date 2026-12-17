@@ -1,7 +1,7 @@
 ---
 title: "Exodus"
 linkTitle: "Exodus"
-description: "Read Matthew Henry's Complete Commentary on Exodus."
+description: "Matthew Henry's commentary on Exodus traces Israel's departure from Egypt, showing how God formed a redeemed nation for His praise and glory."
 group: "Old Testament"
 weight: 2
 listStyle: "chapters"

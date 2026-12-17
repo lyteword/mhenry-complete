@@ -1,7 +1,7 @@
 ---
 title: "Revelation 3"
 linkTitle: "3"
-description: "Dive into Revelation 3 and unlock profound spiritual insights as we examine the struggles of the churches. This commentary highlights the dangers of spiritual deadness and lukewarmness, offering a compelling call to watchfulness, true repentance, and the victorious reward for persevering in Christ. Discover the powerful guidance for overcoming and standing as a pillar of faith."
+description: "In Revelation 3, Matthew Henry's exposition examines Christ's letters to Sardis, Philadelphia, and Laodicea, calling churches to watch and repent."
 weight: 3
 ---
 

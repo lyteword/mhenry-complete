@@ -1,7 +1,7 @@
 ---
 title: "Leviticus"
 linkTitle: "Leviticus"
-description: "Read Matthew Henry's Complete Commentary on Leviticus."
+description: "Matthew Henry's commentary on Leviticus expounds the levitical priesthood's laws, sacrifices, and ordinances as shadows fulfilled in Christ's gospel."
 group: "Old Testament"
 weight: 3
 listStyle: "chapters"

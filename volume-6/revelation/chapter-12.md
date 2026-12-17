@@ -1,7 +1,7 @@
 ---
 title: "Revelation 12"
 linkTitle: "12"
-description: "Explore Revelation 12 to understand the epic battle between the Church and the forces of darkness. Discover how the Woman, clothed in Christ's light, overcomes the Dragon and Satan through the power of the Lamb and the word of testimony. Learn about divine providence and the ultimate triumph of salvation in this profound biblical prophecy."
+description: "In Revelation 12, Matthew Henry's exposition surveys the woman and the dragon, portraying the historic contest between the church and antichrist."
 weight: 12
 ---
 

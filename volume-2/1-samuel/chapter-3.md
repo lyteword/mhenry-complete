@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 3"
 linkTitle: "3"
-description: "Discover the profound biblical narrative of 1 Samuel 3, detailing how God first called the young Samuel and established him as a mighty prophet in Israel. This chapter explores themes of divine revelation, the necessity of obedience, and the serious consequences of sin, making it a must-read for anyone interested in biblical history and spiritual growth."
+description: "1 Samuel 3 commentary by Matthew Henry explores God's extraordinary call to young Samuel, his message to Eli, and his establishment as a prophet."
 weight: 3
 ---
 

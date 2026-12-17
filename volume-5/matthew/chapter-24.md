@@ -1,7 +1,7 @@
 ---
 title: "Matthew 24"
 linkTitle: "24"
-description: "Discover the profound prophecies in Matthew 24 detailing the end times, including the destruction of Jerusalem, the signs of the coming of Christ, and the inevitable persecution of believers. Learn how to recognize false prophets and navigate the tribulations—wars, famines, and earthquakes—to prepare your soul for the ultimate salvation promised by the Gospel of the Kingdom."
+description: "Matthew 24 commentary by Matthew Henry explains Christ's prophetic discourse on Jerusalem's fall, his second coming, and the duty of watchfulness."
 weight: 24
 ---
 

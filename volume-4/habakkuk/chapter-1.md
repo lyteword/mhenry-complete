@@ -1,7 +1,7 @@
 ---
 title: "Habakkuk 1"
 linkTitle: "1"
-description: "Explore Habakkuk Chapter 1 to uncover a profound theological journey where a prophet confronts God over widespread violence, injustice, and the failure of earthly justice. This powerful commentary delves into the terrifying prophecy of divine judgment by the Chaldeans, while also exploring the deep questions of God's sovereignty, patience, and the nature of holiness amidst human sin. Discover enduring wisdom on suffering, hope, and how to find assurance in God's eternal plan."
+description: "In Habakkuk 1, Matthew Henry's commentary examines the prophet's lament over Judah's violence and God's decree of Chaldean judgment."
 weight: 1
 ---
 

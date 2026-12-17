@@ -1,7 +1,7 @@
 ---
 title: "Numbers 7"
 linkTitle: "7"
-description: "Discover the profound history of the dedication of the Tabernacle in Numbers 7, detailing the generous and structured offerings made by the princes of Israel. This commentary explores the principles of divine providence, showcasing how God graciously accepted the devoted gifts, emphasizing the importance of proportional service and unwavering generosity. Explore this essential biblical narrative to understand the deep connection between human devotion and God's acceptance."
+description: "Matthew Henry's exposition of Numbers 7 records the generous dedicatory offerings of Israel's princes for the tabernacle and God's acceptance."
 weight: 7
 ---
 

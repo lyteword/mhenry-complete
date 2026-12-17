@@ -1,7 +1,7 @@
 ---
 title: "Matthew Henry's Complete Commentary on the Whole Bible"
 linkTitle: "Matthew Henry's Complete Commentary"
-description: "A six-volume devotional and practical exposition of every book of the Bible, celebrated for its pastoral warmth and clarity."
+description: "Explore Matthew Henry's six-volume Complete Commentary on the Bible, beloved for its pastoral wisdom, practical application, and devotional depth."
 meta: "1706–1721 · Six-Volume Complete Edition"
 author: "Matthew Henry"
 year: "1706–1721"

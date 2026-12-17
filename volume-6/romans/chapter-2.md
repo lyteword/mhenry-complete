@@ -1,7 +1,7 @@
 ---
 title: "Romans 2"
 linkTitle: "2"
-description: "Explore Romans 2 to understand the profound equity of God's divine judgment, revealing that both Jews and Gentiles stand equally before Him. This chapter warns against the dangers of self-righteousness and outward religious pretense, emphasizing that true justification comes from the transformation of the inner heart rather than mere adherence to the letter of the law. Discover the difference between outward observance and the genuine, spirit-led faith required for eternal life."
+description: "Romans 2 exposition by Matthew Henry demonstrates God's impartial justice, showing that both Jews and Gentiles stand equally guilty before divine law."
 weight: 2
 ---
 

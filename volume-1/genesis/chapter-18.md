@@ -1,7 +1,7 @@
 ---
 title: "Genesis 18"
 linkTitle: "18"
-description: "Discover the profound faith of Abraham in Genesis 18 as he interviews God and intercedes for Sodom. This powerful chapter offers deep theological insights into God's promises, the nature of prayer, and the powerful themes of covenant and divine mercy. Explore how Abraham's bold prayer shaped history and reveals the true power of faith."
+description: "Matthew Henry's commentary on Genesis 18 reflects on Abraham's hospitality to the angels, the promise to Sarah, and his intercession for Sodom."
 weight: 18
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "3 John 1"
 linkTitle: "1"
-description: "Discover the timeless wisdom of 3 John 1, exploring how genuine Christian charity, faithful service, and hospitality lead to soul prosperity. This deep dive into the epistle offers powerful biblical encouragement on walking in the truth, overcoming pride, and living a life of integrity that honors God. Perfect for deepening your understanding of Christian fellowship and spiritual growth."
+description: "3 John 1 exposition by Matthew Henry commends Gaius's hospitality and spiritual health, rebukes ambitious Diotrephes, and praises Demetrius's testimony."
 weight: 1
 ---
 

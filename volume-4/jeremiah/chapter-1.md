@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 1"
 linkTitle: "1"
-description: "Uncover the profound meaning of Jeremiah chapter 1 with this comprehensive Bible commentary. Explore the divine call of the prophet, the terrifying vision of ruin, and God's powerful assurance that empowers Jeremiah to deliver a message of judgment against the nations. Dive deep into the themes of prophecy, faithfulness, and the inevitable calamity facing Judah."
+description: "Matthew Henry's exposition of Jeremiah 1 details the prophet's divine call, visions of the almond-rod and seething-pot, and promised strength."
 weight: 1
 ---
 

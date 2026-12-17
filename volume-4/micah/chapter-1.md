@@ -1,7 +1,7 @@
 ---
 title: "Micah 1"
 linkTitle: "1"
-description: "Uncover the profound warnings of Micah Chapter 1, a powerful biblical prophecy detailing the devastating judgments awaiting the kingdoms of Israel and Judah. This in-depth commentary explores the root causes of divine wrath—idolatry and transgression—and vividly describes the destruction of Samaria and Jerusalem. Dive deep into the prophecy to understand the consequences of sin and the call for repentance."
+description: "Micah 1 commentary by Matthew Henry warns of approaching judgments on Israel and Judah for their sin and depicts the prophet's deep lamentation."
 weight: 1
 ---
 

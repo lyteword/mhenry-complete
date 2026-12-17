@@ -1,7 +1,7 @@
 ---
 title: "Genesis 20"
 linkTitle: "20"
-description: "Explore Genesis 20 to uncover the profound interplay between human error and divine mercy. This commentary delves into Abraham's transgression, the powerful intervention of God through a dream, and the ultimate demonstration of justice and grace as Abimelech restores Abraham's wife. Discover deep theological insights on sin, repentance, and the powerful role of a prophet's prayer in God's plan for restoration."
+description: "Matthew Henry's exposition of Genesis 20 addresses Abraham's sin in denying Sarah, God's warning to Abimelech in a dream, and his restitution."
 weight: 20
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 32"
 linkTitle: "32"
-description: "This chapter continues and concludes the history of the reign of Hezekiah. I. The descent which Sennacherib made upon him, and the care he took to fortify himself, his city, and th..."
+description: "Explore Matthew Henry's exposition of 2 Chronicles 32 on Sennacherib's invasion, Hezekiah's prayerful trust, Assyria's rout, and the king's recovery."
 weight: 32
 ---
 

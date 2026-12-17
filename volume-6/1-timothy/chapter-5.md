@@ -1,7 +1,7 @@
 ---
 title: "1 Timothy 5"
 linkTitle: "5"
-description: "Master the principles of church leadership with this deep dive into 1 Timothy Chapter 5, covering essential biblical guidance on minister conduct, handling reproofs, and the proper care of widows. Discover crucial directives on elder honor, church discipline, and maintaining spiritual purity to strengthen your understanding of biblical doctrine and pastoral responsibilities. Essential reading for anyone studying New Testament church governance and pastoral care."
+description: "Matthew Henry's exposition of 1 Timothy 5 explains Paul's counsel on reproof, care for widows, honor for elders, ordination, and church discipline."
 weight: 5
 ---
 

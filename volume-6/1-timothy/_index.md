@@ -1,7 +1,7 @@
 ---
 title: "1 Timothy"
 linkTitle: "1 Timothy"
-description: "Read Matthew Henry's Complete Commentary on 1 Timothy."
+description: "Matthew Henry's exposition on 1 Timothy examines Paul's counsel to his son in the faith, guiding Timothy's work as an evangelist in Ephesus."
 group: "New Testament"
 weight: 54
 listStyle: "chapters"

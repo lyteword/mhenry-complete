@@ -1,7 +1,7 @@
 ---
 title: "Ecclesiastes 6"
 linkTitle: "6"
-description: "Uncover the profound vanity of worldly wealth and insatiable desire in this chapter. Explore why chasing material riches leads to a restless soul and emptiness, and discover the true path to lasting fulfillment beyond the temporary pleasures of the world. Learn the wisdom of contentment and embrace the perspective that true happiness lies in acceptance, not acquisition."
+description: "Ecclesiastes 6 commentary by Matthew Henry portrays the misery of a covetous miser who amasses wealth and long life yet lacks power to enjoy them."
 weight: 6
 ---
 

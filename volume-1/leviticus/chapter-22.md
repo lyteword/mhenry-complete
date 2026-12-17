@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 22"
 linkTitle: "22"
-description: "Explore Leviticus Chapter 22 to discover the profound laws governing priests and sacrificial offerings, focusing on maintaining the honor of the sanctuary and divine purity. This commentary delves into strict regulations concerning priestly conduct, the requirements for perfect sacrifices, and the critical importance of avoiding the profanation of God's holy name. Understand the theological depth of these commandments that reveal the ultimate pattern of Christ's perfect sacrifice."
+description: "In this Leviticus 22 commentary, Matthew Henry outlines sanctuary laws restricting holy food to clean priests and requiring unblemished offerings."
 weight: 22
 ---
 

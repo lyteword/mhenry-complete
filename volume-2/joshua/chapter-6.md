@@ -1,7 +1,7 @@
 ---
 title: "Joshua 6"
 linkTitle: "6"
-description: "Uncover the profound theological meaning behind the siege of Jericho in this in-depth commentary. Explore how unwavering faith, patient obedience, and divine intervention led to the miraculous fall of the walls, demonstrating God's power over any stronghold. Discover powerful lessons on devotion, victory, and the true nature of spiritual warfare found in this essential biblical narrative."
+description: "Matthew Henry's commentary on Joshua 6 recounts the seven-day siege of Jericho, the fall of its walls through faith, and Rahab's deliverance."
 weight: 6
 ---
 

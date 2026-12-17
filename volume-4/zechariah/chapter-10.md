@@ -1,7 +1,7 @@
 ---
 title: "Zechariah 10"
 linkTitle: "10"
-description: "Discover the profound encouragement of Zechariah chapter 10. This commentary explores how to trust God in times of struggle, detailing promises of victory over enemies, restoration, and spiritual strength for believers. Learn how to ask for divine favor and find unwavering joy in the Lord amidst life's trials."
+description: "Zechariah 10 commentary by Matthew Henry encourages returned exiles to trust God alone for strength, victory over foes, and lasting prosperity."
 weight: 10
 ---
 

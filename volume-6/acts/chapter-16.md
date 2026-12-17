@@ -1,7 +1,7 @@
 ---
 title: "Acts 16"
 linkTitle: "16"
-description: "Discover the powerful impact of the Gospel in Acts 16 as Paul journeys to Philippi, leading to the conversion of Lydia and the miraculous liberation of Paul and Silas. This chapter vividly illustrates the role of the Holy Spirit in establishing churches, overcoming spiritual opposition, and demonstrating the unstoppable reach of Christ's ministry, making it essential reading for understanding Christian perseverance and divine intervention. Explore how faith transforms lives and challenges societal norms."
+description: "Acts 16 commentary by Matthew Henry follows Paul and Timothy into Macedonia, Lydia's conversion, and the Philippian jailer's faith after prison."
 weight: 16
 ---
 

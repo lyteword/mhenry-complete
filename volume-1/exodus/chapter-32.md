@@ -1,7 +1,7 @@
 ---
 title: "Exodus 32"
 linkTitle: "32"
-description: "Explore the dramatic story of Exodus 32, detailing the catastrophic sin of the Golden Calf and the resulting divine wrath. This commentary expertly analyzes Moses's crucial intercession and the ultimate consequence of breaking the Ten Commandments. Discover profound lessons on idolatry, pride, and the enduring power of prayer."
+description: "Matthew Henry's commentary on Exodus 32 recounts Israel's golden calf idolatry, Moses breaking the law's tablets, his intercession, and judgment."
 weight: 32
 ---
 

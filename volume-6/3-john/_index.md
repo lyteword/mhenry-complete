@@ -1,7 +1,7 @@
 ---
 title: "3 John"
 linkTitle: "3 John"
-description: "Read Matthew Henry's Complete Commentary on 3 John."
+description: "Matthew Henry's exposition on 3 John commends Gaius for generous Christian hospitality while contrasting faithful service with divisive pride."
 group: "New Testament"
 weight: 64
 listStyle: "chapters"

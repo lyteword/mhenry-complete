@@ -1,7 +1,7 @@
 ---
 title: "Nehemiah"
 linkTitle: "Nehemiah"
-description: "Read Matthew Henry's Complete Commentary on Nehemiah."
+description: "Matthew Henry's commentary on Nehemiah continues the post-exilic history of Judah, honoring pious, praying leadership over God's people."
 group: "Old Testament"
 weight: 16
 listStyle: "chapters"

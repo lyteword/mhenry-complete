@@ -1,7 +1,7 @@
 ---
 title: "Ezra 1"
 linkTitle: "1"
-description: "Explore the profound historical and theological significance of Ezra Chapter 1. This commentary delves into the proclamation by Cyrus the Persian that led to the liberation of the Jewish captives from Babylon and the mandate to rebuild the Temple in Jerusalem. Discover how divine providence, prophecy fulfillment, and the spirit of liberty orchestrated this monumental deliverance, making this essential reading for anyone interested in biblical history and the story of Israel's return."
+description: "Ezra 1 commentary by Matthew Henry explores the decree of King Cyrus, the release of Jewish captives, and the return of temple vessels."
 weight: 1
 ---
 

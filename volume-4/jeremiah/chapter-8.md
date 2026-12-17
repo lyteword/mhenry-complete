@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 8"
 linkTitle: "8"
-description: "Uncover the harrowing prophecy of Jeremiah Chapter 8, where the prophet vividly describes the terrible judgments and utter destruction awaiting the people of Judah due to their deep-seated sin and impenitence. This profound commentary explores the folly of spiritual backsliding, the vanity of false wisdom, and the desperate despair of a nation refusing to repent before divine judgment. Dive into this essential biblical insight to understand the gravity of God's wrath and the urgent call for true repentance."
+description: "In Jeremiah 8, Matthew Henry's commentary portrays Judah's stubborn impenitence, the terror of coming ruin, and the prophet's deep sorrow."
 weight: 8
 ---
 

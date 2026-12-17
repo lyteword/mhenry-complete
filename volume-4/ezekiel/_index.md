@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel"
 linkTitle: "Ezekiel"
-description: "Read Matthew Henry's Complete Commentary on Ezekiel."
+description: "Matthew Henry's commentary on Ezekiel explores the prophet's sublime captivity visions of divine glory and deep sanctuary waters that gladden God's city."
 group: "Old Testament"
 weight: 26
 listStyle: "chapters"

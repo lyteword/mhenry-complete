@@ -1,7 +1,7 @@
 ---
 title: "Psalm 30"
 linkTitle: "30"
-description: "Explore Psalm 30, a powerful psalm of thanksgiving celebrating God's incredible deliverances, healing, and saving grace. Discover how this scripture encourages believers to find comfort in moments of distress, praise God's holiness, and trust in His enduring favor. Learn how to turn mourning into dancing and embrace the joy that comes from God's unwavering mercy."
+description: "In this Psalm 30 commentary, Matthew Henry examines David's thanksgiving for healing and deliverance, alongside warnings against complacency."
 weight: 30
 ---
 

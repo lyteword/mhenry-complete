@@ -1,7 +1,7 @@
 ---
 title: "Psalm 72"
 linkTitle: "72"
-description: "Discover the profound prophecy of Psalm 72, revealing the glorious, righteous, and peaceful Kingdom of Christ under the shadow of Solomon's reign. This detailed commentary explores how the Messiah's rule brings universal judgment, immense peace, and deep protection for the poor and oppressed. Read this SEO-optimized analysis to grasp the eternal glory and expansive dominion of God's kingdom."
+description: "In Psalm 72, Matthew Henry provides commentary on David's final prayer for Solomon, foreseeing the righteous, peaceful reign of the Messiah's kingdom."
 weight: 72
 ---
 

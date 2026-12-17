@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 42"
 linkTitle: "42"
-description: "Dive deep into Jeremiah Chapter 42 with this expert commentary. Uncover the crucial message from God regarding obedience, the dangers of seeking worldly escape in Egypt, and the devastating judgment awaiting those who defy divine direction. Essential reading for understanding prophecy and spiritual warning."
+description: "Matthew Henry's commentary on Jeremiah 42 examines Johanan's inquiry, God's command to remain in Judah, and warnings against fleeing to Egypt."
 weight: 42
 ---
 

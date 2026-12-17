@@ -1,7 +1,7 @@
 ---
 title: "John 8"
 linkTitle: "8"
-description: "Uncover the rich theology of John 8 in this detailed commentary. Discover Christ's mastery in handling moral trials like the woman taken in adultery, alongside essential teachings on following the Light of the World, true testimony, and the path from sin to salvation."
+description: "Matthew Henry's exposition of John 8 examines Christ sparing the woman caught in adultery and answering the Pharisees as the light of the world."
 weight: 8
 ---
 

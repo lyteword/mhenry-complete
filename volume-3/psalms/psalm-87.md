@@ -1,7 +1,7 @@
 ---
 title: "Psalm 87"
 linkTitle: "87"
-description: "Discover the profound glory of Zion as a model for the gospel-church in Psalm 87. This commentary explores how the church is built on holy foundations and how its spiritual glory surpasses all earthly nations. Find deep encouragement on faith, hope, and the joy found in Christ's worship and the everlasting promises of God."
+description: "Matthew Henry's commentary on Psalm 87 expounds this praise of Zion as a figure of the gospel church, favored above Canaan and all earthly nations."
 weight: 87
 ---
 

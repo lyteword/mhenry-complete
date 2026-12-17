@@ -1,7 +1,7 @@
 ---
 title: "Revelation"
 linkTitle: "Revelation"
-description: "Read Matthew Henry's Complete Commentary on Revelation."
+description: "Matthew Henry's exposition on Revelation affirms the sacred authority of this prophetic book, offering comfort and counsel aligned with Scripture."
 group: "New Testament"
 weight: 66
 listStyle: "chapters"

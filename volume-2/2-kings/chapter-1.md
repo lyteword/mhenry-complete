@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 1"
 linkTitle: "1"
-description: "Explore the dramatic downfall of King Ahaziah and the powerful intervention of the prophet Elijah in 2 Kings chapter 1. This deep biblical commentary explores the consequences of covenant breach, divine judgment, and the stark contrast between seeking false gods and obeying God's word. Discover profound insights into the power of prophecy and the inescapable nature of God's justice against wickedness."
+description: "Matthew Henry's commentary on 2 Kings 1 examines Ahaziah's idolatrous inquiry of Ekron, Elijah calling fire from heaven, and the king's death."
 weight: 1
 ---
 

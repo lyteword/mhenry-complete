@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 10"
 linkTitle: "10"
-description: "Explore Deuteronomy Chapter 10 to understand God's incredible mercy and the covenant He established with Israel. Discover the profound reasons for obedience, including the importance of service, loving strangers, and purifying the heart. Learn how God's great power and grace inspire a life of faithful devotion and lasting happiness."
+description: "Matthew Henry's exposition of Deuteronomy 10 highlights God's mercy in renewing the covenant tables, choosing Levi, and calling Israel to obedience."
 weight: 10
 ---
 

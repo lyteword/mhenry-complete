@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 6"
 linkTitle: "6"
-description: "Discover the powerful guidance from Hebrews Chapter 6 on achieving spiritual maturity and preventing apostasy. This chapter lays out six essential foundation principles for building a life of holiness, coupled with a profound assurance of hope rooted in the immutable promise of Jesus Christ as our eternal anchor. Learn how to persevere in faith and secure your eternal salvation."
+description: "Hebrews 6 exposition by Matthew Henry urges growth in holiness to guard against apostasy and highlights the certainty of God's promise and oath."
 weight: 6
 ---
 

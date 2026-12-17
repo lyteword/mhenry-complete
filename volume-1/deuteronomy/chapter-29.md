@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 29"
 linkTitle: "29"
-description: "Uncover the profound meaning of Deuteronomy 29 as you explore the renewal of the covenant, the history of Israel's journey, and the terrifying consequences of idolatry. This expert commentary illuminates the secrets of God's law, offering vital guidance on obedience and distinguishing between revealed and hidden truths."
+description: "Matthew Henry's exposition of Deuteronomy 29 recalls God's past mercies to Israel, the renewal of the covenant, and solemn warnings against idolatry."
 weight: 29
 ---
 

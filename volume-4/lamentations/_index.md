@@ -1,7 +1,7 @@
 ---
 title: "Lamentations"
 linkTitle: "Lamentations"
-description: "Read Matthew Henry's Complete Commentary on Lamentations."
+description: "Matthew Henry's commentary on Lamentations invites readers into holy sadness through sacred elegies that edify the soul alongside the weeping prophet."
 group: "Old Testament"
 weight: 25
 listStyle: "chapters"

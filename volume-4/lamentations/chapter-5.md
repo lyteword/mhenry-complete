@@ -1,7 +1,7 @@
 ---
 title: "Lamentations 5"
 linkTitle: "5"
-description: "Explore Lamentations 5 in this detailed commentary to understand the historical and spiritual reality of national reproach, famine, and persecution. Discover the profound theme of repentance, the weight of ancestral sin, and the ultimate hope found in a fervent prayer for God's enduring mercy and return."
+description: "In this Lamentations 5 commentary, Matthew Henry explores the captives' distress, concern for God's sanctuary, and humble prayer for returning mercy."
 weight: 5
 ---
 

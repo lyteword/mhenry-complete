@@ -1,7 +1,7 @@
 ---
 title: "Psalm 1"
 linkTitle: "1"
-description: "Discover the profound wisdom of Psalm 1, an essential guide to distinguishing between the godly path and the way of the ungodly. Learn how delighting in the law of the LORD leads to lasting blessing, prosperity, and a life like a flourishing tree. Explore the difference between righteousness and ruin, offering spiritual guidance on how to avoid sin and secure eternal happiness."
+description: "Matthew Henry's exposition of Psalm 1 contrasts the blessedness of the godly with the ruin of the wicked, setting before readers life and death."
 weight: 1
 ---
 

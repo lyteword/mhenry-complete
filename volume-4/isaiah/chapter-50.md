@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 50"
 linkTitle: "50"
-description: "Explore the profound themes of Isaiah 50 in this commentary, revealing deep truths about divine justice, the suffering of the Messiah, and the necessity of unwavering faith. Discover powerful Christian encouragement to trust in God's name, overcome self-doubt, and find spiritual light amidst life's darkness. This guide offers essential insights on patient endurance and reliance on Christ's ultimate victory."
+description: "Matthew Henry's commentary on Isaiah 50 contrasts Israel's self-inflicted troubles with the Messiah's willing obedience and comfort for the weary."
 weight: 50
 ---
 

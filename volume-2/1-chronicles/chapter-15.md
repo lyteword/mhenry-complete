@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 15"
 linkTitle: "15"
-description: "Explore this in-depth commentary on 1 Chronicles 15 to discover the meticulous procedures involved in bringing the Ark of the Covenant to David's city. Discover profound lessons on obedience, divine providence, and the vital roles of the Levites and musicians in sacred worship. Understand how faithful action and God's help lead to complete and joyous devotion."
+description: "Matthew Henry's exposition of 1 Chronicles 15 shows the ark borne properly by Levites into Jerusalem amid solemn worship and sacred rejoicing."
 weight: 15
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Joshua"
 linkTitle: "Joshua"
-description: "Read Matthew Henry's Complete Commentary on Joshua."
+description: "Matthew Henry's commentary on Joshua introduces Israel's sacred history, examining prophetic records of the nation's covenant life."
 group: "Old Testament"
 weight: 6
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 126"
 linkTitle: "126"
-description: "Discover the profound message of Psalm 126, a timeless hymn celebrating divine deliverance and the joy of redemption. This scripture offers deep comfort, teaching that through faithful perseverance—sowing in tears—we will ultimately reap a harvest of joy and blessing. Explore how God turns captivity into triumph and transforms sorrow into everlasting hope."
+description: "Matthew Henry's commentary on Psalm 126 reflects on Israel's joyful return from Babylonian captivity as a type of redemption and hope in Christ."
 weight: 126
 ---
 

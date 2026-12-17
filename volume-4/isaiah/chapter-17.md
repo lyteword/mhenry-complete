@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 17"
 linkTitle: "17"
-description: "Dive deep into the detailed commentary on Isaiah 17, analyzing the prophecy of Damascus's downfall and the devastating judgment upon Israel. This chapter reveals the contrast between worldly pride and the promise of a faithful remnant preserved through God's enduring grace amidst national ruin. Discover the biblical truth behind divine judgment and the hope for preservation."
+description: "Commentary on Isaiah 17 by Matthew Henry addresses the doom of Syria and Ephraim, mercy for a faithful remnant, and Assyria's overthrow."
 weight: 17
 ---
 

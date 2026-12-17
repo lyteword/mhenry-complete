@@ -1,7 +1,7 @@
 ---
 title: "Preface to Volume V"
 linkTitle: "Preface"
-description: "The one half of our undertaking upon the New Testament. It may be proper to apprise the reader that the volume to which this preface was originally prefixed included the Acts of the Apostles..."
+description: "In the Preface to Volume V, Matthew Henry introduces his Gospel exposition, helping believers apply the sacred history of Christ to Christian faith."
 weight: 1
 toc: true
 ---

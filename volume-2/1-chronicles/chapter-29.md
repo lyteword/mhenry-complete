@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 29"
 linkTitle: "29"
-description: "Explore 1 Chronicles 29 to discover David's powerful call for cheerful, willing contributions to the temple building, highlighting the biblical principles of generous giving. This profound passage also features David's heartfelt prayer of praise and a lesson on cultivating a 'perfect heart' for service, offering timeless wisdom on devotion, humility, and honoring God's glory."
+description: "Matthew Henry offers commentary on 1 Chronicles 29, highlighting Israel's generous temple gifts, David's solemn prayer, and Solomon's enthronement."
 weight: 29
 ---
 

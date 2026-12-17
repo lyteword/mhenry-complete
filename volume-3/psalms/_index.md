@@ -1,7 +1,7 @@
 ---
 title: "Psalms"
 linkTitle: "Psalms"
-description: "Read Matthew Henry's Complete Commentary on Psalms."
+description: "Matthew Henry's commentary on Psalms leads believers into the sanctuary, revealing Christ and the gospel while guiding the soul into communion with God."
 group: "Old Testament"
 weight: 19
 listStyle: "chapters"

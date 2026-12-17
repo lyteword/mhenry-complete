@@ -1,7 +1,7 @@
 ---
 title: "2 Timothy 4"
 linkTitle: "4"
-description: "Explore the profound final charge Paul gives Timothy in 2 Timothy 4, detailing the essential duties of a faithful evangelist, including preaching the sound Word and enduring trials. This commentary provides deep insight into maintaining doctrinal purity and finding encouragement for ministers as they prepare for their calling's completion."
+description: "Matthew Henry's 2 Timothy 4 commentary reflects on Paul's solemn charge to preach, joyful expectation of his departure, and the Lord's faithful support."
 weight: 4
 ---
 

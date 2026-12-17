@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 20"
 linkTitle: "20"
-description: "Explore the powerful narrative of 2 Kings 20, detailing King Hezekiah's miraculous recovery from deadly sickness through fervent prayer and divine signs. This chapter powerfully illustrates the contrast between humble piety and devastating pride, revealing God's faithfulness in healing and warning us about the consequences of vanity. Discover profound lessons on faith, repentance, and trusting in God's providence."
+description: "Matthew Henry's exposition of 2 Kings 20 studies Hezekiah's mortal illness and answered prayer, his Babylonian folly, and his reign's close."
 weight: 20
 ---
 

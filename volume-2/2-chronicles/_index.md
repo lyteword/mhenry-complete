@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles"
 linkTitle: "2 Chronicles"
-description: "Read Matthew Henry's Complete Commentary on 2 Chronicles."
+description: "Matthew Henry's exposition of 2 Chronicles traces Judah's monarchy from Solomon's temple to the Babylonian captivity and the temple's fall."
 group: "Old Testament"
 weight: 14
 listStyle: "chapters"

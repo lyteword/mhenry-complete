@@ -1,7 +1,7 @@
 ---
 title: "Amos 9"
 linkTitle: "9"
-description: "Explore Amos Chapter 9 to grasp the certainty of God's divine judgment against sin, balanced by powerful promises of mercy and ultimate restoration through the Messiah's Kingdom. Discover how this prophecy assures spiritual abundance and secures the eternal rooting of God's people in the world. Find hope in the ultimate victory of righteousness over sin and despair."
+description: "Matthew Henry's exposition of Amos 9 details the certain doom of sinners, the preservation of a faithful remnant, and Gospel promises of restoration."
 weight: 9
 ---
 

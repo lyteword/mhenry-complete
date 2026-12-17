@@ -1,7 +1,7 @@
 ---
 title: "Esther 4"
 linkTitle: "4"
-description: "Discover the dramatic story of Esther 4, where intense mourning among the Jews meets a desperate plea for help. Explore the powerful themes of faith, courage, and the crucial role of intercession as Esther faces a deadly royal decree. Learn how divine providence guides a queen to act boldly for her people's deliverance."
+description: "Matthew Henry's exposition of Esther 4 depicts Israel's mourning, Mordecai's urgent charge, and Esther's courageous fast before approaching the king."
 weight: 4
 ---
 

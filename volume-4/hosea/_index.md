@@ -1,7 +1,7 @@
 ---
 title: "Hosea"
 linkTitle: "Hosea"
-description: "Read Matthew Henry's Complete Commentary on Hosea."
+description: "Matthew Henry's exposition of Hosea introduces the twelve minor prophets, affirming their equal divine authority and spiritual usefulness to longer books."
 group: "Old Testament"
 weight: 28
 listStyle: "chapters"

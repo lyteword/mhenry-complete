@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 21"
 linkTitle: "21"
-description: "Discover profound wisdom from Proverbs Chapter 21, exploring the difference between the diligent and the hasty, and the true path to a fulfilling life. This commentary delves into the principles of justice, the dangers of pride and greed, and how true righteousness and mercy lead to life and honour. Learn how to apply God's providence to navigate challenges and secure everlasting success."
+description: "Matthew Henry's commentary on Proverbs 21 reveals God's sovereign power over rulers' hearts and gathers practical maxims for righteous living."
 weight: 21
 ---
 

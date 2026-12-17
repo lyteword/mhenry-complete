@@ -1,7 +1,7 @@
 ---
 title: "Numbers 6"
 linkTitle: "6"
-description: "Explore the profound biblical text of Numbers Chapter 6, delving into the ancient law of the Nazarite, its requirements for purity, and the solemn instructions for priestly blessings. This detailed commentary unpacks the spiritual significance of separation unto the Lord and reveals how the concept of a spiritual Nazarite relates to the Christian life. Discover the powerful themes of consecration, divine blessing, and enduring holiness."
+description: "In his commentary on Numbers 6, Matthew Henry examines the solemn vow of the Nazarite and the divine priestly blessing appointed for Israel."
 weight: 6
 ---
 

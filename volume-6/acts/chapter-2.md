@@ -1,7 +1,7 @@
 ---
 title: "Acts 2"
 linkTitle: "2"
-description: "Uncover the powerful miracle of the Day of Pentecost in Acts 2, detailing the descent of the Holy Spirit, Peter's transformative sermon, and the dawn of the early church. Explore the profound connection between the Spirit's outpouring, the resurrection of Christ, and the global proclamation of the gospel. This commentary reveals the foundational events that established Christian faith and continues to inspire believers today."
+description: "In Acts 2, Matthew Henry's exposition recounts the Spirit's descent at Pentecost, Peter's bold sermon at Jerusalem, and the early church's fellowship."
 weight: 2
 ---
 

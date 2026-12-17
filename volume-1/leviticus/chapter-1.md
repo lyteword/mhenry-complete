@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 1"
 linkTitle: "1"
-description: "Explore Leviticus Chapter 1 to deeply understand the ancient laws of sacrifice, tracing the profound typology of God's redemptive plan. This commentary reveals how the burnt offering serves as a foreshadowing of Christ's ultimate atonement and the spiritual sacrifices believers offer today. Discover the deep theological meaning behind these foundational biblical texts and their connection to Christian faith."
+description: "Matthew Henry's commentary on Leviticus 1 explains God's laws for burnt-offerings from herd, flock, or birds, stressing sincere devotion in worship."
 weight: 1
 ---
 

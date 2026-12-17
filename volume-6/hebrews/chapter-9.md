@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 9"
 linkTitle: "9"
-description: "Explore Hebrews Chapter 9 to deeply understand the correspondence between the Old and New Testaments. Discover the profound symbolism of the Tabernacle and witness how Christ's blood offers infinite redemption, making His priesthood superior to all former sacrifices. Learn about the necessity of Christ's death and His glorious second coming for your eternal salvation."
+description: "In his exposition of Hebrews 9, Matthew Henry explains the tabernacle's sacred services as shadows pointing to Christ's sacrifice and return."
 weight: 9
 ---
 

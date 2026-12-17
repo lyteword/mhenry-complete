@@ -1,7 +1,7 @@
 ---
 title: "2 Timothy 3"
 linkTitle: "3"
-description: "Explore 2 Timothy chapter 3 to understand the marks of perilous times—from self-love to corruption—and discover the ultimate antidote: the holy scriptures. Learn how immersing yourself in God's inspired Word provides the wisdom and guidance necessary to live godly lives and be thoroughly furnished for salvation."
+description: "Explore 2 Timothy 3 in Matthew Henry's exposition, warning of perilous last days while commending apostolic example and the saving wisdom of Scripture."
 weight: 3
 ---
 

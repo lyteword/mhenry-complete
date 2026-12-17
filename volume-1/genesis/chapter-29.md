@@ -1,7 +1,7 @@
 ---
 title: "Genesis 29"
 linkTitle: "29"
-description: "Discover the profound story of Genesis Chapter 29, exploring how God's divine providence guides Jacob's journey and secures his path to destiny. This chapter beautifully illustrates the importance of diligence, neighborly kindness, and the balanced blessings within family life, showcasing how God honors those who lack. Dive into this compelling biblical commentary to understand the deep themes of covenant, marriage, and divine guidance in the Old Testament narrative."
+description: "Genesis 29 commentary by Matthew Henry reflects on divine providence guiding Jacob to Padan-aram, Rachel's welcome, his marriage, and four sons."
 weight: 29
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 23"
 linkTitle: "23"
-description: "Dive deep into Ezekiel 23 to understand the biblical narrative of apostasy, chronicling the sins of Israel and Judah—from idolatry and sexual immorality to broken covenants. This powerful commentary reveals the terrifying consequences of forsaking God's covenant and the ultimate, just judgment of divine wrath. Discover the timeless warning against the destructive nature of sin and the path to purification."
+description: "Ezekiel 23 commentary by Matthew Henry examines the spiritual adultery, apostasy, and approaching judgments of Samaria and Jerusalem."
 weight: 23
 ---
 

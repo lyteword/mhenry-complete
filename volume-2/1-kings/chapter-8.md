@@ -1,7 +1,7 @@
 ---
 title: "1 Kings 8"
 linkTitle: "8"
-description: "Explore the profound meaning of 1 Kings Chapter 8, detailing the glorious dedication of the Temple and Solomon's powerful prayer. This commentary delves into the divine acceptance of the Ark of the Covenant, showcasing how God's faithfulness, covenant promises, and the necessity of fervent prayer shape our relationship with Him. Discover deep theological insights on worship, divine presence, and the enduring nature of God's mercy."
+description: "1 Kings 8 commentary by Matthew Henry follows the ark's placement in the temple, God's glory cloud, Solomon's dedicatory prayer, and Israel's feast."
 weight: 8
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Acts 20"
 linkTitle: "20"
-description: "Uncover the profound journey of the Apostle Paul in Acts 20, detailing his powerful farewell sermon to the elders of Ephesus and his unwavering commitment to the gospel. This chapter highlights themes of perseverance through persecution, humble service, and the importance of finishing one's ministry with joy. Discover the lessons on faith, repentance, and enduring hardship that will inspire your walk with Christ."
+description: "In this Acts 20 commentary, Matthew Henry traces Paul's Lord's Day preaching at Troas, Eutychus's recovery, and his farewell to Ephesian elders."
 weight: 20
 ---
 

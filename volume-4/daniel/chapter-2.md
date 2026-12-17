@@ -1,7 +1,7 @@
 ---
 title: "Daniel 2"
 linkTitle: "2"
-description: "Discover the profound meaning behind Daniel 2's prophecy! This commentary explores Nebuchadnezzar's dream of the four kingdoms and Daniel's divine interpretation, revealing the ultimate, eternal kingdom of the Messiah. Learn how prayer and God's wisdom triumph over worldly power and human deception in this powerful biblical account."
+description: "In this Daniel 2 exposition, Matthew Henry interprets Nebuchadnezzar's dream of four empires and the eternal kingdom of the Messiah revealed to Daniel."
 weight: 2
 ---
 

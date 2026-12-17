@@ -1,7 +1,7 @@
 ---
 title: "2 Thessalonians"
 linkTitle: "2 Thessalonians"
-description: "Read Matthew Henry's Complete Commentary on 2 Thessalonians."
+description: "Matthew Henry's exposition on 2 Thessalonians clarifies teachings on Christ's second coming while comforting suffering believers and urging duty."
 group: "New Testament"
 weight: 53
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "2 Corinthians"
 linkTitle: "2 Corinthians"
-description: "Read Matthew Henry's Complete Commentary on 2 Corinthians."
+description: "Matthew Henry's commentary on 2 Corinthians explores Paul's call to restore a penitent offender, support poor saints, and uphold gospel ministry."
 group: "New Testament"
 weight: 47
 listStyle: "chapters"

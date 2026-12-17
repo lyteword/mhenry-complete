@@ -1,7 +1,7 @@
 ---
 title: "2 Timothy 2"
 linkTitle: "2"
-description: "Explore the profound wisdom of 2 Timothy chapter 2 through this comprehensive biblical commentary. Discover essential guidance on ministerial fortitude, navigating spiritual warfare, and the critical importance of diligently studying and rightly dividing the word of truth. Learn practical strategies for enduring hardship, overcoming theological error, and becoming a vessel of honor for God's ultimate purpose."
+description: "Matthew Henry's commentary on 2 Timothy 2 explores Paul's charge to train faithful ministers, endure hardship as a good soldier, and shun vain babblings."
 weight: 2
 ---
 

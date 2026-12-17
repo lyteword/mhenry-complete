@@ -1,7 +1,7 @@
 ---
 title: "Job 22"
 linkTitle: "22"
-description: "Explore the profound theological insights of Job Chapter 22 through this expert commentary. Discover Eliphaz's deep analysis of divine justice, the perils of human pride, and the ultimate path to repentance and restoration. Learn how to find peace, wisdom, and prosperity by returning to God's counsel and embracing divine guidance."
+description: "Matthew Henry's commentary on Job 22 surveys Eliphaz's third address, falsely accusing Job of grave sins while urging him to return to God."
 weight: 22
 ---
 

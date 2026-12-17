@@ -1,7 +1,7 @@
 ---
 title: "Acts 15"
 linkTitle: "15"
-description: "Uncover the pivotal theological debate in Acts 15 as the apostles and elders settled the controversy over whether Gentile converts needed circumcision and adherence to the ceremonial law for salvation. This detailed commentary explores the definitive decision of the Jerusalem council, emphasizing that salvation is achieved solely through the grace of God and faith, ensuring the unity of the church between Jews and Gentiles. Discover the profound lessons on grace, unity, and the true nature of Christian freedom."
+description: "In this Acts 15 commentary, Matthew Henry examines the Antioch controversy, the Jerusalem council's decree, and Paul's dispute with Barnabas."
 weight: 15
 ---
 

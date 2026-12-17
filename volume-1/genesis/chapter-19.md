@@ -1,7 +1,7 @@
 ---
 title: "Genesis 19"
 linkTitle: "19"
-description: "Discover the profound biblical narrative of Genesis 19, exploring the devastating divine judgment upon Sodom and Gomorrah and the miraculous rescue of Lot. This commentary delves deep into the themes of extreme wickedness, the peril of sin, and the vital lesson of repentance and seeking God's mercy to escape eternal ruin. Learn how Lot's wife's folly serves as a powerful warning against apostasy."
+description: "Genesis 19 commentary by Matthew Henry contrasts Sodom's wickedness with Lot's rescue, detailing the cities' overthrow and Lot's tragic disgrace."
 weight: 19
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 8"
 linkTitle: "8"
-description: "Dive into Ezekiel 8 to uncover a terrifying divine vision detailing the extreme idolatry, secret chambers of worship, and the deep spiritual hypocrisy plaguing the people of Judah. This powerful commentary illuminates God's jealousy and the severe consequences of sin, serving as a stark warning of impending divine judgment and the reality of hidden iniquity."
+description: "Matthew Henry's exposition of Ezekiel 8 traces the prophet's vision of Jerusalem's secret chambers of imagery, the image of jealousy, and elders' sins."
 weight: 8
 ---
 

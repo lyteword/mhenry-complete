@@ -1,7 +1,7 @@
 ---
 title: "Malachi 1"
 linkTitle: "1"
-description: "Dive deep into the profound theological message of Malachi Chapter 1. This expert commentary explores Israel's ingratitude, the heavy burden of God's word, and the severe judgment against priests who profaned God's name. Discover the call to repentance and the promise of God's glory through a new spiritual worship."
+description: "Matthew Henry's commentary on Malachi 1 reproves Israel's ingratitude for divine favors and the priests' careless profanation of sacred worship."
 weight: 1
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Zephaniah 3"
 linkTitle: "3"
-description: "Explore Zephaniah 3 to discover a powerful message of divine judgment and overwhelming hope. This commentary dives into the deep corruption of Jerusalem, contrasting it with God's profound promises of redemption, cleansing, and a glorious reformation. Learn how the promises of the Redeemer will bring purification and establish the Church as a name and praise among all nations."
+description: "Matthew Henry's exposition of Zephaniah 3 pairs reproofs of Jerusalem's wickedness with gracious promises of inward reformation and salvation."
 weight: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Acts 24"
 linkTitle: "24"
-description: "Dive deep into Acts Chapter 24 with this comprehensive commentary, exploring the pivotal trial of the Apostle Paul before Governor Felix. Discover the intricate defense Paul mounts against accusations of sedition and heresy, alongside an in-depth analysis of the legal and theological drama. This essential study illuminates the early challenges of Christianity and the profound faith that shaped one of history's greatest figures."
+description: "Matthew Henry's exposition of Acts 24 reviews Tertullus's accusation, Paul's defense before Felix, the governor's trembling, and the adjourned trial."
 weight: 24
 ---
 

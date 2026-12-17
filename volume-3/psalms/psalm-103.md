@@ -1,7 +1,7 @@
 ---
 title: "Psalm 103"
 linkTitle: "103"
-description: "Discover the profound message of Psalm 103, an anthem of gratitude celebrating God's boundless mercy, forgiveness, and healing power. This scripture inspires cheerful praise, reminding us that God redeems our lives and renews our hope through His tender mercies. Dive into this timeless text for deep spiritual encouragement and a powerful reminder of His everlasting goodness and sovereign providence."
+description: "Matthew Henry's Psalm 103 exposition stirs the soul to cheerful praise, celebrating God's tender compassion, covenant mercy, and universal rule."
 weight: 103
 ---
 

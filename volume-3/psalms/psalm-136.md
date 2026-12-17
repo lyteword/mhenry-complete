@@ -1,7 +1,7 @@
 ---
 title: "Psalm 136"
 linkTitle: "136"
-description: "Discover the profound message of Psalm 136, a timeless call to thanksgiving celebrating the everlasting mercy of God. Explore how this psalm highlights God's power as the Creator, his faithfulness in saving Israel through miraculous redemptions, and His unending provision for all creation. Find deep comfort and inspiration in this powerful scripture that reminds us that God's grace endures forever."
+description: "This Psalm 136 commentary by Matthew Henry highlights the repeated refrain celebrating God's enduring mercy across creation and Israel's history."
 weight: 136
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "John 18"
 linkTitle: "18"
-description: "Explore the pivotal moments of John 18, from Jesus' arrest and the treacherous betrayal by Judas to the intense confrontation before the High Priest. This in-depth Bible commentary unpacks the theological weight of Christ's suffering, Peter's denial, and the meaning behind the 'captain of salvation' narrative. Understand the true meaning of surrender and faith in this essential study of Christ's Passion."
+description: "Matthew Henry's commentary on John 18 recounts Jesus's arrest in the garden, Peter's denials, and Christ's trials before Annas, Caiaphas, and Pilate."
 weight: 18
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 13"
 linkTitle: "13"
-description: "Discover the powerful warnings in Jeremiah Chapter 13, where God uses the signs of a marred girdle and bottles filled with wine to reveal the coming judgment upon Judah's pride and idolatry. This commentary explores the severe consequences of obstinacy and calls for a desperate call to repentance before utter ruin descends."
+description: "Matthew Henry expounds Jeremiah 13 in this commentary, explaining the marred girdle and wine-filled bottles as signs of Judah's humbled pride."
 weight: 13
 ---
 

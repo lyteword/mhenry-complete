@@ -1,7 +1,7 @@
 ---
 title: "John 10"
 linkTitle: "10"
-description: "Discover the profound teachings of John Chapter 10 as you explore Jesus's powerful discourse on Himself as the Good Shepherd and the door of the sheepfold. This in-depth commentary reveals the essential truth about salvation, the sacrificial love of Christ, and the vital difference between true discipleship and false leadership. Deepen your understanding of Christ's authority and the path to eternal life with this comprehensive biblical analysis."
+description: "John 10 commentary by Matthew Henry unfolds Christ's parable of the Good Shepherd, the Jews' divided reactions, and his retreat beyond the Jordan."
 weight: 10
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Genesis 23"
 linkTitle: "23"
-description: "Explore the profound story of Genesis Chapter 23 as presented in this comprehensive Bible commentary. Discover the poignant narrative of Abraham mourning the death of Sarah and his humble purchase of the Cave of Machpelah. Uncover timeless lessons on providence, mourning, and the true value of earthly possessions."
+description: "Read Matthew Henry's exposition of Genesis 23, detailing Abraham's mourning for Sarah, his purchase of Machpelah's cave, and Sarah's burial."
 weight: 23
 ---
 

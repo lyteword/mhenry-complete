@@ -1,7 +1,7 @@
 ---
 title: "Numbers 19"
 linkTitle: "19"
-description: "Uncover the profound theological significance of Numbers 19, exploring the ancient ritual of preparing and using the ashes of a red heifer for purification. This chapter powerfully connects the ceremonial cleansing to the ultimate spiritual redemption found in Christ's sacrifice and the power of the Holy Spirit, offering deep insights into sin, repentance, and everlasting grace."
+description: "Matthew Henry's Numbers 19 commentary explains the red heifer sacrifice and the ashes of purification used to cleanse ceremonial defilement."
 weight: 19
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Zephaniah"
 linkTitle: "Zephaniah"
-description: "Read Matthew Henry's Complete Commentary on Zephaniah."
+description: "Matthew Henry's commentary on Zephaniah studies the last pre-exilic minor prophet, warning Judah of ruin while calling to repentance and gospel hope."
 group: "Old Testament"
 weight: 36
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "1 John 5"
 linkTitle: "5"
-description: "Discover the profound truths of 1 John chapter 5, revealing the dignity of believers and the ultimate victory achieved through unwavering faith in Jesus Christ. Explore the essential credentials of the Saviour—coming by water and blood—and how the Holy Spirit provides the ultimate witness to eternal life. Understand the power of this gospel to conquer the world and secure your place in God's eternal plan."
+description: "Read Matthew Henry's exposition of 1 John 5 on faith's victory over the world, heavenly witnesses, answered prayer, and keeping from idols."
 weight: 5
 ---
 

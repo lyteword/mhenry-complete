@@ -1,7 +1,7 @@
 ---
 title: "Amos 4"
 linkTitle: "4"
-description: "Dive into this expert commentary on Amos 4, revealing how God judges oppressors and idolaters. Learn about the severe punishments foretold—including drought, pestilence, and destruction—and understand the critical message: humble yourselves and repent to meet the sovereign God."
+description: "Matthew Henry's exposition of Amos 4 warns proud oppressors and idolaters, noting Israel's stubbornness under rebukes and urging humility."
 weight: 4
 ---
 

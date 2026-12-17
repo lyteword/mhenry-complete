@@ -1,7 +1,7 @@
 ---
 title: "Numbers 4"
 linkTitle: "4"
-description: "Explore the detailed biblical commentary on Numbers Chapter 4, revealing the specific roles and organizational structure of the Levites—the Kohathites, Gershonites, and Merarites—in serving the Tabernacle. Discover profound insights into the divine requirements for ministry, including age qualifications and the crucial task of preserving God's holy institutions through dedicated service."
+description: "Read Matthew Henry's exposition of Numbers 4 on the numbering and distinct sanctuary duties of the Kohathite, Gershonite, and Merarite Levites."
 weight: 4
 ---
 

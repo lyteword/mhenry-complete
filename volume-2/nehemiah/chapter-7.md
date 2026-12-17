@@ -1,7 +1,7 @@
 ---
 title: "Nehemiah 7"
 linkTitle: "7"
-description: "Discover the powerful lessons from Nehemiah chapter 7, detailing how rebuilding the walls of Jerusalem was matched by diligent governance and a comprehensive census to restore the community. Learn how Nehemiah established watchmen and appointed faithful leaders to ensure both physical security and spiritual restoration, highlighting the role of divine providence in securing a thriving city. This commentary explores the importance of community, faith, and diligent leadership in achieving lasting success."
+description: "In Nehemiah 7, Matthew Henry's exposition covers the faithful guarding of Jerusalem and the census register of the families returned from exile."
 weight: 7
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Daniel 10"
 linkTitle: "10"
-description: "Discover the profound vision in Daniel Chapter 10, where Daniel experiences a dazzling manifestation of Christ, revealing crucial prophecies for the future of the church. This commentary explores Daniel's intense spiritual journey—from solemn fasting to divine reassurance—highlighting the power of God's word and the ultimate protection offered by the Prince of Persia. Dive deep into this scripture to understand the eternal truths and divine strength awaiting believers."
+description: "In this Daniel 10 commentary, Matthew Henry records Daniel's solemn fasting, the glorious appearance of Christ, and the comfort given to the prophet."
 weight: 10
 ---
 

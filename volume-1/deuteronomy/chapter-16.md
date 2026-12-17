@@ -1,7 +1,7 @@
 ---
 title: "Deuteronomy 16"
 linkTitle: "16"
-description: "Explore Deuteronomy Chapter 16 to deeply understand the profound significance of the three yearly feasts: Passover, Pentecost, and Tabernacles. Discover the ancient laws governing sacred observance, the importance of joyful gratitude, and the principles of just governance and avoiding idolatry. This commentary reveals how ancient Israel maintained a faithful relationship with God through worship, righteousness, and remembrance."
+description: "Matthew Henry's exposition of Deuteronomy 16 reviews the annual feasts of Passover, Pentecost, and Tabernacles, alongside rules for just magistrates."
 weight: 16
 ---
 

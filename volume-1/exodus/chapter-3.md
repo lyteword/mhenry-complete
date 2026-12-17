@@ -1,7 +1,7 @@
 ---
 title: "Exodus 3"
 linkTitle: "3"
-description: "Discover the profound moment in Exodus 3 where God appears to Moses in the burning bush, revealing His glorious presence and His divine plan for the deliverance of Israel from Egypt. This powerful passage details God's commission to Moses as His ambassador, revealing His eternal name, \"I AM THAT I AM,\" and assuring believers of God's unwavering faithfulness and power. Read the complete biblical commentary to unlock the deep spiritual truths of this pivotal moment in salvation history."
+description: "Matthew Henry's exposition of Exodus 3 examines God appearing to Moses in the burning bush, declaring His compassion, and commissioning Israel's rescue."
 weight: 3
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Joel 2"
 linkTitle: "2"
-description: "Explore Joel Chapter 2 through this expert commentary on the terrifying judgments of the locusts and the urgent call to repentance. Discover the profound promise of God's mercy, restoration, and the powerful outpouring of the Holy Spirit in the last days. Learn how turning to God through genuine sorrow leads to abundant blessing and spiritual revival."
+description: "In Joel 2, Matthew Henry's exposition pairs urgent calls to fasting and repentance with promises of restored plenty and the Spirit's outpouring."
 weight: 2
 ---
 

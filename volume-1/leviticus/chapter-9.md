@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 9"
 linkTitle: "9"
-description: "Dive deep into Leviticus Chapter 9 with this expert commentary, exploring the solemn consecration of Aaron and his sons as priests and the prescribed rituals of the first offerings. Discover the profound theological meaning behind sacrifice, atonement, and the magnificent manifestation of God's glory to His people. This detailed study illuminates the sacred duty of the priesthood and how spiritual worship reconciles us with God."
+description: "A Leviticus 9 commentary by Matthew Henry exploring Aaron's first priestly ministry, offerings for himself and Israel, and God's gracious acceptance."
 weight: 9
 ---
 

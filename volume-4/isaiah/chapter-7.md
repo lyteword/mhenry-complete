@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 7"
 linkTitle: "7"
-description: "Explore Isaiah chapter 7, an occasional sermon detailing the intense political threat against Jerusalem and God's profound response. Discover the powerful promise of Immanuel—God with us—and the sobering warnings of judgment brought by Assyria, urging believers to hold fast to faith amidst turmoil."
+description: "Matthew Henry's Isaiah 7 exposition details King Ahaz's fear of Syria and Israel, God's promise of Immanuel, and warnings of coming judgment."
 weight: 7
 ---
 

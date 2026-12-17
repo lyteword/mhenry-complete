@@ -1,7 +1,7 @@
 ---
 title: "Esther"
 linkTitle: "Esther"
-description: "Read Matthew Henry's Complete Commentary on Esther."
+description: "Matthew Henry's commentary on Esther reveals God's watchful providence preserving scattered Jews from destruction in foreign provinces."
 group: "Old Testament"
 weight: 17
 listStyle: "chapters"

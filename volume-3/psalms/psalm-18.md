@@ -1,7 +1,7 @@
 ---
 title: "Psalm 18"
 linkTitle: "18"
-description: "Discover Psalm 18, David's powerful thanksgiving for God's incredible deliverances. Explore how God acts as our strength, rock, and fortress during times of distress. This psalm offers deep comfort and a testament to God's unwavering power and ultimate victory through Christ."
+description: "Psalm 18 commentary by Matthew Henry reflects on David's lofty thanksgiving for God's deliverances, devout confidence, and triumphant praise."
 weight: 18
 ---
 

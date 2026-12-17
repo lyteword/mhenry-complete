@@ -1,7 +1,7 @@
 ---
 title: "Psalm 70"
 linkTitle: "70"
-description: "Discover Psalm 70, a powerful prayer of urgent supplication for immediate deliverance from affliction. This text guides you in petitioning God for swift help, seeking to shame enemies, and finding enduring joy and salvation through steadfast faith. Use this psalm to turn your troubles into praise and experience God's mighty help."
+description: "Matthew Henry's exposition of Psalm 70 examines David's urgent prayer from Psalm 40 for swift help, shame to enemies, and joy for all who seek God."
 weight: 70
 ---
 

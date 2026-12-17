@@ -1,7 +1,7 @@
 ---
 title: "Revelation 18"
 linkTitle: "18"
-description: "Explore the profound biblical commentary on Revelation Chapter 18, detailing the prophesied fall of Babylon. Discover the reasons for her destruction, the lament of her worldly followers, and the glorious triumph of God's divine justice. This deep dive offers powerful insights into prophecy, worldly sin, and the ultimate ruin of Babylon."
+description: "A devotional commentary on Revelation 18 by Matthew Henry detailing the angelic cry of Babylon's fall, warnings to God's people, and saints' joy."
 weight: 18
 ---
 

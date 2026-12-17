@@ -1,7 +1,7 @@
 ---
 title: "Revelation 22"
 linkTitle: "22"
-description: "Discover the ultimate vision of the New Jerusalem in Revelation 22, exploring the eternal paradise of the Tree of Life and the reign of God. This commentary confirms the divine authority of scripture and assures believers of Christ's speedy return, offering profound hope and eternal life."
+description: "In Revelation 22, Matthew Henry offers commentary on the river and tree of life, the absence of any curse, and Christ's closing promise to his servants."
 weight: 22
 ---
 

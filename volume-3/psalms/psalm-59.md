@@ -1,7 +1,7 @@
 ---
 title: "Psalm 59"
 linkTitle: "59"
-description: "Explore Psalm 59, where David passionately prays for deliverance from malicious enemies. This powerful text offers deep insights into trusting in God's unwavering mercy and seeking divine protection amidst life's troubles. Discover the biblical wisdom on faith, judgment, and finding strength in God's defense."
+description: "Matthew Henry's exposition of Psalm 59 contrasts David's plea for deliverance from cruel foes with prophetic insight and holy confidence in God."
 weight: 59
 ---
 

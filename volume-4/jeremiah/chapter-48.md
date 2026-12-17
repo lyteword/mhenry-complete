@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 48"
 linkTitle: "48"
-description: "Explore the profound biblical prophecy of Jeremiah Chapter 48, detailing the complete and devastating judgment upon the nation of Moab. This commentary delves into the causes of their ruin—specifically pride, idolatry, and contempt for God—and the terrifying consequences of divine wrath. Discover the theological significance of this passage, including the promise of future restoration, for a deep understanding of God's justice and faithfulness."
+description: "Jeremiah 48 commentary by Matthew Henry details the prophesied desolation of Moab by Nebuzaradan and the Chaldeans after Jerusalem's fall."
 weight: 48
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 32"
 linkTitle: "32"
-description: "Explore the profound prophecies of Ezekiel Chapter 32, detailing the catastrophic destruction of Pharaoh and Egypt. This commentary provides a deep dive into divine judgment, the lamentations for a fallen kingdom, and the ultimate lesson on the vanity of worldly power. Discover how this passage speaks to the downfall of pride and the certainty of God's justice."
+description: "Ezekiel 32 commentary by Matthew Henry presents the mournful lamentation over Pharaoh and God's complete judgment upon Egypt's oppression."
 weight: 32
 ---
 

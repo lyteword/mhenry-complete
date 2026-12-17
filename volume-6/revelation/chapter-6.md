@@ -1,7 +1,7 @@
 ---
 title: "Revelation 6"
 linkTitle: "6"
-description: "Explore the profound theological meaning of Revelation Chapter 6 as we delve into the opening of the seals. Discover the escalating sequence of divine judgments—from Christ's conquering victory on the white horse to the terrible consequences of war, famine, and death. Uncover the ultimate vision of God's wrath and the unfolding of the end times through these powerful prophetic visions."
+description: "Revelation 6 commentary by Matthew Henry traces Christ opening the prophetic seals, unveiling deep mysteries and foretelling trials in the world."
 weight: 6
 ---
 

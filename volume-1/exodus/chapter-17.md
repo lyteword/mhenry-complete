@@ -1,7 +1,7 @@
 ---
 title: "Exodus 17"
 linkTitle: "17"
-description: "Discover the profound spiritual lessons of Exodus 17, exploring the Israelites' thirst and their temptation of God, and how Moses's powerful intercession led to the miraculous water from a rock. This chapter serves as a compelling guide on enduring trials by trusting in God's provision and achieving victory through unwavering faith and prayer. Learn how to rely on God's grace when facing spiritual warfare and doubt."
+description: "Matthew Henry's exposition of Exodus 17 examines Israel receiving water from the smitten rock and defeating Amalek by Moses's prayer and Joshua's sword."
 weight: 17
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "1 Kings 7"
 linkTitle: "7"
-description: "Explore 1 Kings 7 and delve into the incredible details of King Solomon's construction of the Temple of the Lord, from the cedar of the palace to the intricate brasswork of the altar. This comprehensive biblical commentary reveals deep spiritual symbolism, exploring how Solomon's magnificent works foreshadow the need for spiritual strength and divine cleansing. Discover the powerful lessons in faith and provision hidden within this account of unparalleled craftsmanship."
+description: "In 1 Kings 7, Matthew Henry's exposition examines Solomon's royal palaces and the temple's bronze pillars, molten sea, basins, and sacred vessels."
 weight: 7
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 40"
 linkTitle: "40"
-description: "Explore Jeremiah Chapter 40 in this in-depth Bible Commentary, tracing the journey of the remnant Jews after the Babylonian captivity. Discover the story of Jeremiah's release, Gedaliah's fragile governance, and the treacherous plot by Ishmael, revealing profound themes of divine providence and human conflict in ancient Israelite history."
+description: "Matthew Henry's commentary on Jeremiah 40 follows Jeremiah's preservation, his adherence to Gedaliah, and the remnant left in ravaged Judah."
 weight: 40
 ---
 

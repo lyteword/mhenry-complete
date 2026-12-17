@@ -1,7 +1,7 @@
 ---
 title: "Psalm 34"
 linkTitle: "34"
-description: "Discover the profound wisdom of Psalm 34, a powerful guide to praise, thanksgiving, and unwavering trust in God. Learn how to overcome fear, seek His deliverance, and live a life guided by His goodness and the command to fear the Lord. This psalm offers deep comfort and practical direction for a truly blessed life."
+description: "In Psalm 34, Matthew Henry's exposition pairs grateful praise for deliverance with fatherly counsel to fear God and walk in righteousness."
 weight: 34
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 132"
 linkTitle: "132"
-description: "Explore the profound themes of Psalm 132, focusing on God's faithfulness to David's covenant and the establishment of the Church. Learn how this ancient text reveals the promise of Mount Zion and the eternal blessings awaiting believers in Christ."
+description: "Psalm 132 commentary by Matthew Henry studies Solomon's temple dedication prayer, pleading David's piety and God's covenant promises to Zion."
 weight: 132
 ---
 

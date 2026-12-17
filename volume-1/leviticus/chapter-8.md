@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 8"
 linkTitle: "8"
-description: "Dive into Leviticus 8 to explore the solemn consecration of Aaron and his sons, detailing the sacred rites of anointing and sacrifice that established the priestly office. This passage offers deep theological insight into the nature of ministry and beautifully foreshadows the perpetual, unchangeable priesthood of Christ. Discover the divine foundation of service and eternal dedication."
+description: "Matthew Henry's exposition of Leviticus 8 recounts the public consecration of Aaron and his sons through washing, anointing, and seven-day sacrifices."
 weight: 8
 ---
 

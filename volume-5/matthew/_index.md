@@ -1,7 +1,7 @@
 ---
 title: "Matthew"
 linkTitle: "Matthew"
-description: "Read Matthew Henry's Complete Commentary on Matthew."
+description: "Matthew Henry's commentary on Matthew opens the New Testament, presenting the new covenant sealed by Christ's death and grace offered to believers."
 group: "New Testament"
 weight: 40
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 49"
 linkTitle: "49"
-description: "Explore the profound biblical prophecy of Jeremiah Chapter 49, detailing the coming divine judgments upon ancient nations like the Ammonites, Edomites, Damascus, Kedar, and Elam. This in-depth commentary reveals the sovereignty of God, the downfall of pride, and the cyclical nature of history, offering deep insight into ancient world events. Discover the powerful message of divine retribution and ultimate restoration."
+description: "Matthew Henry's exposition of Jeremiah 49 traces God's cup of trembling passing to the Ammonites, Edomites, Syrians, Kedar, and Elamites."
 weight: 49
 ---
 

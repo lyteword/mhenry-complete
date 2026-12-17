@@ -1,7 +1,7 @@
 ---
 title: "Psalm 29"
 linkTitle: "29"
-description: "Explore Psalm 29 to discover the overwhelming power and majesty of God revealed through thunder and lightning. This commentary uncovers God's absolute sovereignty over the world and how He grants strength and peace to His people. Dive into these profound biblical truths about worship, divine dominion, and His everlasting glory."
+description: "Matthew Henry's commentary on Psalm 29 contemplates God's majesty in a fierce tempest, summoning earthly rulers to worship and praise."
 weight: 29
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Joshua 24"
 linkTitle: "24"
-description: "Discover Joshua's powerful final call to Israel to make a covenant choice. This chapter recounts the great works of God and issues a profound challenge to forsake old gods, urging readers to serve the LORD in sincerity and truth. Learn how to renew your faith and make a deliberate commitment to God's enduring faithfulness."
+description: "Matthew Henry expounds Israel's covenant renewal in his Joshua 24 commentary, recording Joshua's final address recounting God's mercies and his death."
 weight: 24
 ---
 

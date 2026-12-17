@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 38"
 linkTitle: "38"
-description: "Uncover the profound prophecies of Ezekiel 38, detailing the conflict between the people of Israel and the formidable enemy, Gog and Magog. This analysis explores God's masterful orchestration, revealing His divine protection and ultimate victory over all earthly powers. Discover the assurance of triumph and the deep theological meaning behind these crucial end-times events."
+description: "In this Ezekiel 38 exposition, Matthew Henry examines the prophecy of Gog and Magog's formidable assault on Israel and their sure defeat."
 weight: 38
 ---
 

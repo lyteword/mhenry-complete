@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 31"
 linkTitle: "31"
-description: "Discover the profound promises of Jeremiah 31, where God assures His people of a glorious restoration, a renewed covenant, and abundant blessings. This chapter offers deep comfort, guaranteeing that through repentance and faith, God will turn sorrow into joy, ensuring prosperity and peace for His people. Explore the powerful message of hope, renewal, and God's everlasting love that inspires hope for the future."
+description: "Matthew Henry's exposition of Jeremiah 31 highlights Israel's promised return, Ephraim's repentance, the renewed covenant, and Messianic grace."
 weight: 31
 ---
 

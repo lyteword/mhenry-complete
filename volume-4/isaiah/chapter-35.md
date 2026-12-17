@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 35"
 linkTitle: "35"
-description: "Discover the powerful message of Isaiah 35, where God promises a glorious transformation from wilderness to abundance through the Gospel. Explore how miracles are wrought on souls and bodies, and discover the 'Way of Holiness' leading to everlasting joy and divine restoration for believers. Find hope in the assurance of Christ's coming and the flourishing of the Church."
+description: "Matthew Henry's exposition of Isaiah 35 unfolds bright gospel blessings, viewing Judah's renewal as a figure of Christ's kingdom and heaven."
 weight: 35
 ---
 

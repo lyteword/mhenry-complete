@@ -1,7 +1,7 @@
 ---
 title: "Matthew 22"
 linkTitle: "22"
-description: "Explore Matthew Chapter 22 to uncover profound teachings on the Kingdom of Heaven through the Parable of the Marriage Feast. This commentary delves into the requirements for true discipleship, the dangers of hypocrisy, and the essential balance between earthly duties and divine allegiance. Discover how Christ calls the Gentiles and reveals the true meaning of the New Covenant."
+description: "Matthew Henry's exposition of Matthew 22 unpacks the marriage feast parable, paying tribute to Caesar, the resurrection, and the great commandments."
 weight: 22
 ---
 

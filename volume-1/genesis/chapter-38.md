@@ -1,7 +1,7 @@
 ---
 title: "Genesis 38"
 linkTitle: "38"
-description: "Explore the dramatic narrative of Genesis 38, detailing Judah's scandalous actions, including his incest with Tamar and the subsequent shame. Discover how this pivotal story unfolds the lineage that leads to the Messiah, highlighting themes of sin, grace, and divine providence in this powerful chapter."
+description: "Matthew Henry's exposition of Genesis 38 examines Judah's sin, the birth of Pharez and Zarah, and divine grace in Christ's earthly lineage."
 weight: 38
 ---
 

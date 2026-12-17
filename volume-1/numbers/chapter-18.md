@@ -1,7 +1,7 @@
 ---
 title: "Numbers 18"
 linkTitle: "18"
-description: "Dive deep into Numbers 18 with this commentary to unpack the roles of the priests and Levites, the laws of service, and the concept of divine compensation. Learn how God provides for His servants, emphasizing the vital lesson of stewardship and living by faith in His enduring covenant."
+description: "Read Matthew Henry's exposition of Numbers 18 detailing the sacred duties of priests and Levites and the tithes appointed for their maintenance."
 weight: 18
 ---
 

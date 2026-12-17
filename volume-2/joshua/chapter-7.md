@@ -1,7 +1,7 @@
 ---
 title: "Joshua 7"
 linkTitle: "7"
-description: "Explore Joshua Chapter 7 to uncover the profound lesson that personal sin can derail even the greatest national triumphs. This commentary delves into the story of Achan's transgression, the resulting defeat of Israel at Ai, and the severe divine judgment. Discover the essential biblical message on the necessity of repentance, sanctification, and purging sin to restore God's favor and ensure lasting success."
+description: "In this Joshua 7 commentary, Matthew Henry examines how Achan's sin troubled Israel's camp, leading to his arraignment, confession, and death."
 weight: 7
 ---
 

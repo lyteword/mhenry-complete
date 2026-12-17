@@ -1,7 +1,7 @@
 ---
 title: "2 Kings 12"
 linkTitle: "12"
-description: "Explore the complete historical account of King Joash of Judah in 2 Kings Chapter 12. This detailed commentary delves into his reign, the critical efforts to repair the Temple, and the profound spiritual lessons found in his zealous actions and eventual apostasy. Discover how divine guidance and earthly power shaped the fate of the kingdom."
+description: "In 2 Kings 12, Matthew Henry's exposition covers Joash's early piety under Jehoiada, the temple repairs, his tribute to Hazael, and his death."
 weight: 12
 ---
 

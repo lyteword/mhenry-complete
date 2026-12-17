@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 9"
 linkTitle: "9"
-description: "Discover the unparalleled grandeur of King Solomon in 2 Chronicles Chapter 9, examining the lavish gifts from the Queen of Sheba and the immense wealth of his reign. This insightful commentary explores how Solomon's wisdom and splendor demonstrated the connection between earthly success and divine favor, offering timeless lessons on using wisdom and resources for God's glory."
+description: "In 2 Chronicles 9, Matthew Henry's exposition portrays the queen of Sheba's visit, Solomon's royal splendour, and his honourable end in Judah."
 weight: 9
 ---
 

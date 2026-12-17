@@ -1,7 +1,7 @@
 ---
 title: "Psalm 88"
 linkTitle: "88"
-description: "Dive deep into Psalm 88, one of the most melancholy laments in the Psalter. This in-depth commentary explores intense personal sorrow, the crushing pressure of spirit, and the terrifying wrath of God. Discover profound biblical insight into turning affliction into godly sorrow and the power of persistent prayer during times of despair and betrayal."
+description: "In Psalm 88, Matthew Henry offers an exposition of the Bible's bleakest lament, tracing deep personal grief, conviction of sin, and earnest pleading."
 weight: 88
 ---
 

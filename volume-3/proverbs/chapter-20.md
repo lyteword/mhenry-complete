@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 20"
 linkTitle: "20"
-description: "Discover the timeless wisdom of Proverbs 20, offering profound life lessons on navigating complex situations. Learn how to avoid the pitfalls of drunkenness and greed, cultivate integrity, and seek true wisdom through self-knowledge and divine guidance. This chapter provides essential guidance for making sound decisions in life and relationships."
+description: "Matthew Henry's exposition of Proverbs 20 warns against the deceit and fury of strong drink alongside Solomon's maxims for upright daily conduct."
 weight: 20
 ---
 

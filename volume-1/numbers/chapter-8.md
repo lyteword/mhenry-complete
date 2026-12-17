@@ -1,7 +1,7 @@
 ---
 title: "Numbers 8"
 linkTitle: "8"
-description: "Explore the profound biblical significance of Numbers Chapter 8, detailing the ordination, cleansing rituals, and crucial role of the Levites in the sanctuary. Discover how the lamps of light symbolize Christ, and gain deep spiritual insights on atonement, service, and holiness from this essential commentary."
+description: "Numbers 8 commentary by Matthew Henry reflects on the sanctuary's burning lamps and the purification and consecration of the Levites to Aaron."
 weight: 8
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Genesis 48"
 linkTitle: "48"
-description: "Discover the profound legacy of Genesis Chapter 48, where Jacob imparts his final, powerful blessing upon his grandsons, Ephraim and Manasseh. This commentary delves into the divine promises, the intricate nature of God's grace, and how Jacob's dying words establish a unique inheritance for the lineage. Explore the biblical significance of Jacob's legacy and the enduring themes of divine favor in this essential passage."
+description: "Matthew Henry's Genesis 48 exposition examines Jacob's final illness, his adoption of Joseph's two sons, and his prophetic dying blessing."
 weight: 48
 ---
 

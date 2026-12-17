@@ -1,7 +1,7 @@
 ---
 title: "Exodus 29"
 linkTitle: "29"
-description: "Dive into Exodus 29 to explore the solemn ceremonies for the consecration of the priests and the sanctification of the altar. Discover the profound theological meaning behind the daily sacrifices, understanding how these ancient rites foreshadow the ultimate High Priest and the enduring promise of God's dwelling among His people."
+description: "In Exodus 29, Matthew Henry offers exposition on the consecration of the priests, altar sanctification, daily sacrifices, and God's promised blessing."
 weight: 29
 ---
 

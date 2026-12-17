@@ -1,7 +1,7 @@
 ---
 title: "Nehemiah 13"
 linkTitle: "13"
-description: "Discover the powerful religious reforms of Nehemiah in chapter 13. This commentary explores how Nehemiah purged foreign influences, restored the sanctity of the Sabbath, and corrected moral abuses, offering deep insights into spiritual leadership and ancient Israel's journey toward holiness."
+description: "Matthew Henry's exposition of Nehemiah 13 follows Nehemiah's reforms, expelling Tobiah, guarding the Sabbath, and purifying Israel's marriages."
 weight: 13
 ---
 

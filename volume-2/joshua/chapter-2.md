@@ -1,7 +1,7 @@
 ---
 title: "Joshua 2"
 linkTitle: "2"
-description: "Dive into the powerful biblical account of Joshua chapter 2, exploring the daring mission of spies to Jericho and the incredible faith of Rahab. Discover how divine providence guided the spies to her protection, illustrating the profound truth that faith and God's promises lead to ultimate victory. This commentary reveals lessons on courage, trust in God, and the fulfillment of God's covenant for Israel."
+description: "Matthew Henry's commentary on Joshua 2 follows the two spies sent to Jericho, Rahab's courageous protection, and her covenant for safety."
 weight: 2
 ---
 

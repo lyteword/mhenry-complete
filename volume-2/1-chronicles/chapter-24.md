@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 24"
 linkTitle: "24"
-description: "Explore 1 Chronicles 24 to discover the divine system behind the distribution of priests and Levites, revealing how God establishes order and prevents contention in worship. This chapter details the systematic assignment of duties for the regular discharge of their offices, highlighting the importance of divine structure in ministry. Learn about the principles of order, lot, and precedence for a deeper understanding of biblical organization."
+description: "Matthew Henry's exposition of 1 Chronicles 24 details the orderly division of the priests and Levites by family courses for sacred temple duty."
 weight: 24
 ---
 

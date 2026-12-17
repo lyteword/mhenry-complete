@@ -1,7 +1,7 @@
 ---
 title: "1 Kings 12"
 linkTitle: "12"
-description: "Explore 1 Kings Chapter 12 in this comprehensive biblical commentary to understand the tragic division of the kingdom. Discover the folly of Rehoboam, the revolt of the ten tribes, and the devastating consequences of Jeroboam's descent into idolatry. This deep dive reveals key lessons on leadership, obedience, and the path of Israel."
+description: "1 Kings 12 commentary by Matthew Henry recounts Rehoboam's harsh counsel, the revolt of Israel's ten tribes, and Jeroboam's idolatrous worship."
 weight: 12
 ---
 

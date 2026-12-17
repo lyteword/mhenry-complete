@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 7"
 linkTitle: "7"
-description: "Dive deep into Leviticus Chapter 7 to explore the detailed laws governing the trespass, burnt, meat, and peace offerings. Discover the intricate rules of the priesthood, sacrificial rites, and the profound theological meaning behind these ancient rituals. Understand how these laws connect to the ultimate sacrifice of Christ and the necessity of true devotion."
+description: "Matthew Henry provides a Leviticus 7 commentary on trespass-offering and peace-offering laws, the ban on eating fat or blood, and the priests' portion."
 weight: 7
 ---
 

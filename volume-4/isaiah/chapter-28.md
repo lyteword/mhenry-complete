@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 28"
 linkTitle: "28"
-description: "Explore the profound message of Isaiah 28, a deep commentary on the warnings against pride, drunkenness, and foolishness, contrasted with God's gracious promise to the faithful remnant. This study reveals the sovereignty of God, the certainty of His righteous judgment, and the divine wisdom found in His perfect plan, offering essential spiritual guidance for navigating life's challenges. Discover the power of scripture to reveal God's ultimate foundation of hope and strength."
+description: "Matthew Henry's exposition of Isaiah 28 rebukes Ephraim's pride and Judah's scornful rulers while pointing to Christ as the sure cornerstone."
 weight: 28
 ---
 

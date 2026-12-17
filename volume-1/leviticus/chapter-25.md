@@ -1,7 +1,7 @@
 ---
 title: "Leviticus 25"
 linkTitle: "25"
-description: "Explore Leviticus 25 to discover the profound biblical laws governing the Israelites' land, including the sacred Sabbatical Year of rest and the liberating Jubilee Year. This chapter highlights the concept of divine stewardship, the importance of debt release, and the ultimate promise of redemption from bondage through Christ. Learn how these ancient laws speak to modern themes of freedom and spiritual restoration."
+description: "In Leviticus 25, Matthew Henry's commentary explains the sabbatical year and the Year of Jubilee, showing God's care for Canaan and against oppression."
 weight: 25
 ---
 

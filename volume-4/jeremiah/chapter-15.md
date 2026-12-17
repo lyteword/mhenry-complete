@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 15"
 linkTitle: "15"
-description: "Explore Jeremiah 15 to understand the severe divine judgment against Judah and the deep personal struggles of the prophet. This commentary reveals how God’s wrath is tempered by promises of protection and vindication for the faithful, offering profound insight into enduring persecution and unwavering faith."
+description: "In this Jeremiah 15 commentary, Matthew Henry explores God's unyielding sentence on Judah and his reassuring answer to the troubled prophet."
 weight: 15
 ---
 

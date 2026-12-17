@@ -1,7 +1,7 @@
 ---
 title: "Jonah 1"
 linkTitle: "1"
-description: "Dive deep into Jonah Chapter 1 with this complete Matthew Henry Bible commentary, exploring the tension between human disobedience and divine command. Uncover powerful themes of repentance, God's relentless pursuit, and the miraculous nature of salvation as Jonah faces a life-altering storm."
+description: "Matthew Henry's exposition of Jonah 1 recounts the prophet's flight from Nineveh's mission, the storm at sea, and his preservation in a great fish."
 weight: 1
 ---
 

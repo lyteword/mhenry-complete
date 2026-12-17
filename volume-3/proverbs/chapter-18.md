@@ -1,7 +1,7 @@
 ---
 title: "Proverbs 18"
 linkTitle: "18"
-description: "Uncover the timeless wisdom of Proverbs Chapter 18, exploring the profound contrast between worldly folly and true wisdom. Discover essential biblical guidance on controlling your speech, overcoming pride, and building meaningful relationships. Learn how to seek genuine knowledge and find lasting security in God's strength."
+description: "In Proverbs 18, Matthew Henry's exposition rebukes selfish singularity and prideful speech, gathering wise maxims on folly, judgment, and truth."
 weight: 18
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Hebrews 11"
 linkTitle: "11"
-description: "Discover the profound nature of faith in Hebrews 11, examining the heroic examples of Abraham, Noah, and Joseph. Learn how faith serves as the ultimate preservative against apostasy, guiding believers toward the hope of a heavenly city promised by God. Explore these timeless examples to strengthen your conviction and embrace eternal hope."
+description: "Matthew Henry's exposition of Hebrews 11 defines true faith, celebrates Old Testament saints who endured by grace, and notes gospel blessings."
 weight: 11
 ---
 

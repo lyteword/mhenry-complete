@@ -1,7 +1,7 @@
 ---
 title: "Jeremiah 23"
 linkTitle: "23"
-description: "Jeremiah Chapter 23 delivers a severe warning against careless leaders and false prophets who profane God's name. This powerful biblical commentary explores the profound importance of God's word, the dangers of spiritual deceit, and the ultimate promise of a righteous Messiah. Discover the necessary call to repentance before divine judgment arrives."
+description: "Jeremiah 23 commentary by Matthew Henry covers reproofs of careless pastors and false prophets alongside promises for God's faithful flock."
 weight: 23
 ---
 

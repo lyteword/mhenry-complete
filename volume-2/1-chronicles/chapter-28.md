@@ -1,7 +1,7 @@
 ---
 title: "1 Chronicles 28"
 linkTitle: "28"
-description: "Explore 1 Chronicles Chapter 28 to understand David's solemn farewell and his crucial charge to Solomon to build the Temple. This detailed commentary reveals the divine mandate, the architectural patterns David provided, and the profound theological significance of the Temple as a type of Christ. Discover vital lessons on faith, perseverance, and divine guidance for any biblical scholar."
+description: "In 1 Chronicles 28, Matthew Henry's commentary traces David's farewell assembly, his charge to Solomon, and the temple plans delivered to him."
 weight: 28
 ---
 

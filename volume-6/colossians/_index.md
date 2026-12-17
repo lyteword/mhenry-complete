@@ -1,7 +1,7 @@
 ---
 title: "Colossians"
 linkTitle: "Colossians"
-description: "Read Matthew Henry's Complete Commentary on Colossians."
+description: "Matthew Henry's exposition on Colossians examines Paul's prison letter warning against legalism and vain philosophy while urging steadfast faith."
 group: "New Testament"
 weight: 51
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "Acts 10"
 linkTitle: "10"
-description: "Discover the pivotal moment in Christian history in Acts Chapter 10, as the story of Cornelius and Peter reveals how God opened the door of faith to the Gentiles. Explore the divine vision, Peter's transformation, and the profound theological shift that abolished religious barriers, establishing the universal scope of the gospel. This essential New Testament narrative offers deep insight into God's plan for all nations."
+description: "Matthew Henry's Acts 10 commentary explores Peter's vision, the calling of Roman centurion Cornelius, and the opening of the gospel door to the Gentiles."
 weight: 10
 ---
 

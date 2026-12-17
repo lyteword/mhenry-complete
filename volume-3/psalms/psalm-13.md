@@ -1,7 +1,7 @@
 ---
 title: "Psalm 13"
 linkTitle: "13"
-description: "Discover Psalm 13, the powerful psalm of the deserted soul's case and cure. Explore how David navigates deep sorrow and anxiety through earnest prayer to God, seeking light and deliverance. Find profound comfort and hope as you learn how unwavering trust in God's mercy transforms despair into triumphant, joyful praise."
+description: "Psalm 13 commentary by Matthew Henry portrays the deserted soul moving from sorrowful complaints over God's delay to prayer and joyful praise."
 weight: 13
 ---
 

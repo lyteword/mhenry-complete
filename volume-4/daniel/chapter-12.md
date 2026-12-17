@@ -1,7 +1,7 @@
 ---
 title: "Daniel 12"
 linkTitle: "12"
-description: "Discover the profound prophecies of Daniel 12, offering deep spiritual comfort and powerful assurance for believers facing times of persecution. This comprehensive commentary explores the appearance of Michael, the coming great tribulation, and the ultimate promise of resurrection and eternal glory for the wise. Read now to gain hope and understanding regarding the end times."
+description: "Daniel 12 exposition by Matthew Henry presents precious comforts for troubled saints, the appointed times of prophecy, and Daniel's final assurance."
 weight: 12
 ---
 

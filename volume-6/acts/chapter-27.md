@@ -1,7 +1,7 @@
 ---
 title: "Acts 27"
 linkTitle: "27"
-description: "Discover the powerful account of Paul's perilous voyage to Rome in Acts 27, detailing a terrifying storm, shipwreck, and ultimate survival. This detailed biblical commentary explores themes of divine providence, steadfast faith, and the comfort found in trusting God's promise amidst extreme adversity. Read this essential chapter to find spiritual encouragement and lessons on perseverance for your own life's journeys."
+description: "Matthew Henry's exposition of Acts 27 traces Paul's perilous voyage to Rome, the violent tempest, and God's promise of safety to all aboard."
 weight: 27
 ---
 

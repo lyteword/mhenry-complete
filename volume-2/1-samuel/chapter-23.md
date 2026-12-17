@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 23"
 linkTitle: "23"
-description: "Uncover the gripping drama of 1 Samuel 23 as King Saul relentlessly pursues David, showcasing a profound study of faith, loyalty, and divine providence. This insightful commentary explores how steadfast friendship and God's guidance led to David's miraculous escape from treacherous peril. Dive deep into these timeless biblical lessons on perseverance and finding refuge in God."
+description: "1 Samuel 23 commentary by Matthew Henry recounts David's deliverance of Keilah, Jonathan's encouragement in the wood, and Saul's pursuit in Ziph."
 weight: 23
 ---
 

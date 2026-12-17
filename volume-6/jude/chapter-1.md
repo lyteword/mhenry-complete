@@ -1,7 +1,7 @@
 ---
 title: "Jude 1"
 linkTitle: "1"
-description: "Explore Jude 1, a profound biblical commentary offering a crucial warning against evil and perverse men within the church. This passage powerfully exhorts believers to persevere in faith, contend earnestly for the common salvation, and remain watchful against false teachers. Discover the deep theological truths on sanctification, judgment, and the enduring love of God."
+description: "Jude 1 commentary by Matthew Henry exhorts saints to defend the common salvation while warning of false teachers and past divine judgments."
 weight: 1
 ---
 

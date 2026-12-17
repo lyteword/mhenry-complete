@@ -1,7 +1,7 @@
 ---
 title: "Psalm 117"
 linkTitle: "117"
-description: "Discover the profound message of Psalm 117, a solemn call to all nations to praise the Lord for His great merciful kindness and the enduring truth of His word. Explore the deep gospel meaning of this powerful scripture, understanding how God's grace extends to every people, uniting the Gentiles in worship."
+description: "In this Psalm 117 commentary, Matthew Henry reflects on the solemn call for all nations and Gentiles to offer fervent, joyful praise unto God."
 weight: 117
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Isaiah 32"
 linkTitle: "32"
-description: "Explore Isaiah 32, a profound prophecy detailing the reign of a righteous king and a sweeping spiritual reformation. Discover how God promises an era of abundant peace, social justice, and profound spiritual clarity through the pouring out of the Spirit. This commentary reveals the path to true righteousness, contrasting the wicked with the liberal and showcasing the glorious future promised by the Messiah."
+description: "Matthew Henry's commentary on Isaiah 32 views Hezekiah's reforming reign as a type of Christ's kingdom amid the turmoil of Assyria's invasion."
 weight: 32
 ---
 

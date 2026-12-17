@@ -1,7 +1,7 @@
 ---
 title: "Psalm 84"
 linkTitle: "84"
-description: "Explore Psalm 84 to discover the profound beauty and spiritual longing for God's presence in the sanctuary. This powerful text offers deep encouragement, assuring believers of God's unwavering grace, protection, and the ultimate glory awaiting those who walk uprightly. Find spiritual comfort and deepen your devotion through this timeless message of worship and communion with the Living God."
+description: "In Psalm 84, Matthew Henry gives commentary on a believer's longing for public worship, likening David's exile to the soul's thirst for God's courts."
 weight: 84
 ---
 

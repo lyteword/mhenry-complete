@@ -1,7 +1,7 @@
 ---
 title: "Psalm 119"
 linkTitle: "119"
-description: "Explore the profound wisdom of Psalm 119 through this detailed commentary on the Law of God. Discover how diligent meditation on Scripture provides guidance, purifies the heart, and leads to true blessedness and spiritual growth. Unlock the secrets of keeping God's word and finding deep understanding in His divine precepts."
+description: "Matthew Henry's commentary on Psalm 119 considers David's unmatched collection of pious meditations and heartfelt prayers lifted to God."
 weight: 119
 ---
 

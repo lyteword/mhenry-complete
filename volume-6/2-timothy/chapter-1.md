@@ -1,7 +1,7 @@
 ---
 title: "2 Timothy 1"
 linkTitle: "1"
-description: "Discover the profound encouragement in 2 Timothy, where Paul urges Timothy to maintain unwavering faith, activate spiritual gifts, and persevere through trials. This chapter offers timeless advice on overcoming fear, adhering to sound doctrine, and living a life of faithful Christian ministry. Learn how to stir up the gift of God and stand firm in the gospel with the power of God."
+description: "In 2 Timothy 1, Matthew Henry's exposition traces Paul's affection for Timothy, calls to ministerial fidelity and fortitude, and mention of Onesiphorus."
 weight: 1
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Ezekiel 33"
 linkTitle: "33"
-description: "Explore Ezekiel Chapter 33, where the prophet acts as a divine watchman, issuing stern warnings about the consequences of sin and the necessity of repentance. This powerful commentary reveals God's unwavering justice, the hope offered through mercy, and a profound critique of religious hypocrisy. Discover the profound spiritual lessons on living righteously and facing divine judgment."
+description: "Matthew Henry's commentary on Ezekiel 33 explores the prophet's duty as Israel's watchman, God's righteous terms, and hypocritical hearers."
 weight: 33
 ---
 

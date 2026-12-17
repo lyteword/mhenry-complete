@@ -1,7 +1,7 @@
 ---
 title: "1 Samuel 29"
 linkTitle: "29"
-description: "Explore 1 Samuel chapter 29 as we examine the intense \"strait\" David faced while serving the Philistines. Discover how God's providence delivered him from danger and how an honorable dismissal proved a testament to his upright heart. This biblical commentary delves into themes of loyalty, leadership, and divine guidance in 1 Samuel 29."
+description: "Matthew Henry's 1 Samuel 29 commentary highlights God's providence as Philistine lords reject David and Achish dismisses him from fighting Israel."
 weight: 29
 ---
 

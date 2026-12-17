@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 34"
 linkTitle: "34"
-description: "Before we see Judah and Jerusalem ruined we shall yet see some glorious years, while good Josiah sits at the helm. By his pious endeavours for reformation God tried them yet once m..."
+description: "Matthew Henry's exposition of 2 Chronicles 34 celebrates Josiah's zeal against idolatry, his temple repairs, and the discovery of the law."
 weight: 34
 ---
 

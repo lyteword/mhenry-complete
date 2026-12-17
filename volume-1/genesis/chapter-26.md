@@ -1,7 +1,7 @@
 ---
 title: "Genesis 26"
 linkTitle: "26"
-description: "Dive into Genesis 26 to explore the profound power of God's providence as Isaac navigates famine, temptation, and the envy of the Philistines. This chapter offers timeless lessons on perseverance, the importance of obedience, and how divine blessings secure enduring covenants."
+description: "Matthew Henry's exposition of Genesis 26 traces Isaac's stay in Gerar, his denial of Rebekah, his covenant with Abimelech, and Esau's marriage."
 weight: 26
 ---
 

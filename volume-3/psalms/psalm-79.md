@@ -1,7 +1,7 @@
 ---
 title: "Psalm 79"
 linkTitle: "79"
-description: "Explore Psalm 79, a profound biblical lament detailing the devastating destruction of Jerusalem and the temple by the Chaldeans. This powerful text explores themes of national suffering, the consequences of sin, and the desperate, yet faith-filled, petition for God's mercy and deliverance. Discover how this ancient psalm offers deep theological insights into prayer, forgiveness, and finding hope amidst tribulation."
+description: "Matthew Henry's commentary on Psalm 79 examines this lament over Jerusalem's fall to Nebuchadnezzar, echoing Jeremiah in pleading for mercy and relief."
 weight: 79
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Job 3"
 linkTitle: "3"
-description: "Dive deep into the profound emotional turmoil of Job in Chapter 3. This detailed commentary explores Job's intense impatience—his curses on his birth and his desperate longing for death—offering deep theological insights into human suffering and the role of divine providence. Discover how to find peace, resilience, and faith amidst life's greatest trials by understanding the balance between endurance and hope."
+description: "In this Job 3 exposition, Matthew Henry examines Job's bitter lamentation cursing his birth, longing for death, and yielding to human impatience."
 weight: 3
 ---
 

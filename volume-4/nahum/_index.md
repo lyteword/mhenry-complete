@@ -1,7 +1,7 @@
 ---
 title: "Nahum"
 linkTitle: "Nahum"
-description: "Read Matthew Henry's Complete Commentary on Nahum."
+description: "Matthew Henry's exposition of Nahum studies the comforter prophet who foretold Nineveh's downfall to encourage Israel and Judah in Hezekiah's day."
 group: "Old Testament"
 weight: 34
 listStyle: "chapters"

@@ -1,7 +1,7 @@
 ---
 title: "Ezra 4"
 linkTitle: "4"
-description: "Explore Ezra Chapter 4 through this in-depth commentary to understand the intense opposition faced during the rebuilding of the Temple. Discover how enemies attempted to obstruct God's work through deceit and political manipulation, and learn the powerful lesson of perseverance and trusting in God amidst historical conflict. This commentary provides essential insights into the struggles of faith and the triumph of divine purpose."
+description: "Matthew Henry's commentary on Ezra 4 traces Samaritan hostility, false accusations sent to Persia, and the royal order halting the temple."
 weight: 4
 ---
 

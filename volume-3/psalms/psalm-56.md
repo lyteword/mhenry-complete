@@ -1,7 +1,7 @@
 ---
 title: "Psalm 56"
 linkTitle: "56"
-description: "Discover the powerful message of Psalm 56, an ultimate guide to finding unwavering confidence in God amidst the greatest trouble and the malice of enemies. Learn how to turn fear into faith, seek divine protection through prayer, and embrace the assurance that God is for you when you trust in His unfailing promises. This psalm offers profound comfort and a path to spiritual victory, teaching believers how to praise God even when surrounded by adversity."
+description: "Matthew Henry's exposition of Psalm 56 highlights David's unshaken faith amid peril, turning complaints against oppressors into joyful confidence."
 weight: 56
 ---
 

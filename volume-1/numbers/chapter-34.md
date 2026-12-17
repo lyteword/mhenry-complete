@@ -1,7 +1,7 @@
 ---
 title: "Numbers 34"
 linkTitle: "34"
-description: "Explore the profound biblical geography in Numbers 34, detailing the precise boundaries and borders of the land of Canaan as directed by God to Moses. This commentary reveals the divine plan for the division and distribution of the land among the tribes of Israel, offering deep theological insights into God's sovereignty and humanity's proper place."
+description: "Matthew Henry's commentary on Numbers 34 outlines God's instructions to Moses regarding Canaan's borders and its division among Israel's tribes."
 weight: 34
 ---
 

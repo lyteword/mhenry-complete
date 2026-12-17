@@ -1,7 +1,7 @@
 ---
 title: "Philemon"
 linkTitle: "Philemon"
-description: "Read Matthew Henry's Complete Commentary on Philemon."
+description: "Matthew Henry's exposition on Philemon recounts Paul's appeal for Onesimus, a converted runaway servant, teaching Christian mercy and forgiveness."
 group: "New Testament"
 weight: 57
 listStyle: "chapters"

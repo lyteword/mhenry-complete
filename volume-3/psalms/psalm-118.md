@@ -1,7 +1,7 @@
 ---
 title: "Psalm 118"
 linkTitle: "118"
-description: "Discover the profound message of Psalm 118, celebrating the enduring goodness and mercy of God. This powerful text encourages believers to trust in the Lord amidst trials, culminating in the glorious prophecy of Jesus Christ's exaltation and ultimate salvation. Read the story of triumph, hope, and everlasting joy."
+description: "Psalm 118 commentary by Matthew Henry explores David's triumph in God's goodness and the prophetic witness to the Messiah's humiliation and exaltation."
 weight: 118
 ---
 

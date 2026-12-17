@@ -1,7 +1,7 @@
 ---
 title: "Joshua 10"
 linkTitle: "10"
-description: "Discover the epic military triumph of Joshua Chapter 10, detailing the conquest of the southern lands of Canaan and the astonishing divine intervention. This chapter recounts the miraculous standing still of the sun and moon, showcasing God's unmatched power as He fought for Israel. Explore this powerful biblical narrative to understand themes of faith, perseverance, and ultimate victory over all enemies."
+description: "In his Joshua 10 commentary, Matthew Henry records the defence of Gibeon, the sun and moon standing still, and the defeat of southern kings."
 weight: 10
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Zechariah 12"
 linkTitle: "12"
-description: "Explore Zechariah Chapter 12 to uncover the profound promises made to the Christian church, detailing its security against all enemies. Discover how the Holy Spirit pours out grace and supplication, leading believers toward deep repentance and spiritual salvation in the gospel-day. This commentary offers essential insights into the divine plan for the Church's enduring hope and protection."
+description: "Matthew Henry's commentary on Zechariah 12 outlines gospel promises to the spiritual Jerusalem, assuring Judah of security and divine favor."
 weight: 12
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Psalm 74"
 linkTitle: "74"
-description: "Explore Psalm 74, a powerful lament detailing the destruction of Jerusalem and the temple by the Chaldeans. This biblical commentary guides you through the people's desperate prayers, emphasizing the importance of faithful faith, remembering God's covenant, and finding hope in His ultimate deliverance during times of intense distress. Discover how to apply this ancient text to modern challenges and strengthen your reliance on God's unwavering power."
+description: "Psalm 74 commentary by Matthew Henry laments Jerusalem's ruin by the Chaldeans, pleading God's ancient power and covenant in earnest supplication."
 weight: 74
 ---
 

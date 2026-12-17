@@ -1,7 +1,7 @@
 ---
 title: "Psalm 35"
 linkTitle: "35"
-description: "Discover Psalm 35, a powerful biblical account of David's desperate appeal to God against his persecutors who sought his ruin and leveled false accusations. This profound meditation offers essential spiritual guidance on finding divine protection, trusting in God's unwavering justice, and overcoming the malice of enemies through sincere prayer and faith. Learn how to transform suffering into triumph by anchoring your hope in God's salvation."
+description: "Matthew Henry's Psalm 35 commentary follows David's appeal to God against Saul's malice and false charges, seeking divine protection."
 weight: 35
 ---
 

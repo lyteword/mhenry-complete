@@ -1,7 +1,7 @@
 ---
 title: "2 Chronicles 19"
 linkTitle: "19"
-description: "Discover the profound lessons from 2 Chronicles 19 as we explore King Jehoshaphat's journey of piety, repentance, and righteous governance. This commentary delves into the divine reproof he received for political alliances and the crucial establishment of a just judicial system built on the fear of the Lord. Uncover timeless insights on reform, leadership, and the role of God in upholding justice in the kingdom."
+description: "Matthew Henry's exposition of 2 Chronicles 19 examines Jehoshaphat's reproof for allying with Ahab, his reforms, and his charge to Judah's judges."
 weight: 19
 ---
 

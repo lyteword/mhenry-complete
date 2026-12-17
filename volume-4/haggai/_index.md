@@ -1,7 +1,7 @@
 ---
 title: "Haggai"
 linkTitle: "Haggai"
-description: "Read Matthew Henry's Complete Commentary on Haggai."
+description: "Matthew Henry's commentary on Haggai studies the post-exilic prophet who ministered alongside Zechariah to urge Judah to rebuild the neglected temple."
 group: "Old Testament"
 weight: 37
 listStyle: "chapters"
