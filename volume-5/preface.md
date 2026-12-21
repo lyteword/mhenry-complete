@@ -78,5 +78,7 @@ If any receive spiritual benefit by my poor endeavours, it will be comfort to me
 
 Having obtained help of God, I continue hitherto in it, and humbly depend upon the same good hand of my God to carry me on it that which remains, to gird my loins with needful strength and to make my way perfect; and for this I humbly desire the prayers of my friends. One volume more, I hope, will include what is yet to be done; and I will both go about it, and go on with it, as God shall enable me, with all convenient speed; but it is that part of the scripture which, of all others, requires the most care and pains in expounding it. But I trust that *as the day so shall the strength be.*
 
-*M.H.*   
-*1721*  
+*M.H.*  
+*1715*
+
+> *Editorial Note: Matthew Henry drafted this preface in early 1714 shortly before his death on June 22, 1714. Volume V (*An Exposition of the Historical Books of the New Testament*, originally comprising Matthew through Acts) was first published posthumously in London in 1715. Later six-volume editions (including the Fleming H. Revell / CCEL edition) moved Acts to Volume VI and carried `1721`—the completion date of the full six-volume set—at the close of this preface.*

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "Matthew Henry's Complete Commentary on the Whole Bible (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/mhenry-complete"
+url: "https://github.com/lyteword/mhenry-complete"
+license: CC0-1.0
+keywords:
+  - bible-commentary
+  - matthew-henry
+  - devotional-commentary
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "An Exposition of the Old and New Testament (Commentary on the Whole Bible)"
+    authors:
+      - family-names: "Henry"
+        given-names: "Matthew"
+    year: 1706
+    number-volumes: 6
+    publisher:
+      name: "Fleming H. Revell Company"
+      city: "New York"
+    notes: "Originally published in London, 1706-1721 (Vol. V posthumously in 1715; Romans-Revelation completed by fourteen Nonconformist ministers in Vol. VI, 1721). CCEL print basis: Originally published 1706-1721; likely from the Revell edition. LCCN BS490.H4."
+  - type: data
+    title: "Commentary on the Whole Bible, Volumes I-VI"
+    authors:
+      - family-names: "Henry"
+        given-names: "Matthew"
+    publisher:
+      name: "Christian Classics Ethereal Library"
+      city: "Grand Rapids"
+    url: "https://www.ccel.org/ccel/henry/mhc1.html"
